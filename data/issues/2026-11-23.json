@@ -4,7 +4,7 @@
   "date": "2026-11-23",
   "window": [
     "2026-11-23",
-    "2026-11-28"
+    "2026-11-29"
   ],
   "articles": [
     {
@@ -145,6 +145,29 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-chaos-2026-119573-64a4f4",
+      "date": "2027-01-01",
+      "title": "Generation and control of bright soliton-like spatiotemporal structures using spatiotemporal partially coherent light",
+      "authors": "Fazal Badshah, Xiaoqiang Ban, Zeeshan Ali, Muhammad Idrees, Qing He, Ziauddin, Junjie Guo",
+      "institutions": [],
+      "journal": "Chaos, Solitons &amp; Fractals",
+      "doi": "10.1016/j.chaos.2026.119573",
+      "url": "https://doi.org/10.1016/j.chaos.2026.119573",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Coherence & Partially Coherent Fields",
+        "Nonlinear & Quantum Structured Light"
+      ],
+      "glyph": "coherence",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-22214-ijraset-2026-85877-c34b49",
       "date": "2026-11-30",
       "title": "Holographic Optics Fundamentals Digital Reconstruction and Three Dimensional Imaging Applications",
@@ -264,6 +287,36 @@
       "glyph": "skyrmion",
       "summary": "Mid-infrared photonics is important for gas monitoring, non-invasive medical diagnostics, and free-space optical links. Realizing high-density photonic integrated circuits in the short-wave mid-infrared (SW-MIR, 2–3 μm) requires compact, efficient microscale lasers that can be integrated on standard platforms. Conventional quantum-well microcavity lasers cannot sustain efficient operation as cavities shrink because lateral carrier diffusion and surface recombination impose a fundamental limit on the threshold, while Auger recombination and thermal carrier leakage losses severely compromise thermal stability in the SW-MIR window. …",
       "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72210-254528",
+      "date": "2026-11-27",
+      "title": "Monolithic Metasurface Engineering of Three‐Dimensional Polarization Preimages: From Skyrmion Tubes to Skyrmion Helices",
+      "authors": "Zhuoluo Wang, Jingxian Zhang, Jie Yang, Yuting Bai, Yajuan Han, Xinmin Fu, Wei Cui, Yudeng Wang, Junxiang Zhou, Zhiqiang Li, Min Zhou, Siyi Cheng, Xuezhi Zheng, Jiafu Wang",
+      "institutions": [
+        "Air Force Engineering University Xi'an China",
+        "Suzhou Laboratory Suzhou Jiangsu China",
+        "Nanjing University of Aeronautics and Astronautics Nanjing China"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72210",
+      "url": "https://doi.org/10.1002/lpor.72210",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Non-Diffracting & Accelerating Beams",
+        "Theory & Simulation",
+        "Reviews"
+      ],
+      "glyph": "vector",
+      "summary": "Skyrmions are structured vectorial textures whose transverse polarization topology can be characterized by a nonzero skyrmion number. Recent advances have enabled longitudinally evolving optical skyrmion textures. During this evolution, the spatial locations of a given Stokes state shift with propagation, defining its 3D spatial preimage. Yet, the geometry and evolution of these preimages remain insufficiently explored. Here we introduce the concept of a “skyrmion helix,” in which the spatial preimages of fixed polarization states form helical trajectories in 3D space. …",
+      "why": "",
+      "tier": "notable",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -489,6 +542,92 @@
       ],
       "glyph": "slm",
       "summary": "Diffractive neural networks (DNNs) have emerged as a transformative platform for all‐optical information processing, leveraging inherent parallelism, low latency, and extreme energy efficiency. However, conventional diffractive units typically provide only restricted phase or amplitude modulation, leaving the full scattering space underutilized and fundamentally bounding their computational capacity. Here, we propose a neuron‐level scattering engineering framework that achieves control over all independent parameters of the neuronal scattering matrix. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-nap2-70377-11551d",
+      "date": "2026-11-26",
+      "title": "Inverse Design Enables Full-Colour Multi-Channel Holographic Metasurfaces",
+      "authors": "Zhong H, Cai Z, Zeng Y, Jin X",
+      "institutions": [
+        "Tsinghua Shenzhen International Graduate School",
+        "Tsinghua University"
+      ],
+      "journal": "Nanophotonics (Berlin, Germany)",
+      "doi": "10.1002/nap2.70377",
+      "url": "https://doi.org/10.1002/nap2.70377",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Metasurfaces & Flat Optics",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Multiplexed metaholography encodes independent optical channels in subwavelength metasurfaces, yet full-colour encrypted holography remains difficult because wavelength-selective colour formation, holographic phase control and polarisation-channel modulation compete for the same structural degrees of freedom, while conventional RGB sub-pixel or filter-based colour synthesis introduces pixel-level chromatic displacement. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1002-andp-70338-861541",
+      "date": "2026-11-26",
+      "title": "Compact Single‐PBS Interferometer for Generation and Measurement of the Pancharatnam–Berry Phase",
+      "authors": "Allam Srinivasa Rao, Quan Sheng",
+      "institutions": [
+        "Chiba University",
+        "Molecular Chirality Research Center, Chiba University",
+        "Institute for Advanced Academic Research, Chiba University"
+      ],
+      "journal": "Annalen der Physik",
+      "doi": "10.1002/andp.70338",
+      "url": "https://doi.org/10.1002/andp.70338",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation"
+      ],
+      "glyph": "vector",
+      "summary": "Interferometric methods provide one of the most widely used approaches for measuring the Pancharatnam–Berry (PB) geometric phase of light. Here, we experimentally demonstrate the generation and detection of the PB geometric phase in paraxial laser beams using a single polarizing beam splitter (PBS)‐based interferometer. Compared with conventional interferometric techniques, the proposed approach employs a compact optical configuration requiring only a minimal number of polarization elements while retaining high measurement sensitivity. The measured fringe shifts agree well with theoretical predictions for both circular and linear polarization bases. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-lpor-72255-962507",
+      "date": "2026-11-26",
+      "title": "Dual‐Resonance Enhanced Difference Frequency Generation in Lithium Niobate Metasurface",
+      "authors": "Xueqian Zhao, Lin Li, Wei Wu, Xiaohai Liu, Jikun Liu, Chenxiong Wang, Lun Qu, Zongqiang Chen, Wei Cai, Mengxin Ren, Jingjun Xu",
+      "institutions": [
+        "Academy for Advanced Interdisciplinary Studies Nankai University Tianjin China",
+        "Collaborative Innovation Center of Extreme Optics Shanxi University Taiyuan Shanxi China"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72255",
+      "url": "https://doi.org/10.1002/lpor.72255",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Nonlinear & Quantum Structured Light",
+        "Theory & Simulation"
+      ],
+      "glyph": "meta",
+      "summary": "Difference frequency generation (DFG) is a fundamental second‐order nonlinear optical process crucial for expanding the spectral reach of coherent light sources. This process has been widely exploited to enable applications in tunable infrared generation, optical parametric amplification, and terahertz wave production. However, realizing efficient DFG in ultra‐compact nanoscale footprints still remains challenging due to the difficulty of strongly confining multiple interacting waves simultaneously. Here, we theoretically and experimentally demonstrate a lithium niobate (LN) metasurface that overcomes this bottleneck via a dual‐resonance strategy. …",
       "why": "",
       "tier": "notable",
       "pick": false,
@@ -2120,5 +2259,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }
