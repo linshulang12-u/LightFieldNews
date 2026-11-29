@@ -1,0 +1,114 @@
+{
+  "id": "2026-11-30",
+  "number": 5,
+  "date": "2026-11-30",
+  "window": [
+    "2026-11-30",
+    "2026-11-30"
+  ],
+  "articles": [
+    {
+      "id": "10-1038-s41598-026-80096-x-df7258",
+      "date": "2026-11-29",
+      "title": "A frequency-selective metasurface retaining independent bandstop and reflective cross-polarization conversion functionalities with reduced backscattering",
+      "authors": "Muhammad Nasir, Slawomir Koziel, Anna Pietrenko-Dabrowska, Adnan Iftikhar",
+      "institutions": [],
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-026-80096-x",
+      "url": "https://doi.org/10.1038/s41598-026-80096-x",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adom-72108-aedb3e",
+      "date": "2026-11-29",
+      "title": "Dual‐Band Terahertz Reconfigurable On‐Chip Modulator Based on Ge 2 Sb 2 Te 5 ‐Integrated Toroidal Dipole Metasurface",
+      "authors": "Zengji He, Shuang Wang, Jin Li, Yisheng Dong, Yifan Tang, Huirong Wang, Peng Xu, Yuan Wang, Xinxin Zhang, Quan Li",
+      "institutions": [],
+      "journal": "Advanced Optical Materials",
+      "doi": "10.1002/adom.72108",
+      "url": "https://doi.org/10.1002/adom.72108",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "To realize reconfigurable control of near‐field surface plasmon (SP) propagation in the terahertz regime, we propose a toroidal dipole (TD) metasurface composed of complementary split‐ring resonator (CSRR) integrated with the phase‐change material Ge 2 Sb 2 Te 5 (GST). The near‐field electromagnetic response and phase‐change‐enabled modulation mechanism of the metasurface are systematically investigated through a combination of simulations and experimental characterizations. The results show that the CSRR metasurface supports pronounced SP propagation and exhibits a coupling‐induced TD resonance at 0.72 THz. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72251-1fc6b5",
+      "date": "2026-11-28",
+      "title": "Twisting Harmonics: Transfer of Orbital Angular Momentum in Solid‐State High‐Harmonic Generation",
+      "authors": "Debobrata Rajak, Bikash Kumar Das, Rajaram Shrestha, Bálint Kiss, Eric Cormier, Carmelo Rosales‐Guzman, Stephan Fritzsche, Qiwen Zhan, Wenlong Gao, Camilo Granados",
+      "institutions": [
+        "Theoretisch‐Physikalisches Institut Friedrich‐Schiller‐Universität Jena Jena Germany",
+        "UMR CNRS‐IOGS‐Université Bordeaux Talence France",
+        "Helmholtz‐Institut Jena Jena Germany"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72251",
+      "url": "https://doi.org/10.1002/lpor.72251",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Nonlinear & Quantum Structured Light"
+      ],
+      "glyph": "vortex",
+      "summary": "Solid‐state platforms underpin modern electronics, yet the interaction of intense ultrashort structured light with solids remains largely unexplored. While conventional light–matter interactions are often described within the dipole approximation, the role of optical orbital angular momentum (OAM) in nonlinear, non‐perturbative solid‐state processes has only recently become accessible due to advances in generating intense ultrashort vortex pulses, particularly in the mid‐infrared regime. Here, we systematically investigate the transfer of OAM in solid‐state high‐harmonic generation (HHG) using a versatile experimental approach applicable to different materials and generation geometries. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72290-dc2fc5",
+      "date": "2026-11-28",
+      "title": "Cascaded Rotated Metasurface Neural Networks for Reconfigurable Diffractive Computing and Angle‐Keyed Holographic Encryption",
+      "authors": "Xin Jue, Yan Wang, Qike Shi, Zhiyu Gao, Xiaolei Qi, Dongsheng Han, Yinghao Yuan, Runfeng Su, Jian Chen",
+      "institutions": [],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72290",
+      "url": "https://doi.org/10.1002/lpor.72290",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "Metasurface‐based diffractive deep neural networks (D 2 NNs) provide a promising paradigm for multi‐channel and high‐capacity optical computing. Nevertheless, current multiplexing strategies predominantly rely on the reiteration of optical properties, which freezes functional relationships at the design stage and thus limits dynamic reconfiguration. Here, we propose and experimentally demonstrate cascaded rotated metasurface neural networks (CR‐MNNs), which introduce interlayer rotation as an additional design degree of freedom into D 2 NNs. By extending optical polarization multiplexing with structural multiplexing, CR‐MNNs provide a physical mechanism for task switching after fabrication. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-11-30"
+}
