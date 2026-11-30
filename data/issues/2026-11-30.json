@@ -4,9 +4,246 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-11-30"
+    "2026-12-01"
   ],
   "articles": [
+    {
+      "id": "10-1364-josaa-623732-b2c86a",
+      "date": "2026-11-30",
+      "title": "Research on characteristics of Lorentz-Correlated Vortex Beam",
+      "authors": "Jingni Zhou, Dajun Liu, Rui Cong, Haiyang Zhong, Yaochuan Wang, Yan Yin",
+      "institutions": [],
+      "journal": "Journal of the Optical Society of America A",
+      "doi": "10.1364/josaa.623732",
+      "url": "https://doi.org/10.1364/josaa.623732",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Characterization & Metrology"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-photonics13121135-4c2cf6",
+      "date": "2026-11-30",
+      "title": "Optical Trapping and Manipulation of Rayleigh Particles Using a Radially Polarized Laguerre Non-Uniformly Correlated Beam",
+      "authors": "Xianyang Yang, Peng He, Wenyu Fu",
+      "institutions": [
+        "School of Electronic Information Engineering"
+      ],
+      "journal": "Photonics",
+      "doi": "10.3390/photonics13121135",
+      "url": "https://doi.org/10.3390/photonics13121135",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Optical Trapping & Manipulation",
+        "Theory & Simulation"
+      ],
+      "glyph": "vector",
+      "summary": "We present a theoretical study on three-dimensional (3D) optical trapping of Rayleigh particles using a radially polarized Laguerre non-uniformly correlated (RPLNUC) beam, within the framework of Rayleigh scattering theory. Unlike lens-based tweezers, the beam’s intrinsic self-focusing, arising from its engineered non-uniform spatial coherence, enables lens-free optical manipulation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s11182-026-03770-7-978ca5",
+      "date": "2026-11-30",
+      "title": "Spatial-frequency-polarization multiplexing terahertz metasurface enabling multichannel independent generation of holographic and vortex beams for physical layer security",
+      "authors": "Ying Zhang, Liming Lai, Xu Chen, You Li, Xunjun He",
+      "institutions": [],
+      "journal": "Russian Physics Journal",
+      "doi": "10.1007/s11182-026-03770-7",
+      "url": "https://doi.org/10.1007/s11182-026-03770-7",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Metasurfaces & Flat Optics",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/russian-physics-journal.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Russian Physics Journal"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adom-72144-de9079",
+      "date": "2026-11-30",
+      "title": "Broadband and Wide‐Angle Conformal Active Metasurface for Independent Amplitude and Phase Dynamic Manipulation",
+      "authors": "Haiqing Chen, Tonghao Liu, Liuying Wang, Gu Liu, Chaoqun Ge, Dongshu Wang, Borui Wu",
+      "institutions": [
+        "Rocket Force University of Engineering Xi'an China"
+      ],
+      "journal": "Advanced Optical Materials",
+      "doi": "10.1002/adom.72144",
+      "url": "https://doi.org/10.1002/adom.72144",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Metasurfaces have intrigued long‐standing interest and developed compelling applications for manipulating EM waves. However, most metasurfaces are restricted by planar geometries and static functionalities based on phase‐only or amplitude‐only modulation, which severely limits their functionality and applicability on curved platforms. Here, a broadband and wide‐angle conformal active metasurface (CAM) is proposed and experimentally demonstrated, whose meta‐atoms can independently manipulate the phase and amplitude of reflected waves by adjusting the bias voltage. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-620077-4a7193",
+      "date": "2026-11-30",
+      "title": "Polarization-Dependent Trapping of Particles with Different Refractive Indices Using a Twist and Cross-Phase Modulated Vector Partially Coherent Beam",
+      "authors": "Changsheng Wang, leixin liu, Lin Liu, Haiyun Wang, Qian Chen, Yangjian Cai, Xiaofeng Peng",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.620077",
+      "url": "https://doi.org/10.1364/oe.620077",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Coherence & Partially Coherent Fields"
+      ],
+      "glyph": "coherence",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s44455-026-00049-2-f2426e",
+      "date": "2026-11-30",
+      "title": "Inverse-designed full-space complex-amplitude terahertz metasurfaces for dual-mode optical encryption",
+      "authors": "Lingyun Zhu, Haoran Wei, Jiangtao Tian, Xiaoyong He, Shikai Deng, Wenhan Cao",
+      "institutions": [],
+      "journal": "npj Metamaterials",
+      "doi": "10.1038/s44455-026-00049-2",
+      "url": "https://doi.org/10.1038/s44455-026-00049-2",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "Metasurfaces offer compact control over electromagnetic waves but extending continuous complex-amplitude modulation across transmission and reflection while suppressing interchannel coupling remains challenging, limiting their use as coordinated information carriers for optical encryption. Here, we report an inverse-designed terahertz metasurface operating at 0.9 THz in transmission and 1.25 THz in reflection, with polarization multiplexing in the transmission mode. Its multilayer meta-atoms provide continuous amplitude tuning and full 2π phase coverage in both operating modes with limited cross-channel interference. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ol-619175-5bae86",
+      "date": "2026-11-30",
+      "title": "Spatial parameter sharing in diffractive neural networks for compact multitask optical classification",
+      "authors": "Yuxin Tan, Mingfeng Xu, Jiahao Qian, Jifan Cai, Tianle Yu, Mingbo Pu, Xiangang Luo",
+      "institutions": [],
+      "journal": "Optics Letters",
+      "doi": "10.1364/ol.619175",
+      "url": "https://doi.org/10.1364/ol.619175",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Inverse Design & AI"
+      ],
+      "glyph": "ai",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adfm-79974-4eed65",
+      "date": "2026-11-30",
+      "title": "Broadband High‐Efficiency Cascaded Polarization Grating Metasurfaces for LWIR Polarization Imaging",
+      "authors": "Xinye He, Tianhang Li, Qi Zhang, Fei Zhang, Jinjin Jin, Jian Lei, Yuan Ke, Xuefei Niu, Qiong He, Guo Bai, Yinhui Liu, Mingbo Pu, Xiangang Luo",
+      "institutions": [
+        "Sichuan Provincial Engineering Research Center of Digital Materials Chengdu China",
+        "Tianfu Xinglong Lake Laboratory Chengdu China"
+      ],
+      "journal": "Advanced Functional Materials",
+      "doi": "10.1002/adfm.79974",
+      "url": "https://doi.org/10.1002/adfm.79974",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "vector",
+      "summary": "Long‐wave infrared) meta‐optics offers a compelling route toward ultrathin, lightweight, and highly integrated alternatives to conventional bulk optics. However, the practical deployment of transmissive LWIR meta‐optical devices remains severely constrained by the strong impedance mismatch at interfaces between high‐index dielectric structures and air, which induces substantial Fresnel reflection losses and degrades optical throughput. Here, we report a broadband, high‐efficiency LWIR polarization imaging system based on cascaded polarization grating metasurfaces (PGMSs). …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-2040-8986-aec7e7-5ba099",
+      "date": "2026-11-30",
+      "title": "Full-Field Metasurface Characterization with Polarization Sensitive Coherent Modulation Imaging",
+      "authors": "Xinjie Sun, Miao Yu, Xin Liu, Zixin Cai, Yanghui Li, Xu Liu, Xiang Hao",
+      "institutions": [
+        "Zhejiang University",
+        "The University of Hong Kong",
+        "China Jiliang University"
+      ],
+      "journal": "Journal of Optics",
+      "doi": "10.1088/2040-8986/aec7e7",
+      "url": "https://doi.org/10.1088/2040-8986/aec7e7",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Characterization & Metrology",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "vector",
+      "summary": "Characterizing the intensity, phase, and polarization of engineered light is fundamental to understanding and applying metasurfaces. However, existing characterization frameworks are hindered by several limitations, most notably their inability to account for the polarization of the field. Here, we report polarization sensitive coherent modulation imaging (PS-CMI), a light-weight but robust, high-resolution platform for the full-field characterization of metasurface-modulated light. By introducing an additional 45° polarization component, this approach eliminates the relative phase offset between the independently reconstructed x- and y-polarized complex amplitude components. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-optics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Optics"
+      },
+      "source": "crossref"
+    },
     {
       "id": "10-1038-s41598-026-80096-x-df7258",
       "date": "2026-11-29",
@@ -107,8 +344,37 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72257-3dec0c",
+      "date": "2026-11-28",
+      "title": "Optical Force Skyrmions",
+      "authors": "Xi Xie, Zhongsheng Man, Nilo Mata-Cervera, Zhenyu Guo, Yu Wang, Changjun Min, Yijie Shen",
+      "institutions": [
+        "Nanyang Technological University",
+        "Chengdu University of Technology",
+        "Centre for Disruptive Photonic Technologies"
+      ],
+      "journal": "Laser & Photonics Review",
+      "doi": "10.1002/lpor.72257",
+      "url": "https://doi.org/10.1002/lpor.72257",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Optical Trapping & Manipulation",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "skyrmion",
+      "summary": "Topological structures constructed by diverse electromagnetic vectors and in multiple dimensions are widely attractive. However, their realization in optical forces, a fundamental vector describing light–matter interactions, remains unexplored. Here, the optical force skyrmion is introduced as a dynamical quasiparticle emerging within the three‐dimensional force field acting on chiral nanoparticles. Structuring optical chirality in a focused field produces Néel‐type skyrmionic force textures associated with a pair of dynamical monopoles with opposite closed‐surface indices. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     }
   ],
   "removed": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }

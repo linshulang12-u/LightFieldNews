@@ -73,5 +73,10 @@
     "src": "covers/nature-nanotechnology.jpg",
     "kind": "cover",
     "credit": "Journal cover · Nature nanotechnology"
+  },
+  "russian physics journal": {
+    "src": "covers/russian-physics-journal.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Russian Physics Journal"
   }
 }
