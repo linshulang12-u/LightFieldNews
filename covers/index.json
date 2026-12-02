@@ -78,5 +78,10 @@
     "src": "covers/russian-physics-journal.jpg",
     "kind": "cover",
     "credit": "Journal cover · Russian Physics Journal"
+  },
+  "the european physical journal b": {
+    "src": "covers/the-european-physical-journal-b.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · The European Physical Journal B"
   }
 }

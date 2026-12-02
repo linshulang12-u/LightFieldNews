@@ -4,9 +4,334 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-02"
   ],
   "articles": [
+    {
+      "id": "10-1016-j-optlastec-2026-117239-444338",
+      "date": "2027-03-01",
+      "title": "Enantiomeric excess controlled tunable topological texture transformations of optical skyrmions and bimerons using structured light",
+      "authors": "Ankita Karmakar, Abhishek Mandal, Maruthi M. Brundavanam",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117239",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117239",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Optical Computing"
+      ],
+      "glyph": "skyrmion",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117100-299baa",
+      "date": "2027-03-01",
+      "title": "Three-dimensional reconstruction of moving objects using learning-based asynchronous structured light",
+      "authors": "Lei Lu, Hua Feng, Zhilong Su, Wei Pan, Dongyang Wang, Peng Li",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117100",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117100",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-chaos-2026-119599-a151c7",
+      "date": "2027-02-01",
+      "title": "Tunable space-time circular Pearcey optical bottles in anomalous dispersive media",
+      "authors": "Xiaojun Lin, Zijing Zhang, Tingting Zhang, Zihan Liu, MiaoXin Huang, Chao Sun, Shengde Liu, Dongmei Deng",
+      "institutions": [],
+      "journal": "Chaos, Solitons &amp; Fractals",
+      "doi": "10.1016/j.chaos.2026.119599",
+      "url": "https://doi.org/10.1016/j.chaos.2026.119599",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams"
+      ],
+      "glyph": "bessel",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ol-616793-bc0d12",
+      "date": "2026-12-01",
+      "title": "Calibration-constrained point cloud fusion for binocular telecentric structured light metrology",
+      "authors": "Fanwei Jiao, Da Li, Xing Zhao",
+      "institutions": [],
+      "journal": "Optics Letters",
+      "doi": "10.1364/ol.616793",
+      "url": "https://doi.org/10.1364/ol.616793",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Sensing & Metrology"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1361-6501-aec8a4-7e3b44",
+      "date": "2026-12-01",
+      "title": "EFDINet：enhanced feature and dynamic interaction network for efficient and lightweight speckle structured light stereo matching",
+      "authors": "Xinjun Zhu, Jing Jiang, Yongfeng Ge, Yaowu Yang, Hongyi Wang, Limei Song",
+      "institutions": [
+        "Tiangong University"
+      ],
+      "journal": "Measurement Science and Technology",
+      "doi": "10.1088/1361-6501/aec8a4",
+      "url": "https://doi.org/10.1088/1361-6501/aec8a4",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Wavefront Shaping & Scattering",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "speckle",
+      "summary": "Binocular speckle structured light stereo matching has been widely used in three-dimensional measurement of textureless scene by actively projecting pseudo-random speckle patterns. However, existing lightweight deep learning models specifically designed for speckle structured light stereo matching still face challenges in balancing matching accuracy and computational efficiency. To address these challenges, we propose EFDINet (Enhanced Feature and Dynamic Interaction Network), an enhanced lightweight network for edge device speckle structured light stereo matching. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/measurement-science-and-technology.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Measurement Science and Technology"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1402-4896-aec904-4bf6a5",
+      "date": "2026-12-01",
+      "title": "Quasi-Eigenmodes for turbulence-resistant vortex beam communications",
+      "authors": "Juntao Fang, Yun Zhu, Jicheng Wang, Mengze Li, Sergei Khakhomov, Zheng-Da Hu",
+      "institutions": [
+        "Jiangnan University",
+        "Nanjing University of Science and Technology",
+        "Francisk Skorina Gomel State University"
+      ],
+      "journal": "Physica Scripta",
+      "doi": "10.1088/1402-4896/aec904",
+      "url": "https://doi.org/10.1088/1402-4896/aec904",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Wavefront Shaping & Scattering",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Vortex beams carrying orbital angular momentum (OAM) are essential for high-capacity free-space optical communications, yet their helical phase structure is severely distorted by atmospheric turbulence, inducing mode crosstalk and degrading system performance. Although turbulence eigenmodes that remain invariant through the channel offer a potential remedy, existing pixel-based determination methods are computationally prohibitive. Here we develop an analytical framework that constructs the average transmission matrix of atmospheric turbulence directly in the OAM modal basis for pure vortex beams. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s00340-026-08754-6-c2285c",
+      "date": "2026-12-01",
+      "title": "Pixelated optical modulation in phase space",
+      "authors": "Hao Zhang",
+      "institutions": [],
+      "journal": "Applied Physics B",
+      "doi": "10.1007/s00340-026-08754-6",
+      "url": "https://doi.org/10.1007/s00340-026-08754-6",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Theory & Simulation"
+      ],
+      "glyph": "slm",
+      "summary": "Pixelated optical modulators are widely used for dynamic wavefront control in computer-generated holography, structured light generation, and diffractive optical systems. However, the diffraction characteristics induced by pixelated structures cannot be fully described by ideal band-limited field models that neglect physical pixel apertures. Here, we develop a phase-space framework to analyze pixelated optical modulation and diffraction. By introducing the mathematical representation of pixelated modulation, we reveal how the pixel aperture and lattice structure modify the space–frequency distribution of optical fields. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/applied-physics-b.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Applied Physics B"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-ijleo-2026-173001-88ce4f",
+      "date": "2026-12-01",
+      "title": "Inter-line coherence of kerr soliton microcombs in free-space optical links: Role of the soliton state and detuning",
+      "authors": "Amadou Soumahoro, Douatia Koné, Aladji Kamagaté",
+      "institutions": [],
+      "journal": "Optik",
+      "doi": "10.1016/j.ijleo.2026.173001",
+      "url": "https://doi.org/10.1016/j.ijleo.2026.173001",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Nonlinear & Quantum Structured Light",
+        "Optical Communication"
+      ],
+      "glyph": "skyrmion",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optcom-2026-134041-160ca0",
+      "date": "2026-12-01",
+      "title": "High-intensity nano-beams between array of micro-columns induced by power flow vector vortices",
+      "authors": "Song Zhou, Yimin Wang",
+      "institutions": [],
+      "journal": "Optics Communications",
+      "doi": "10.1016/j.optcom.2026.134041",
+      "url": "https://doi.org/10.1016/j.optcom.2026.134041",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Strong-Field & Ultrafast"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-prj-612499-9cd17d",
+      "date": "2026-12-01",
+      "title": "Micro/nano 3D-printed dielectric metasurface for polarization-insensitive complex-amplitude holography",
+      "authors": "Yuncheng Liu, Xinger wang, Ning Zhican, Zhang Mingduo, Aofei Mao, Jiao Binzhang, Gao Hui, Wei Xiong",
+      "institutions": [],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.612499",
+      "url": "https://doi.org/10.1364/prj.612499",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ol-618588-dc0da8",
+      "date": "2026-12-01",
+      "title": "Adjustment-Free Cylindrical Vector Random Fiber Laser with Replica Symmetry Breaking",
+      "authors": "Zhiwei Sun, Yang Jiang, Rui Ding, Hongtao Li, Benli Yu, Liang Lu, Jialiang Lv",
+      "institutions": [],
+      "journal": "Optics Letters",
+      "doi": "10.1364/ol.618588",
+      "url": "https://doi.org/10.1364/ol.618588",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s00340-026-08746-6-7782af",
+      "date": "2026-12-01",
+      "title": "Multi-wavelength speckle-illumination digital holography for parasitic-reflection suppression and extended-range surface-height measurement",
+      "authors": "Antonius Schiebelbein, Tobias Schmitt-Manderbach, Daniel Bublitz, Dirk Seidel, Giancarlo Pedrini, Stephan Reichelt",
+      "institutions": [],
+      "journal": "Applied Physics B",
+      "doi": "10.1007/s00340-026-08746-6",
+      "url": "https://doi.org/10.1007/s00340-026-08746-6",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Wavefront Shaping & Scattering",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "slm",
+      "summary": "Digital holography enables full-field surface reconstruction with high axial sensitivity, but coherent illumination makes it susceptible to parasitic reflections. We present a multi-wavelength method using spatially diverse speckle illumination to suppress reflections from axially displaced interfaces while extending the unambiguous height range. At each wavelength, phase-shifting holograms are recorded for independent speckle realizations. The reconstructed object fields are calibrated with matching mirror-reference fields and coherently averaged. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/applied-physics-b.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Applied Physics B"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1186-s43074-026-00295-7-b8a618",
+      "date": "2026-12-01",
+      "title": "Metasurface-controlled photogeneration for high-uniformity small-pixel InAs/InAsSb infrared focal plane arrays",
+      "authors": "Haipeng Wang, Yuxiao Zou, Linwei Song, Hongfu Li, Biao Yue, Gongrong Deng, Xiaodan Gong, Tao Zhang, Yudong Liu, Xiaoguang Li, Cheng Chi, Yongtian Wang, Zheng Wang, Jincheng Kong, Weitao Song",
+      "institutions": [],
+      "journal": "PhotoniX",
+      "doi": "10.1186/s43074-026-00295-7",
+      "url": "https://doi.org/10.1186/s43074-026-00295-7",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Tight Focusing & Focal Fields",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "meta",
+      "summary": "Infrared focal plane arrays (IRFPAs) require high quantum efficiency, low dark current, elevated-temperature operation, high spatial uniformity, and reduced pixel pitch. However, these metrics are strongly coupled because photon absorption and carrier transport are governed by the same absorber thickness. Here, we reported a back-end-compatible metasurface integrated on the InAs/InAsSb nBn IRFPA. This metasurface controls optical-field confinement and photogeneration within the absorber without increasing the active volume. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
     {
       "id": "10-1364-josaa-623732-b2c86a",
       "date": "2026-11-30",
@@ -245,6 +570,86 @@
       "source": "crossref"
     },
     {
+      "id": "10-1063-5-0364149-3095c8",
+      "date": "2026-11-30",
+      "title": "Spin-decoupled all-silicon metasurfaces for tailorable terahertz skyrmions",
+      "authors": "Hui Li, Yixuan He, Wenhui Xu, Jianwen Gao, Yang Ren, Feng Qiu, Yan Zhang, Jianquan Yao",
+      "institutions": [
+        "Yunnan University",
+        "Beijing Normal University",
+        "Tianjin University"
+      ],
+      "journal": "Applied Physics Letters",
+      "doi": "10.1063/5.0364149",
+      "url": "https://doi.org/10.1063/5.0364149",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Optical skyrmions, topologically nontrivial polarization textures that wrap the Poincaré sphere, are promising carriers for robust high-dimensional information encoding, yet their compact and versatile generation in the terahertz (THz) band remains challenging. Here, we propose and experimentally demonstrate single-layer all-silicon spin-decoupled metasurfaces that generate THz skyrmions with design-level control of the texture type and helicity. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1103-kf4s-654k-46eee8",
+      "date": "2026-11-30",
+      "title": "Wavefront shaping of terahertz radiation using two-color flying-focus pulses with time-dependent focal velocities",
+      "authors": "A. L. Elliott, H. S. Markland, Kyle G. Miller, Spencer W. Jolly, J. J. Pigeon, John P. Palastro",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/kf4s-654k",
+      "url": "https://doi.org/10.1103/kf4s-654k",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Space-Time Wave Packets",
+        "Wavefront Shaping & Scattering",
+        "Theory & Simulation"
+      ],
+      "glyph": "stwp",
+      "summary": "Properly phased two-color laser pulses drive photoionization currents that emit broadband THz radiation. With a conventional two-color pulse, the ionization front travels at a nearly constant superluminal velocity, generating THz radiation with conical wavefronts at a Cherenkov-like angle. Here we show that the dynamic intensity peak of a two-color ultrashort flying-focus pulse can be used to control the shape of the THz wavefronts. Simulations demonstrate that non-uniform motion of the intensity peak and the ionization front it drives result in a time-dependent emission angle that determines the wavefront shape. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-lpor-72299-71136b",
+      "date": "2026-11-30",
+      "title": "Exploring the Potential of Random Lasers for Vector Beam Generation and Optical Encryption",
+      "authors": "Mengdi Li, Liming Gao, XianLong Liu, Lin Liu, Yangjian Cai, Yuan Wan",
+      "institutions": [
+        "School of Physical Science and Technology &amp"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72299",
+      "url": "https://doi.org/10.1002/lpor.72299",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "SLM, DMD & Holography",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "Partially coherent vector beams have garnered considerable attention due to their advantages in suppressing speckle effects and overcoming beam wander and intensity fluctuations caused by atmospheric turbulence. However, as a type of partially coherent light, random lasers, which are often overlooked as light sources for generating partially coherent vector beams, deserve further exploration. This study investigates the potential of random lasers for generating partially coherent vector beams and their applications in optical encryption. First, a liquid crystal random laser enhanced by gold nanoparticles was employed to generate partially coherent light. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1038-s41598-026-80096-x-df7258",
       "date": "2026-11-29",
       "title": "A frequency-selective metasurface retaining independent bandstop and reflective cross-polarization conversion functionalities with reduced backscattering",
@@ -287,6 +692,58 @@
       "summary": "To realize reconfigurable control of near‐field surface plasmon (SP) propagation in the terahertz regime, we propose a toroidal dipole (TD) metasurface composed of complementary split‐ring resonator (CSRR) integrated with the phase‐change material Ge 2 Sb 2 Te 5 (GST). The near‐field electromagnetic response and phase‐change‐enabled modulation mechanism of the metasurface are systematically investigated through a combination of simulations and experimental characterizations. The results show that the CSRR metasurface supports pronounced SP propagation and exhibits a coupling‐induced TD resonance at 0.72 THz. …",
       "why": "",
       "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1140-epjb-s10051-026-01316-x-9786f9",
+      "date": "2026-11-29",
+      "title": "Impact of an additional dispersion coefficient on localized wave profiles and modulation instability in nonlinear modulating electrical transmission lines",
+      "authors": "Yakada Salathiel, Djidere Ahmadou, Douvagai Douvagai, Mibaile Justin, Doka Yamigno Serge, Kofane Timoleon Crepin",
+      "institutions": [],
+      "journal": "The European Physical Journal B",
+      "doi": "10.1140/epjb/s10051-026-01316-x",
+      "url": "https://doi.org/10.1140/epjb/s10051-026-01316-x",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Light Bullets & X-Waves"
+      ],
+      "glyph": "bullet",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/the-european-physical-journal-b.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · The European Physical Journal B"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-nap2-70389-4153d0",
+      "date": "2026-11-29",
+      "title": "Metasurface‐Enabled See‐Through Contact Lenses",
+      "authors": "Yuhui Gan, Andrea Di Falco",
+      "institutions": [
+        "School of Physics and Astronomy University of St Andrews St Andrews UK"
+      ],
+      "journal": "Nanophotonics",
+      "doi": "10.1002/nap2.70389",
+      "url": "https://doi.org/10.1002/nap2.70389",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography",
+        "Displays, Security & AR"
+      ],
+      "glyph": "meta",
+      "summary": "Contact lenses are the ultimate wearable optics platform, placing directly on the eye of the wearer a desired optical functionality, in an unobtrusive and lightweight form factor. Metasurfaces are ultrathin materials hosting regular distributions of features at the nanoscales, which offer unique opportunities to design contact lenses with superior performance. Yet, despite rapid advances in nanophotonics, translating metasurface technology to contact lenses has remained elusive because optical components must simultaneously be transparent, flexible, conformable, and compatible with natural vision. …",
+      "why": "",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -376,5 +833,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
