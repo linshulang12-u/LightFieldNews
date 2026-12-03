@@ -4,7 +4,7 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-12-02"
+    "2026-12-03"
   ],
   "articles": [
     {
@@ -72,6 +72,275 @@
       "pick": false,
       "feature": false,
       "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-compag-2026-112752-daf8ae",
+      "date": "2027-02-01",
+      "title": "Recent advances in structured light imaging for food and agriculture applications",
+      "authors": "Laraib Naqvi, Lingling Liu, Beiwen Li",
+      "institutions": [],
+      "journal": "Computers and Electronics in Agriculture",
+      "doi": "10.1016/j.compag.2026.112752",
+      "url": "https://doi.org/10.1016/j.compag.2026.112752",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Microscopy & Imaging",
+        "Reviews"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-15302-frontphys-2027-045203-808467",
+      "date": "2027-01-01",
+      "title": "VO 2 metasurfaces for reconfigurable generation of vortex beams",
+      "authors": "Abdul Jalal, Yichun Chen, Weifeng Zeng, Yuandong Huang, Jian Feng, Jinlong Lu, Shihao Ding, Shupeng Deng, Mojtaba Moghaddasi, Shibiao Wei, Chuyu Zhong, Hui Li, Nannan Li",
+      "institutions": [],
+      "journal": "Frontiers of Physics",
+      "doi": "10.15302/frontphys.2027.045203",
+      "url": "https://doi.org/10.15302/frontphys.2027.045203",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Metasurfaces & Flat Optics"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/frontiers-of-physics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Frontiers of Physics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1402-4896-aec9a6-edd99d",
+      "date": "2026-12-02",
+      "title": "Vanadium dioxide based reconfigurable metasurface for broadband vortex beam generation",
+      "authors": "Weiyu Luo, Mo Yang, Fangrong Hu, Lizhen Zeng, Mingzhu Jiang, Longhui Zhang, Ziheng Zhi, Chenxi Liu",
+      "institutions": [
+        "Guilin University of Electronic Technology",
+        "North China Institute of Aerospace Engineering"
+      ],
+      "journal": "Physica Scripta",
+      "doi": "10.1088/1402-4896/aec9a6",
+      "url": "https://doi.org/10.1088/1402-4896/aec9a6",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "We present a reconfigurable terahertz (THz) metasurface based on vanadium dioxide (VO 2 ), enabling temperature-controlled wavefront switching between co-polarization and cross-polarization states in transmission mode. When VO 2 is in the metallic state, the device achieves co-polarized transmission in the 0.4-0.7 THz band, generating a vortex beam with an orbital angular momentum (OAM) order of 1. In the insulating state, it achieves cross-polarized transmission in the 0.6-1.2 THz band, generating an OAM order of 2. The OAM mode purities for both channels exceeds 0.76, reaching a maximum of 0.84. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0347804-fd5709",
+      "date": "2026-12-02",
+      "title": "Room-temperature electric-field-driven wide-range modulation of optical spin polarization in InGaAs quantum dots via dual GaNAs spin-filtering layers",
+      "authors": "Hiroto Kise, Kyota Nakadate, Yuma Suzuki, Ayano Morita, Junichi Takayama, Akihiro Murayama, Satoshi Hiura",
+      "institutions": [
+        "Hokkaido University"
+      ],
+      "journal": "Applied Physics Letters",
+      "doi": "10.1063/5.0347804",
+      "url": "https://doi.org/10.1063/5.0347804",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
+      "summary": "We demonstrate significant room-temperature modulation of the photoluminescence (PL) circular polarization degree (CPD) in InGaAs quantum dots (QDs) via electric-field control of a hybrid nanostructure with dual GaNAs spin-filtering layers. To address the limitation of conventional structures using a single spin-filtering layer, where the injection of depolarized electron spins from GaAs barriers restricts the maximum CPD, we developed a symmetric structure featuring GaNAs quantum wells (QWs) both above and below the QD active layer. By applying an electric field to tune the band potential and energy-level alignment, we manipulated the CPD from 10% to 60% at 294 K. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1402-4896-aec9d3-f17387",
+      "date": "2026-12-02",
+      "title": "Quad-Band Single-layer Transmission-Type Metasurface-based polarization converter",
+      "authors": "Ajeet Kumar Rathor, Jeet Ghosh, Raghuvir Tomar, Deepak Nair",
+      "institutions": [
+        "The LNM Institute of Information Technology"
+      ],
+      "journal": "Physica Scripta",
+      "doi": "10.1088/1402-4896/aec9d3",
+      "url": "https://doi.org/10.1088/1402-4896/aec9d3",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "vector",
+      "summary": "This work presents a single-layer transmissive-type quad-band multi-functional polarization-converting metasurface (QM-PCM) for both linear and circular polarization using a novel design. The proposed structure demonstrates dual-band transmissive cross-polarization conversion, rotating the incident linear polarization to its orthogonal state over the 6.74 − 6.81 GHz and 7.57 − 7.76 GHz bands. In addition, this design also achieves linear to circular polarization conversion at 3.93 − 3.98 GHz and 6.98 − 7.27 GHz frequency bands. The proposed QMPCM is a single-layer structure with overall dimensions (0.18 × 0.18 × 0.02)λ 0 3 . …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-620673-3f3ac0",
+      "date": "2026-12-02",
+      "title": "Atmospheric propagation performance of ring Airy beams with a spiral-conical composite phase modulation",
+      "authors": "Qiwei Peng, Xianwei Huang, Zian Su, Yanfei Zeng, Yanfeng Bai, Xiquan Fu",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.620673",
+      "url": "https://doi.org/10.1364/oe.620673",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "Turbulence & Free-Space Links"
+      ],
+      "glyph": "bessel",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1402-4896-aec999-558a8d",
+      "date": "2026-12-02",
+      "title": "Dynamic manipulation of terahertz spoof surface wave wavefront enabled with reconfigurable GST metasurfaces",
+      "authors": "Jiapeng Wang, Mingzhong Wu, Yue Zhou, Xun-jun He",
+      "institutions": [
+        "Harbin University of Science and Technology"
+      ],
+      "journal": "Physica Scripta",
+      "doi": "10.1088/1402-4896/aec999",
+      "url": "https://doi.org/10.1088/1402-4896/aec999",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "bessel",
+      "summary": "The manipulation of terahertz spoof surface waves holds significant potential applications in integrated photonic. However, most existing metasurfaces are limited by fixed structures and functionalities, which are unable to realize dynamic control of terahertz spoof surface wave. In this paper, a light induced reconfigurable metasurface is presented, which integrates Ge₂Sb₂Te₅(GST), a phase-change material, to achieve on-chip dynamic wavefront control. The metasurface is composed of multiple nested and stacked split-ring resonators (SRRs) meta-atoms. By independently rotating two nested metallic SRRs, complete 2π phase coverages can be obtained at two distinct frequencies. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72272-058351",
+      "date": "2026-12-02",
+      "title": "Tailoring Torus‐Knot Spatial Winding in X‐Ray Lissajous Fields via Nonlinear Thomson Scattering",
+      "authors": "Honggeng Wang, Fan Li, Kai‐Hong Zhuang, Baifei Shen, Yue‐Yue Chen",
+      "institutions": [
+        "Department of Physics Shanghai Normal University Shanghai China"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72272",
+      "url": "https://doi.org/10.1002/lpor.72272",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Nonlinear & Quantum Structured Light",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Bichromatic Lissajous polarization fields provide a natural platform for constructing spatially wound optical textures, yet their extension to the x‐ray regime remains challenging. Here, we propose a source‐driven scheme based on nonlinear Thomson scattering of a relativistic electron sheet by counter‐rotating and Laguerre–Gaussian (LG) pulses, and demonstrate the generation and tailoring of torus‐knot spatial winding in x‐ray Lissajous fields. Their interaction generates broadband x‐ray vortex harmonic pairs with alternating helicities and controllable orbital angular momenta (OAMs), whereas the third harmonic is suppressed by the bicircular selection rules. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1402-4896-aec99e-207104",
+      "date": "2026-12-02",
+      "title": "Spin-multiplexed and incident angle-dependent terahertz image edge detection based on extrinsic chirality in metasurface",
+      "authors": "Yuxin Tang, Hongjun Chen, Jianming Li, Jie Li, Shichao Zhao, Li Luo, Tingting Tang, Hang Xu, Jianquan Yao",
+      "institutions": [
+        "Chengdu University of Information Technology",
+        "Tianjin University"
+      ],
+      "journal": "Physica Scripta",
+      "doi": "10.1088/1402-4896/aec99e",
+      "url": "https://doi.org/10.1088/1402-4896/aec99e",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "Extrinsically chiral metasurfaces can introduce pronounced chiral responses in planar structures without intrinsic chirality, making them attractive for incident angle-dependent spin-selective light manipulation. Here, we propose a transmissive all-dielectric terahertz metasurface for incident angle-dependent image edge detection. Owing to the extrinsic chiral response, the metasurface enables edge-enhanced imaging under oblique incidence of a right-handed circularly polarized wave near 0.69 THz, while preserving bright-field imaging under left-handed circularly polarized incidence. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1361-6463-aec96b-2eaaf9",
+      "date": "2026-12-02",
+      "title": "Spin–angle-locked 3D-OAM metasurface holographic encryption",
+      "authors": "Jiawei Fu, Yougang Ke, Peng Yang, Linzhou Zeng, Xinhuai Gu, Jingqing Yu, Sini Xiao, Yingqun Xiao, Dong Huang, Shuo Sun, Jin Li",
+      "institutions": [
+        "Hunan Institute of Science and Technology",
+        "Westlake University",
+        "China Jiliang University"
+      ],
+      "journal": "Journal of Physics D: Applied Physics",
+      "doi": "10.1088/1361-6463/aec96b",
+      "url": "https://doi.org/10.1088/1361-6463/aec96b",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Non-Diffracting & Accelerating Beams",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Orbital angular momentum (OAM) offers a route to high-capacity holographic multiplexing and optical encryption via its orthogonal helical modes. However, conventional OAM schemes face three challenges: inherent rotational symmetry, interplane crosstalk, and limited joint use of macroscopic and microscopic decoding parameters. Here, we propose a spin–angle-locked 3D-OAM metasurface holographic encryption paradigm designed to address these limitations. Through Dirac sampling and a Gerchberg–Saxton algorithm, we generate base holographic phases for multi-plane reconstruction. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-physics-d-applied-physics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Physics D: Applied Physics"
+      },
       "source": "crossref"
     },
     {
@@ -331,6 +600,102 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optcom-2026-134064-2496d9",
+      "date": "2026-12-01",
+      "title": "Generation and mode detection of pin-like optical vector vortex beams based on spatial light modulators",
+      "authors": "Ruijian Li, Yuan Ren, Tong Liu, Zhengliang Liu",
+      "institutions": [],
+      "journal": "Optics Communications",
+      "doi": "10.1016/j.optcom.2026.134064",
+      "url": "https://doi.org/10.1016/j.optcom.2026.134064",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-saa-2026-129247-deb775",
+      "date": "2026-12-01",
+      "title": "Photocuring gradient-driven monomer-excimer evolution and dynamic Nd3+ sensitization for spatiotemporal optical encryption",
+      "authors": "Yang Li, Yongchao Huang, Yi Wang, Yanyan Li, Ye Tian, Yuanyuan Bai, Ming Feng, Feng Song",
+      "institutions": [],
+      "journal": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy",
+      "doi": "10.1016/j.saa.2026.129247",
+      "url": "https://doi.org/10.1016/j.saa.2026.129247",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Displays, Security & AR"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-01973-a0b024",
+      "date": "2026-12-01",
+      "title": "Revisiting \"Edge States\" in Photonic Time Crystals: The Role of Dispersion",
+      "authors": "Bryce Dixon, Calvin M. Hooper, Ian R. Hooper, Simon A. R. Horsley",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.01973",
+      "url": "https://arxiv.org/abs/2612.01973",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Time-Varying Media & Temporal Interfaces",
+        "Topological Light (Skyrmions & Knots)",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "timevary",
+      "summary": "An interface between spatially periodic media can support edge states, their presence depending on the value of a topological index. Previous work has shown the existence of analogous states at temporal interfaces between periodically modulated materials, which we refer to as temporal localisations. Here we revisit the theory of temporal localisations in non-dispersive time-modulated media before extending this to a material with a simple resonant response. We show that the modifications due to dispersion mean that temporal localisations either require an extreme fine tuning of the input state, or occur within an incomplete band gap, leading to oscillations that do not decay in time. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-01282-c7187f",
+      "date": "2026-12-01",
+      "title": "Three-Dimensional Multimode Open-System Theory and Experiments on Orbital-Angular-Momentum Biphotons",
+      "authors": "Chang-Wei Lin, Yi-Ting Ma, Yong-Fan Chen",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.01282",
+      "url": "https://arxiv.org/abs/2612.01282",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Nonlinear & Quantum Structured Light",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "We develop a three-dimensional (3D) multimode open-system quantum framework for structured biphoton generation via spontaneous four-wave mixing in cold atomic ensembles. By combining the Heisenberg--Langevin and 3D Maxwell--Schrödinger equations with a Laguerre--Gaussian mode expansion, the theory incorporates both transverse multimode propagation and atomic quantum noise, predicting absolute mode-resolved generation rates, pairing ratios, and temporal cross-correlations. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1364-josaa-623732-b2c86a",
@@ -650,6 +1015,131 @@
       "source": "crossref"
     },
     {
+      "id": "https-arxiv-org-abs-2612-00295-b20df5",
+      "date": "2026-11-30",
+      "title": "Analytical approach to the self-healing of perfect optical vortex beams",
+      "authors": "Bikash Kumar Das, Camilo Granados",
+      "institutions": [],
+      "journal": "arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.00295",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Non-Diffracting & Accelerating Beams",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Spatially structured light possesses a self-healing property that enables it to partially restore its original intensity distribution, even after an obstacle has blocked a portion of its intensity. Perfect optical vortex beams, a class of structured light characterized by topological charge-independent intensity distribution and unique self-focusing capability, have found diverse applications. In this work, we derive a closed-form expression for the Fresnel propagation of a perfect optical vortex beam partially obstructed by an obstacle, and use it to describe the self-healing of the beam analytically. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-oe-618765-2615ab",
+      "date": "2026-11-30",
+      "title": "Implementation of a wide-range OAM interferometer using a multifocal vortex array",
+      "authors": "zixin Xu, Duo Deng, Xinyao Liu, Zhenjun Yang, 庞兆广 Pang Zhaoguang, Yan Li",
+      "institutions": [
+        "Harbin Institute of Technology"
+      ],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.618765",
+      "url": "https://doi.org/10.1364/oe.618765",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Characterization & Metrology",
+        "Sensing & Metrology"
+      ],
+      "glyph": "vortex",
+      "summary": "Remote sensing based on optical orbital angular momentum (OAM) has attracted considerable attention in recent years, particularly for high-precision displacement measurement. Nevertheless, while OAM interferometers offer high measurement precision, their measurement range is constrained by the rotational period ambiguity inherent in interferograms. Here, we propose a multifocal interferogram-azimuthal-rotation-type OAM interferometer, consisting of a multifocal vortex array and a spherical wave. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-oe-618150-7f3728",
+      "date": "2026-11-30",
+      "title": "Hyperboloid Airy wavepacket: full spatiotemporal abrupt autofocusing in normally dispersive media",
+      "authors": "Zhoulin Ding",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.618150",
+      "url": "https://doi.org/10.1364/oe.618150",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Light Bullets & X-Waves",
+        "Non-Diffracting & Accelerating Beams",
+        "SLM, DMD & Holography",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "bullet",
+      "summary": "Full spatiotemporal abrupt autofocusing provides a precise energy-localization scheme for high-resolution imaging and ultrafast laser processing. While spherical Airy wavepackets enable this phenomenon in anomalously dispersive media, a mechanism for achieving it in normally dispersive media remains elusive. Here, we propose a hyperboloid Airy wavepacket that realizes full spatiotemporal abrupt autofocusing in normally dispersive media. By incorporating a hyperboloid spatiotemporal variable into the Airy structure, the proposed design couples the field distributions in spatial and temporal degrees of freedom. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2611-41647-a2b890",
+      "date": "2026-11-30",
+      "title": "Entanglement swapping through a spin-orbit hybrid qubit interface",
+      "authors": "Javier Fernández, Philipp Oleynik, Kiki Dekkers, Maddox Aherin, Lorenzo Marrucci, Bruno Piccirillo, Filippo Cardano, Gerard J. Machado, Adam Vallés, Andrew Forbes, Jonathan Leach",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2611.41647",
+      "url": "https://arxiv.org/abs/2611.41647",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "The fragility of orbital angular momentum (OAM) complicates distributing spatial-mode entanglement over long distances. In both optical fibre and turbulent free space, polarization is far more resilient, but only offers access to two dimensions. We realize an entanglement-swapping node designed to combine the high dimensions of OAM with the resilience of polarization: two OAM-entangled photon pairs are generated by spontaneous parametric down-conversion in a single crystal, and the intermediary photons are mapped onto polarization qubits by q-plates and single-mode fibre coupling before interfering at a beam splitter. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2611-40271-8c715e",
+      "date": "2026-11-30",
+      "title": "Enhanced Parallel Quantum Sensing via Intensity-Tailored Optical Addressing",
+      "authors": "Yu-Xuan He, Ya-Nan Lu, Zhi-Yun Zheng, Jia-Hao Tian, Yan-Qing Liu, Bin-Xiang Qi, Dong-Ling Deng, Lu-Ming Duan, Pan-Yu Hou",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2611.40271",
+      "url": "https://arxiv.org/abs/2611.40271",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Optical Communication"
+      ],
+      "glyph": "slm",
+      "summary": "Parallel quantum sensing enables simultaneous measurements at spatially distributed locations, but heterogeneous optical responses and limited excitation power constrain the number and precision of accessible spatial comparisons. Here we demonstrate parallel quantum sensing with nitrogen-vacancy centers in nanodiamonds by tailoring the position and intensity of each excitation beam. Using a spatial light modulator, we selectively illuminate individual nanodiamonds and adapt their excitation intensities through fluorescence feedback to compensate for variations in their optical responses. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
       "id": "10-1038-s41598-026-80096-x-df7258",
       "date": "2026-11-29",
       "title": "A frequency-selective metasurface retaining independent bandstop and reflective cross-polarization conversion functionalities with reduced backscattering",
@@ -830,8 +1320,35 @@
       "feature": false,
       "fig": null,
       "source": "openalex"
+    },
+    {
+      "id": "10-1364-oe-606567-6cdcaf",
+      "date": "2026-11-16",
+      "title": "Dynamic coherent diffractive imaging using only a support constraint in the complex plane",
+      "authors": "Tian Y, Tsuchiya T, Chen-Wiegart YK, Espinosa HD, Kunai Y, Barbastathis G",
+      "institutions": [
+        "Massachusetts Institute of Technology",
+        "Center for Computational Science and Engineering",
+        "Fujikura Ltd"
+      ],
+      "journal": "Optics express",
+      "doi": "10.1364/oe.606567",
+      "url": "https://doi.org/10.1364/oe.606567",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "slm",
+      "summary": "We are interested in the problem of reconstructing the phase trajectory of a dynamic sample from its diffraction movie, a problem that becomes prominent when validating each frame by metrology is not practical. We show that a bounded temporal increment prior on the sample dynamics is by itself sufficient to reconstruct a time-varying phase object from a Fresnel diffraction movie, under the thin-film approximation. The time evolution of the field is factorized by a multiplicative inter-frame update factor, and a bound on the complex-plane support of this factor simultaneously limits the inter-frame phase increment and keeps the absorption at each pixel from decreasing. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
     }
   ],
   "removed": [],
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }
