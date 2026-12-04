@@ -4,7 +4,7 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-12-03"
+    "2026-12-04"
   ],
   "articles": [
     {
@@ -45,6 +45,28 @@
         "Other Light-Field Topics"
       ],
       "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117316-1c9f82",
+      "date": "2027-03-01",
+      "title": "Efficient nanosecond laser milling of reaction-bonded silicon carbide based on SLM flat-top beam shaping",
+      "authors": "Manxiao Zhang, Xiaoxiao Chen, Weijie Deng, Hailing Chen, Qi Li, Wenwu Zhang",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117316",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117316",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography"
+      ],
+      "glyph": "slm",
       "summary": "",
       "why": "",
       "pick": false,
@@ -122,6 +144,260 @@
         "kind": "cover",
         "credit": "Journal cover · Frontiers of Physics"
       },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-advs-79078-bb4ed3",
+      "date": "2026-12-03",
+      "title": "High-Density Optical Skyrmion-Based Arithmetic Using Singularities",
+      "authors": "Wang AA, Cai Y, He C",
+      "institutions": [
+        "University of Oxford"
+      ],
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79078",
+      "url": "https://doi.org/10.1002/advs.79078",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Optical Computing",
+        "Reviews"
+      ],
+      "glyph": "skyrmion",
+      "summary": "Recent advances in structured light have enabled perturbation-resilient integer arithmetic using optical skyrmions, opening a new paradigm for digital photonic information processing. However, passive implementations demonstrated to date realize two fixed operations on the skyrmion number per component, raising the question of how their arithmetic capacity may be expanded. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1038-s44431-026-00053-6-f45d67",
+      "date": "2026-12-03",
+      "title": "New opportunities for topological light in self-assembled ferroelectric nematic spherulites",
+      "authors": "Le Zhou, Ke Xu, Shengzhu Yi, Pouya Nosratkhah, Sijie Liu, Tingjun Zhong, Kristiaan Neyts",
+      "institutions": [],
+      "journal": "npj Soft Matter",
+      "doi": "10.1038/s44431-026-00053-6",
+      "url": "https://doi.org/10.1038/s44431-026-00053-6",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Topological Light (Skyrmions & Knots)",
+        "Optical Communication",
+        "Reviews"
+      ],
+      "glyph": "skyrmion",
+      "summary": "Topological optical fields enable information encoding and manipulation through phase, polarization, and orbital angular momentum (OAM), with applications in high-dimensional information processing, topological photonics, and quantum optics. However, conventional generation methods based on metasurfaces, spatial light modulators (SLMs), and patterned liquid crystals (LCs), often require complex fabrication or external control. Self-assembled ferroelectric nematic (N F ) spherulites provide a simpler material route. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-oe-65-12-123101-4afd83",
+      "date": "2026-12-03",
+      "title": "Hilbert-transform-initialized phase recovery for optical vortex topology analysis in speckle imaging",
+      "authors": "Sepideh Alimohammadi, Sean J. Kirkpatrick",
+      "institutions": [
+        "Michigan Technological University"
+      ],
+      "journal": "Optical Engineering",
+      "doi": "10.1117/1.oe.65.12.123101",
+      "url": "https://doi.org/10.1117/1.oe.65.12.123101",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Spatiotemporal Measurement",
+        "Vortex & OAM Beams",
+        "Wavefront Shaping & Scattering",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "stmeas",
+      "summary": "Recovering phase information from speckle intensity measurements is essential for characterizing optical vortices and other fine-scale features of scattered optical fields. We investigate a Hilbert-transform-based initialization strategy for improving phase reconstruction accuracy and optical vortex recovery in speckle imaging. The proposed approach applies sequential Hilbert transforms along two orthogonal directions to generate an initial phase estimate, followed by gradient-descent refinement. Performance was evaluated using simulated and experimental speckle fields and compared with inverse fast Fourier transform-based initialization. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-optoelectronics1010007-3a6e0c",
+      "date": "2026-12-03",
+      "title": "Improvements to Photophoretic Optical Trapping-Based Holography via Retroreflectors",
+      "authors": "Ian A. Garcia, Kun Hua, Bohong Zhang, Xiaomin Jin",
+      "institutions": [
+        "California State Polytechnic University"
+      ],
+      "journal": "Optoelectronics",
+      "doi": "10.3390/optoelectronics1010007",
+      "url": "https://doi.org/10.3390/optoelectronics1010007",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Optical Trapping & Manipulation"
+      ],
+      "glyph": "slm",
+      "summary": "Commercially available holographic technology is largely limited to 2D projection-based methods, which suffer from restricted viewing angles and low spatial bandwidth. True 3D holograms are therefore needed. Recent research has demonstrated that photophoretic optical trapping (POT)—using a focused laser to suspend a small reflective particle in midair—can generate true 3D holograms by rapidly moving particles through space. However, this approach has two key drawbacks: a high laser-power requirement (>48 mW) and inconsistent particle trapping durations. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-617936-22ff3d",
+      "date": "2026-12-03",
+      "title": "Frustrated Tunneling Ionization in Laguerre-Gaussian Optical Vortices: Helicity-Dependent Dynamics",
+      "authors": "Shaikhah Almousa, Andreas Lyras, Omar Aldossary, Vassilis Lembessis",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.617936",
+      "url": "https://doi.org/10.1364/oe.617936",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-oe-65-12-128101-919e4d",
+      "date": "2026-12-03",
+      "title": "Rotating Poincaré beams for free-space communications",
+      "authors": "Carlos Cardoso-Isidoro, Eli Mayes, Enrique J. Galvez",
+      "institutions": [
+        "Colgate University"
+      ],
+      "journal": "Optical Engineering",
+      "doi": "10.1117/1.oe.65.12.128101",
+      "url": "https://doi.org/10.1117/1.oe.65.12.128101",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Transverse modes of Poincaré beams arising from nonseparable superpositions of spatial orbital angular momentum modes and polarization provide a unique way to visualize and distinguish states within their unbounded mode space. This rich state space, also recognized for bearing Skyrmionic patterns of polarization, makes these beams particularly promising for free-space optical communications. However, practical experiments that differentiate the states of these beams often rely on complex optical setups and equipment, or advanced classification algorithms. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1126-science-aek6411-3895c5",
+      "date": "2026-12-03",
+      "title": "About time: Observation of time reflection at optical frequencies",
+      "authors": "Ohad Segal, Noa Konforty, Oded Schiller, Maxwell J. Tolchin, Tony Yasniger, Michael Birk, Alexander Palatnik, Soham Saha, Pavel Sidorenko, Jon-Paul Maria, Yonatan Plotnik, Mordechai Segev",
+      "institutions": [
+        "Technion-Israel Institute of Technology",
+        "Solid State Institute",
+        "Pennsylvania State University"
+      ],
+      "journal": "Science",
+      "doi": "10.1126/science.aek6411",
+      "url": "https://doi.org/10.1126/science.aek6411",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Time-Varying Media & Temporal Interfaces"
+      ],
+      "glyph": "timevary",
+      "summary": "Time-reflection occurs when a wave is propagating in a medium undergoing a large abrupt change in its properties: the wave splits into a time-refracted wave and a time-reflected wave. The time-refracted wave continues along its original course whereas the time-reflected wave is propagating backwards in space with a reversed phase, while both experience frequency shift. These phenomena are fundamental to any wave system, but the most interesting are electromagnetic (EM) waves, specifically at optical frequencies, where they can couple to strong light-matter interactions mediated by electronic transitions. Here, we present the observation of time-reflection at optical frequencies. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-618073-1bb3e4",
+      "date": "2026-12-03",
+      "title": "Observable-driven RF-pilot calibration of a programmable spatiotemporal photonic processor",
+      "authors": "Jiaqing Li, Zhenhua Li, yibin wan, Jiakai Dong, Jiayi Gao, Junyi Liu, Shuai lin, Jinjie Zeng, Yanfeng Zhang, Jie Liu, Siyuan Yu",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.618073",
+      "url": "https://doi.org/10.1364/oe.618073",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Flying Focus & Programmable Pulses",
+        "Optical Computing"
+      ],
+      "glyph": "flying",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1080-23311908-2026-2771643-2e3c46",
+      "date": "2026-12-03",
+      "title": "Autonomy, competence, interpersonal relatedness, and moral fulfilment in everyday AI use: a six-wave longitudinal study",
+      "authors": "Yiran Du",
+      "institutions": [
+        "University of Cambridge"
+      ],
+      "journal": "Cogent Psychology",
+      "doi": "10.1080/23311908.2026.2771643",
+      "url": "https://doi.org/10.1080/23311908.2026.2771643",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Light Bullets & X-Waves"
+      ],
+      "glyph": "bullet",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsnano-6c17032-4039be",
+      "date": "2026-12-03",
+      "title": "Selective Cross-Linking-Swelling of Colloidal Arrays Enables In Situ Conformal Metasurface Fabrication toward Multispectral Infrared Camouflage",
+      "authors": "Jie Shan, Zhongyang Peng, Jinghua Li, Aoyu Ma, Zhanwei Zhou, Jing Chen, Xueting Chen, Li Chen, Jingmin Li",
+      "institutions": [
+        "Dalian University of Technology",
+        "China Academy of Space Technology"
+      ],
+      "journal": "ACS Nano",
+      "doi": "10.1021/acsnano.6c17032",
+      "url": "https://doi.org/10.1021/acsnano.6c17032",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "meta",
+      "summary": "The lithography-free in situ conformal fabrication of structural metasurfaces with nanoscale features and well-defined geometries across diverse substrate materials and topographies remains a critical challenge in micro- and nanomanufacturing. Here, we report a selective cross-linking-swelling strategy integrating oxygen-plasma-induced surface cross-linking with solvent-driven core swelling in colloidal microsphere arrays. Under geometric confinement imposed by neighboring microspheres, the cross-linked shells collectively reconstruct in situ into hexagonal-array metasurfaces (HAMs) with tunable periods of 1–2 μm and an average minimum line width of 50 nm. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
       "source": "crossref"
     },
     {
@@ -342,6 +618,160 @@
         "credit": "Journal cover · Journal of Physics D: Applied Physics"
       },
       "source": "crossref"
+    },
+    {
+      "id": "10-1103-vt7b-7gjs-f5158e",
+      "date": "2026-12-02",
+      "title": "Symmetry and unitarity constraints on self-reconstruction of centrally obstructed vortex fields",
+      "authors": "Ziyuan Liu, Huangwei li, Yujia Dai, Guoquan Zhou",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/vt7b-7gjs",
+      "url": "https://doi.org/10.1103/vt7b-7gjs",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Non-Diffracting & Accelerating Beams",
+        "Theory & Simulation"
+      ],
+      "glyph": "vortex",
+      "summary": "Self-reconstruction of an obstructed wave must distinguish angular-order retention, full-plane field mismatch, and recovery within a finite region. Building on earlier local-field and orthogonal-component descriptions, we quantify these distinctions for centrally obstructed circular Airy vortex beams. Rotational symmetry preserves the angular harmonic; common unitary propagation independently preserves full-plane complex fidelity and error norm. We specify the paraxial domain of the hard-mask identities and bound the correction introduced by Helmholtz propagating-band projection. Independent Cartesian and radial Hankel calculations cover |ℓ|=0–10 and blocked-power fractions 0.10–0.90. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-3390-photonics13121150-7ed7a0",
+      "date": "2026-12-02",
+      "title": "Hanbury Brown–Twiss Intensity Interferometer with a Hologram",
+      "authors": "赵海龙 Zhao Hailong, Hong-Jing Wen, De-Qin Xu",
+      "institutions": [
+        "Tianjin University of Technology and Education"
+      ],
+      "journal": "Photonics",
+      "doi": "10.3390/photonics13121150",
+      "url": "https://doi.org/10.3390/photonics13121150",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Theory & Simulation"
+      ],
+      "glyph": "slm",
+      "summary": "In this work, we investigate holographic reconstruction using pseudothermal illumination and a Hanbury Brown–Twiss intensity interferometer, focusing on how correlations between diffraction orders encode information stored in a phase-only hologram. For quasi-monochromatic scalar thermal light, we derive a unified expression in which the intensity covariance between arbitrary orders is determined by the squared modulus of the Fourier transform of their source-weighted complex-transmission product. This expression establishes the conditions for reconstructing a prescribed target intensity and distinguishes deterministic hologram readout from the generation of holographic thermal light. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-adom-72064-6c75f4",
+      "date": "2026-12-02",
+      "title": "Inverse‐Designed Metasurface for Polarization‐Controlled Optical Skyrmions",
+      "authors": "Donghyun Park, Alex Song, Haejun Chung, Sejeong Kim",
+      "institutions": [
+        "School of Electrical and Computer Engineering The University of Sydney Sydney Australia",
+        "Department of Artificial Intelligence Hanyang University Seoul Republic of Korea",
+        "Department of Electronic Engineering Hanyang University Seoul Republic of Korea"
+      ],
+      "journal": "Advanced Optical Materials",
+      "doi": "10.1002/adom.72064",
+      "url": "https://doi.org/10.1002/adom.72064",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Non-Diffracting & Accelerating Beams",
+        "Theory & Simulation"
+      ],
+      "glyph": "vector",
+      "summary": "We numerically demonstrate a passive silicon metasurface that converts and linearly polarized Gaussian beams into optical skyrmion textures with opposite charges. Full‐vector adjoint optimization jointly designs one material distribution at 1500, 1550, and . Gaussian–axicon–vortex fields define the desired output, and the objective combines target‐mode conversion, Stokes‐texture agreement, and skyrmion charge. At the three design wavelengths, the optimized structure has a transmittance of 0.715–0.770 and a target‐mode conversion efficiency of 0.406–0.444 for the two input polarizations. At and , the local skyrmion charges are and for the and inputs, respectively. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72221-739ae8",
+      "date": "2026-12-02",
+      "title": "All‐Optical Reconfigurable Non‐Hermitian Higher‐Order Skin Effects and Nonlinear Topological Transitions in Polariton Microcavities",
+      "authors": "Fuwei Liu, Fujun Liu",
+      "institutions": [
+        "Nanophotonics and Biophotonics Key Laboratory of Jilin Province"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72221",
+      "url": "https://doi.org/10.1002/lpor.72221",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Theory & Simulation",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "vortex",
+      "summary": "Non‐Hermitian skin effects offer profound paradigms for wave manipulation, yet dynamically controlling these phenomena in fully reconfigurable, lithography‐free photonic architectures remains a critical challenge. Here, we demonstrate an all‐optical strategy to generate and actively route non‐Hermitian higher‐order skin modes in exciton–polariton microcavities using structured vortex pump beams. The orbital angular momentum of the incident laser induces a synthetic imaginary gauge field that, coupled with intrinsic spin–orbit interactions, forces the macroscopic polariton wavefunction to collapse into designated geometric corners. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-04333-771b54",
+      "date": "2026-12-02",
+      "title": "Quantum inverse Faraday effect from optical hopfions",
+      "authors": "Emma Minarelli, R. Matthias Geilhufe",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.04333",
+      "url": "https://arxiv.org/abs/2612.04333",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Optical Communication"
+      ],
+      "glyph": "skyrmion",
+      "summary": "We study the interaction of topological light with matter. Illuminating a non-absorbing material with light with a non-zero optical helicity yields a magnetization, an effect known as the inverse Faraday effect. Optical hopfions are a class of light with a topologically quantized helicity. We show that a non-absorbing material illuminated by optical hopfions gives rise to a quantum inverse Faraday effect. In the quantum inverse Faraday effect, the induced magnetisation is proportional to the topological invariant Hopf index of the incoming optical hopfion, which is of integer value. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-03967-cd3d88",
+      "date": "2026-12-02",
+      "title": "Rotation-independent detection of orbital angular momentum in optically emulated polariton vortex lattices",
+      "authors": "Jakub Wroński, Jan Macura, Maciej Pieczarka, Mateusz Szatkowski",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.03967",
+      "url": "https://arxiv.org/abs/2612.03967",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "SLM, DMD & Holography",
+        "Characterization & Metrology",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "The driven-dissipative nature of exciton-polariton condensates influences the dynamics, appearance, and structure of quantum vortices. In confined geometry, spontaneously formed stable rotating vortex lattices are predicted under certain pumping conditions. These lattices carry complex orbital angular momentum, which can serve as their fingerprint. However, due to their extreme rotation speeds, with periods of tens to hundreds of picoseconds, the image blurs in most time-integrated methods, making techniques such as interferometry or diffraction impractical. The development of new techniques that would characterize this type of beam should precede the technical capacity to produce them. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1364-ol-616793-bc0d12",
@@ -696,6 +1126,51 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-1016-j-wavemoti-2026-103899-12711c",
+      "date": "2026-12-01",
+      "title": "Degenerate Darboux Transformations and Multi-Type Localized Wave Structures for the Reverse-Space-Time Nonlocal Generalized Gerdjikov-Ivanov Equation",
+      "authors": "Yarong Xia, Weiqing Wang, Ruoxia Yao, Xiaoqing Sun",
+      "institutions": [],
+      "journal": "Wave Motion",
+      "doi": "10.1016/j.wavemoti.2026.103899",
+      "url": "https://doi.org/10.1016/j.wavemoti.2026.103899",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Light Bullets & X-Waves"
+      ],
+      "glyph": "bullet",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-energy-2026-143411-5ba2b2",
+      "date": "2026-12-01",
+      "title": "Physics-Augmented Extended Dynamic Mode Decomposition for Interpretable Reduced-Order Modeling of Wave Energy Converter",
+      "authors": "Jingran Ma, Yanjun Liu, Han Gao, Dezheng Peng, Zihao Wang, Gang Xue, Shuting Huang",
+      "institutions": [],
+      "journal": "Energy",
+      "doi": "10.1016/j.energy.2026.143411",
+      "url": "https://doi.org/10.1016/j.energy.2026.143411",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Mode Multiplexing & Fibers",
+        "Characterization & Metrology"
+      ],
+      "glyph": "modes",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     },
     {
       "id": "10-1364-josaa-623732-b2c86a",
@@ -1140,6 +1615,61 @@
       "source": "arxiv"
     },
     {
+      "id": "10-48550-arxiv-2612-00295-97ccde",
+      "date": "2026-11-30",
+      "title": "Analytical approach to the self-healing of perfect optical vortex beams",
+      "authors": "Bikash Kumar Das, Camilo Granados",
+      "institutions": [
+        "Friedrich Schiller University Jena",
+        "Eastern Institute of Technology, Ningbo"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.00295",
+      "url": "https://doi.org/10.48550/arxiv.2612.00295",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Non-Diffracting & Accelerating Beams",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Spatially structured light possesses a self-healing property that enables it to partially restore its original intensity distribution, even after an obstacle has blocked a portion of its intensity. Perfect optical vortex beams, a class of structured light characterized by topological charge-independent intensity distribution and unique self-focusing capability, have found diverse applications. In this work, we derive a closed-form expression for the Fresnel propagation of a perfect optical vortex beam partially obstructed by an obstacle, and use it to describe the self-healing of the beam analytically. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-3390-s26237589-8542e9",
+      "date": "2026-11-30",
+      "title": "High Strehl Ratio Adaptive Optics Correction Approach by Phase-Diversity Wavefront Sensing",
+      "authors": "Lulin Zhang, Hua Bao, Youming Guo, Changhui Rao, Qing Bian, Quan Zhang, Yunyao Long, Yongxin Zeng, Bangzhong Meng, Qingdong Jian",
+      "institutions": [
+        "National Laboratory on Adaptive Optics",
+        "Institute of Optics and Electronics",
+        "University of Chinese Academy of Sciences"
+      ],
+      "journal": "Sensors",
+      "doi": "10.3390/s26237589",
+      "url": "https://doi.org/10.3390/s26237589",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Adaptive Optics & Aberrations",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "ao",
+      "summary": "Wavefront sensing precision and deformable mirror (DM) correction accuracy are key research priorities for adaptive optics (AO) to achieve high-contrast, near-diffraction-limited imaging. Owing to limited spatial sampling under photon-limited conditions, classical AO systems employing pupil-plane wavefront sensing are unlikely to realize closed-loop correction with a high Strehl ratio. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1038-s41598-026-80096-x-df7258",
       "date": "2026-11-29",
       "title": "A frequency-selective metasurface retaining independent bandstop and reflective cross-polarization conversion functionalities with reduced backscattering",
@@ -1322,6 +1852,33 @@
       "source": "openalex"
     },
     {
+      "id": "10-1364-oe-612390-6c2448",
+      "date": "2026-11-23",
+      "title": "Diffractive optical-digital neural networks for robust EUV mask phase-defect characterization and classification",
+      "authors": "Yunsong Guan, Sikun Li, Bowen Sun, Jibin He, Jian Li",
+      "institutions": [
+        "University of Shanghai for Science and Technology",
+        "Chinese Academy of Sciences",
+        "Shanghai Institute of Optics and Fine Mechanics"
+      ],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.612390",
+      "url": "https://doi.org/10.1364/oe.612390",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Inverse Design & AI",
+        "Strong-Field & Ultrafast"
+      ],
+      "glyph": "ai",
+      "summary": "Accurate characterization of extreme ultraviolet (EUV) mask defects is important for defect repair and compensation. Existing deep-learning methods based on aerial images enable defect-profile reconstruction without explicit inverse modeling, but recovering weak buried-defect signatures remains challenging under noisy conditions. Here, we propose a two-stage optical-digital framework comprising D2NN-based defect classification and category-specific D2NN-U-Net regression. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
       "id": "10-1364-oe-606567-6cdcaf",
       "date": "2026-11-16",
       "title": "Dynamic coherent diffractive imaging using only a support constraint in the complex plane",
@@ -1350,5 +1907,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }
