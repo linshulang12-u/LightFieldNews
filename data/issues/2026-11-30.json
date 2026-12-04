@@ -4,7 +4,7 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-12-04"
+    "2026-12-05"
   ],
   "articles": [
     {
@@ -65,6 +65,29 @@
       "license": "",
       "categories": [
         "SLM, DMD & Holography"
+      ],
+      "glyph": "slm",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlaseng-2026-110299-b009fb",
+      "date": "2027-03-01",
+      "title": "Experimental investigations on the impact of lithographic constraints on computer-generated holograms-based testing of diamond-turned aspheric surfaces",
+      "authors": "Deblina Sabui, Kundan Kumar Prasad, Vikram Singh Bhandari, Mahendra Pratap Singh, Amit K. Agarwal, Gufran Sayeed Khan",
+      "institutions": [],
+      "journal": "Optics and Lasers in Engineering",
+      "doi": "10.1016/j.optlaseng.2026.110299",
+      "url": "https://doi.org/10.1016/j.optlaseng.2026.110299",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Laser Processing & Fabrication"
       ],
       "glyph": "slm",
       "summary": "",
@@ -144,6 +167,149 @@
         "kind": "cover",
         "credit": "Journal cover · Frontiers of Physics"
       },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1103-gkkq-94wz-321013",
+      "date": "2026-12-04",
+      "title": "Spontaneous parametric down-conversion pumped by spatiotemporal structured light",
+      "authors": "L. Montenegro, R. F. Barros",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/gkkq-94wz",
+      "url": "https://doi.org/10.1103/gkkq-94wz",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Flying Focus & Programmable Pulses",
+        "Nonlinear & Quantum Structured Light"
+      ],
+      "glyph": "flying",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-35848-1347-4065-aeca53-15baeb",
+      "date": "2026-12-04",
+      "title": "Laser-induced concentration dynamics in lysozyme solutions using Gaussian and optical vortex beams",
+      "authors": "Kyoko Masui, Manami Nishimuro, Yasushi Tanimoto, Ikuko Miyahara, Chie HOSOKAWA",
+      "institutions": [
+        "Osaka Metropolitan University Graduate School of Science School of Science"
+      ],
+      "journal": "Japanese Journal of Applied Physics",
+      "doi": "10.35848/1347-4065/aeca53",
+      "url": "https://doi.org/10.35848/1347-4065/aeca53",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Optical Trapping & Manipulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Optical trapping enables local protein association and has been applied to protein aggregation and crystallization studies. Optical vortices carry orbital angular momentum (OAM), which can exert torque on matter. We compared the concentration dynamics of hen egg-white lysozyme (HEWL) under Gaussian and optical vortex beam irradiations. The HEWL concentration was evaluated using fluorescently labeled HEWL. Under 1064-nm optical vortex beam irradiation, an aggregate formed at the focal spot and rotated in a direction dependent on the sign of the topological charge, consistent with OAM transfer. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adom-72128-167c49",
+      "date": "2026-12-04",
+      "title": "Nanoengineered Electrochromic Materials and Resonant Nanostructures for Dynamic Structural Color and Reflective Displays",
+      "authors": "Yanli Chen, Fenfen Liao, Tianyu Wen, Yude Du, Yuwei Liu, Yangwen Liu, Tao Yang, Bingsuo Zou, Sheng Cao",
+      "institutions": [],
+      "journal": "Advanced Optical Materials",
+      "doi": "10.1002/adom.72128",
+      "url": "https://doi.org/10.1002/adom.72128",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Integrated & On-Chip",
+        "Displays, Security & AR",
+        "Reviews"
+      ],
+      "glyph": "meta",
+      "summary": "Nanoengineered electrochromic materials and resonant nanophotonic structures provide a versatile platform for voltage‐programmable structural colors and energy‐efficient reflective displays. As the field advances from reversible color switching toward display‐grade color rendering, the key challenge has shifted from material‐level electrochemical reversibility to the coordinated optimization of color gamut, brightness, color purity, angular stability, response speed, cycling durability, pixel uniformity, and array manufacturability. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ome-616069-651c1e",
+      "date": "2026-12-04",
+      "title": "Floquet-engineered angular photonic spin Hall shifts in topological insulator thin films",
+      "authors": "Nimra Ali, QAisar Naqvi, Imtiaz Khan, Muzamil Shah",
+      "institutions": [],
+      "journal": "Optical Materials Express",
+      "doi": "10.1364/ome.616069",
+      "url": "https://doi.org/10.1364/ome.616069",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Optical Computing"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adpr-70318-0348b5",
+      "date": "2026-12-04",
+      "title": "Ultracompact Optical Neural Networks Using Multimode Interferometry in a Programmable Silicon Photonics–Sb 2 Se 3 Platform",
+      "authors": "Latif Rozaqi, Daniel‐Iosif Trubacs, Ioannis Zeimpekis, Otto L. Muskens",
+      "institutions": [],
+      "journal": "Advanced Photonics Research",
+      "doi": "10.1002/adpr.70318",
+      "url": "https://doi.org/10.1002/adpr.70318",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Wavefront Shaping & Scattering",
+        "Inverse Design & AI"
+      ],
+      "glyph": "speckle",
+      "summary": "Optical neural networks (ONNs) can offer an alternative platform for AI hardware with high parallelism and low latency. Realizations using the integrated silicon photonics platform offer significant advantages in footprint and power consumption. Developments in this field have been led by interferometer meshes; however, these require a large footprint with a high number of independently controlled phase shifters. Other, more compact emerging approaches based on multimode interferometers and diffractive optics are drawing considerable attention. In this work, we compare different implementations using a hybrid platform of silicon photonics integrated with Sb 2 Se 3 phase‐change material. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-613806-4d6e6e",
+      "date": "2026-12-04",
+      "title": "Experimental Demonstration of a Hybrid Mode-Selective Photonic Lantern for Navigation Doppler Lidar",
+      "authors": "Caleb Dobias, Nathan Dostart, Stephanos Yerolatsitis, Randa Elhertani, Timothy Berkoff, Nicolas Fontaine, Sergio Leon-Saval, Aram Gragossian, Farzin Amzajerdian, Glenn Hines, Miguel Bandres, Rodrigo Amezcua Correa",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.613806",
+      "url": "https://doi.org/10.1364/oe.613806",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Mode Multiplexing & Fibers",
+        "Sensing & Metrology"
+      ],
+      "glyph": "modes",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
       "source": "crossref"
     },
     {
@@ -399,6 +565,54 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1103-mxxg-18dr-257b93",
+      "date": "2026-12-03",
+      "title": "Polarization-reconfigurable single-mode moire cavity with extraordinary winding of L lines",
+      "authors": "Yaning Meng, Wenwei Liu, Haoyang Wang, Weiqian Shu, Yuanshuo Liu, Zhancheng Li, Hua Cheng, Shuqi Chen",
+      "institutions": [],
+      "journal": "Physical review. B./Physical review. B",
+      "doi": "10.1103/mxxg-18dr",
+      "url": "https://doi.org/10.1103/mxxg-18dr",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Photonic crystals, including moiré cavities, offer a promising route for engineering light-matter interactions through tailored energy band formation, dispersion control, and quality (Q) factor manipulation. However, achieving intrinsic polarization control within such structures remains challenging because of inherent mode degeneracy and complex near-field interference, which severely limit the customization of polarization states within an optical cavity. Here, we demonstrate a polarization-reconfigurable, single-mode, dispersion-less, high-Q moiré cavity by introducing controlled in-plane displacements between twisted photonic moiré slabs. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-05694-f38ee5",
+      "date": "2026-12-03",
+      "title": "Structured light reverses optical activity through control of dichroic scattering",
+      "authors": "Paula L. Lalaguna, Shun Hashiyada, Kayn A. Forbes, Niclas Westerberg, Jörg B. Götte, Stephen M. Barnett, Yoshito Y. Tanaka, Malcolm Kadodwala",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.05694",
+      "url": "https://arxiv.org/abs/2612.05694",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Tight Focusing & Focal Fields",
+        "Theory & Simulation"
+      ],
+      "glyph": "vector",
+      "summary": "In molecular circular dichroism, different transitions give the spectrum its line shape and signs. Structured light has similarly been used to reshape the dichroism spectra of nanostructures by selecting different modes. Here we show that changing the illumination inverts the extinction dichroism spectrum of a single chiral gold nanostructure while preserving its line shape. Switching from circularly polarized light to a tightly focused vortex with opposed polarization and phase handedness reverses the on-axis dichroism across 560 to 830 nm. Full-field simulations show that switching the beam reverses scattering dichroism while preserving the sign of absorption dichroism. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1088-1402-4896-aec9a6-edd99d",
@@ -772,6 +986,91 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-04260-c3b5cf",
+      "date": "2026-12-02",
+      "title": "Design of a flat-to-vortex beam transformer with strong space charge and measurement of angular momentum",
+      "authors": "S. Bernal, D. Abell, B. Beaudoin, M. Bermudez, Irving I. Haber, L. Pocher, N. Price, D. Sutter, V. Tembo, S. Wang, T. Antonsen, P. OShea",
+      "institutions": [
+        "University of Maryland, College Park"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.04260",
+      "url": "https://doi.org/10.48550/arxiv.2612.04260",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Theory & Simulation",
+        "Displays, Security & AR"
+      ],
+      "glyph": "vortex",
+      "summary": "We report on the production of angular momentum dominated beams in a scaled, low-energy beam symmetric adapter for a flat-to-vortex transformation. We describe a lattice design based on the combination of a classical matrix code (TRACE 3-D), a particle-in-cell code (WARP), insights from generalized moment equations, and an empirically constructed initial beam particle distribution. The measured angular momentum agrees with basic theory, while calculated laminarity parameters display asymmetric space charge effects.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "https-arxiv-org-abs-2612-04542-102088",
+      "date": "2026-12-02",
+      "title": "Orbital angular momentum and nonparaxial effects in the optical response of two-dimensional Dirac materials",
+      "authors": "Gabriel Dias Fernandes, Tatiana G. Rappoport, N. M. R. Peres",
+      "institutions": [
+        "Centre National de la Recherche Scientifique",
+        "Centre Interdisciplinaire de Nanoscience de Marseille",
+        "University of Minho"
+      ],
+      "journal": "arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.04542",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Tight Focusing & Focal Fields",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "We develop an analytical approach for describing the optical absorption and valley-selective response of two-dimensional Dirac materials under arbitrary monochromatic propagating light beams in the low-energy regime. We demonstrate that optical absorption becomes sensitive to the spatial structure of light as the incident beam departs from the paraxial limit. As a representative example, we consider focused Laguerre-Gaussian beams and show that increasing the magnitude of their topological charge can enhance optical absorption by driving the beam progressively into the nonparaxial regime, an effect reinforced by tight focusing. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "https-arxiv-org-abs-2612-04741-ecacf9",
+      "date": "2026-12-02",
+      "title": "Origins of noise robustness in binary-amplitude wavefront shaping",
+      "authors": "Hakan Alιcι, Hasan Yilmaz",
+      "institutions": [
+        "Bilkent University",
+        "National Nanotechnology Research Center",
+        "Saint Louis University"
+      ],
+      "journal": "arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.04741",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Wavefront Shaping & Scattering",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "speckle",
+      "summary": "Binary-amplitude wavefront shaping provides a simple and fast route to controlling light transport through scattering media, but its performance can be strongly limited by measurement noise. Here, we show that noise robustness is governed by how the input channels are modulated. Global modulation, in which all input channels are modulated simultaneously, produces a differential-intensity magnitude between complementary measurements that remains approximately independent of the number of controlled channels N. In contrast, for local modulation, where individual channels are modulated sequentially, the differential-intensity magnitude decreases as 1/\\sqrtN. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1364-ol-616793-bc0d12",
@@ -1165,6 +1464,78 @@
         "Characterization & Metrology"
       ],
       "glyph": "modes",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optcom-2026-134072-5e094f",
+      "date": "2026-12-01",
+      "title": "Generation of Vortex Beams via a Continuous Deformable Mirror",
+      "authors": "JingYuan Liang, YaRu Liang, XiZheng Ke",
+      "institutions": [],
+      "journal": "Optics Communications",
+      "doi": "10.1016/j.optcom.2026.134072",
+      "url": "https://doi.org/10.1016/j.optcom.2026.134072",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Adaptive Optics & Aberrations"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1088-1742-6596-3361-1-012015-0b9e15",
+      "date": "2026-12-01",
+      "title": "Vortex-Beam Information Recovery in Oceanic Turbulence via LRD-U-Net and Physics-Consistency-Guided Iterative Reconstruction",
+      "authors": "Jianyu Huang, Xiaoyun Liu, Yumeihui Jin, Hongwei Wang, Tieyuan Yang, Qingduo Zhang, Tianyu Shi",
+      "institutions": [
+        "Shenyang Ligong University"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "doi": "10.1088/1742-6596/3361/1/012015",
+      "url": "https://doi.org/10.1088/1742-6596/3361/1/012015",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Random refractive-index fluctuations induced by oceanic turbulence distort information-carrying vortex beams during propagation, making source-plane information recovery challenging. Existing data-driven methods mainly rely on mappings between degraded observations and source information but lack explicit consistency constraints with optical propagation, limiting further correction of residual reconstruction errors. To address this issue, we propose a vortex-beam information recovery method for oceanic turbulence based on a Lightweight Residual Dilated U-Net (LRD-U-Net) and physics-consistency-guided iterative reconstruction. The LRD-U-Net first provides an initial reconstruction. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-csite-2026-108788-ca0c91",
+      "date": "2026-12-01",
+      "title": "Effects of inlet velocity distortion on ignition limits in a trapped vortex cavity stabilized ramjet combustor: Roles of residence time and Karlovitz number",
+      "authors": "Ni Jiang, Zhentan Yu, Haoyuan Zhao, Yuxi Guo, Xiaomin He",
+      "institutions": [],
+      "journal": "Case Studies in Thermal Engineering",
+      "doi": "10.1016/j.csite.2026.108788",
+      "url": "https://doi.org/10.1016/j.csite.2026.108788",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Vortex & OAM Beams"
+      ],
+      "glyph": "vortex",
       "summary": "",
       "why": "",
       "pick": false,
@@ -1770,6 +2141,34 @@
       "source": "crossref"
     },
     {
+      "id": "10-3390-drones10120896-b6a441",
+      "date": "2026-11-29",
+      "title": "Diffractive Encryption for Resource-Constrained UAV Visible Light Communication: A Simulation-Based Proof of Concept",
+      "authors": "Anqi Hu, Renhai Feng, Wajid Khan, Abdul Aziz, Weijia Zhang, Liping Luo",
+      "institutions": [
+        "School of Electronic and Communication Engineering",
+        "School of Electrical and Information Engineering",
+        "School of Electronic Information and Automation"
+      ],
+      "journal": "Drones",
+      "doi": "10.3390/drones10120896",
+      "url": "https://doi.org/10.3390/drones10120896",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "skyrmion",
+      "summary": "Airborne optical links are prone to burst errors. Conventional block ciphers amplify such errors, and their substitution box arithmetic is costly to embed on resource-constrained UAV platforms. Motivated by these limitations, this paper proposes diffractive encryption, a lightweight confidentiality layer for unmanned aerial vehicle visible light communication (UAV-VLC). Its core is a plaintext-dependent operation selection model: plaintext bits select reversible operations on an independent improved Chebyshev map keystream, rather than acting as operands themselves. A minimal XOR/XNOR instance is implemented. Its comparison-based decoding is proved correct. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1002-lpor-72251-1fc6b5",
       "date": "2026-11-28",
       "title": "Twisting Harmonics: Transfer of Orbital Angular Momentum in Solid‐State High‐Harmonic Generation",
@@ -1907,5 +2306,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }
