@@ -4,7 +4,7 @@
   "date": "2026-11-30",
   "window": [
     "2026-11-30",
-    "2026-12-05"
+    "2026-12-06"
   ],
   "articles": [
     {
@@ -170,6 +170,28 @@
       "source": "crossref"
     },
     {
+      "id": "10-1038-s41467-026-79950-3-def143",
+      "date": "2026-12-05",
+      "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+      "authors": "Jitao Ji, Junyi Wang, Chengting Shen, Chen Wang, Zhizhang Wang, Xueyun Li, Jiacheng Sun, Zhenxing Sun, Kelan Chen, Xian Long, Yuxin Ma, Xiangfei Chen, Weiji He, Shining Zhu, Tao Li",
+      "institutions": [],
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79950-3",
+      "url": "https://doi.org/10.1038/s41467-026-79950-3",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1103-gkkq-94wz-321013",
       "date": "2026-12-04",
       "title": "Spontaneous parametric down-conversion pumped by spatiotemporal structured light",
@@ -305,6 +327,58 @@
         "Sensing & Metrology"
       ],
       "glyph": "modes",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1080-09205071-2026-2773530-99f709",
+      "date": "2026-12-04",
+      "title": "Multi-channel modal response of terahertz orbital angular momentum beams based on a 3D-printed coding metasurface",
+      "authors": "Lingjie Chen, Yi Wei, Ying Tang, Rui Wang, Ying Tian",
+      "institutions": [
+        "China Jiliang University"
+      ],
+      "journal": "Journal of Electromagnetic Waves and Applications",
+      "doi": "10.1080/09205071.2026.2773530",
+      "url": "https://doi.org/10.1080/09205071.2026.2773530",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Metasurfaces & Flat Optics",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1080-02726343-2026-2767673-aada59",
+      "date": "2026-12-04",
+      "title": "Graphene and vanadium dioxide multifunctional metasurfaces for broadband absorption, polarization conversion, and bandpass filtering",
+      "authors": "Jingyue Xie, Yuhao Liu, Juan Xu",
+      "institutions": [
+        "Qufu Normal University",
+        "The State Key Laboratory of Millimeter Waves"
+      ],
+      "journal": "Electromagnetics",
+      "doi": "10.1080/02726343.2026.2767673",
+      "url": "https://doi.org/10.1080/02726343.2026.2767673",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics"
+      ],
+      "glyph": "vector",
       "summary": "",
       "why": "",
       "pick": false,
@@ -613,6 +687,60 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-05972-d00045",
+      "date": "2026-12-03",
+      "title": "Polaritonic Metasurfaces From Two-Dimensional Semiconductors",
+      "authors": "Hiram E. Diaz Berrios, Oriol Rubies-Bigordà, Valentin Walther",
+      "institutions": [
+        "Purdue University West Lafayette",
+        "Harvard University",
+        "Massachusetts Institute of Technology"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.05972",
+      "url": "https://doi.org/10.48550/arxiv.2612.05972",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation"
+      ],
+      "glyph": "meta",
+      "summary": "We develop a light scattering theory for polaritonic metasurfaces formed by spatially patterned two-dimensional excitonic materials. The theory connects the familiar limits of homogeneous monolayered semiconductors and localized-emitter arrays, as realized by atomic lattices, revealing an intermediate regime whose optical response is determined by collective light-matter interactions, excitonic motion, and confinement. We identify pronounced interference structures and polarization-dependent optical responses that can be traced back to a Fano interference of bright and dark states, connected by modulation-induced scattering. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-admt-71528-1e7e87",
+      "date": "2026-12-03",
+      "title": "Tunable Perfect Metasurface Absorber Enabling Single‐/Dual‐Resonance Filtering and Switching via Geometric Reconfiguration for Polarization‐Dependent Sensing",
+      "authors": "Yu‐Sheng Lin, Haiyang Yu",
+      "institutions": [
+        "Sichuan University Chengdu China"
+      ],
+      "journal": "Advanced Materials Technologies",
+      "doi": "10.1002/admt.71528",
+      "url": "https://doi.org/10.1002/admt.71528",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Characterization & Metrology",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "meta",
+      "summary": "We propose a tunable perfect metasurface absorber (PMA) that enables switching single‐ and dual‐resonance modes through geometric reconfiguration. PMA shows dual‐band perfect absorption resonance under the transverse electric (TE) polarization mode. The second resonance can be tuned by changing the offset along the y ‐axis direction while the first resonance is maintained. By changing the offset along the x ‐axis direction, the resonant intensity of the first resonance can be adjusted and then eventually disappears. By this time, PMA shows a single‐band perfect absorption resonance. Thus, PMA possesses single‐ and dual‐resonance filtering and switching characteristics. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     },
     {
       "id": "10-1088-1402-4896-aec9a6-edd99d",
@@ -1057,6 +1185,65 @@
       "doi": null,
       "url": "https://arxiv.org/abs/2612.04741",
       "oa": true,
+      "license": "",
+      "categories": [
+        "Wavefront Shaping & Scattering",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "speckle",
+      "summary": "Binary-amplitude wavefront shaping provides a simple and fast route to controlling light transport through scattering media, but its performance can be strongly limited by measurement noise. Here, we show that noise robustness is governed by how the input channels are modulated. Global modulation, in which all input channels are modulated simultaneously, produces a differential-intensity magnitude between complementary measurements that remains approximately independent of the number of controlled channels N. In contrast, for local modulation, where individual channels are modulated sequentially, the differential-intensity magnitude decreases as 1/\\sqrtN. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-04542-dd88ba",
+      "date": "2026-12-02",
+      "title": "Orbital angular momentum and nonparaxial effects in the optical response of two-dimensional Dirac materials",
+      "authors": "Gabriel Dias Fernandes, Tatiana G. Rappoport, N. M. R. Peres",
+      "institutions": [
+        "Centre National de la Recherche Scientifique",
+        "Aix-Marseille Université",
+        "Centre Interdisciplinaire de Nanoscience de Marseille"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.04542",
+      "url": "https://doi.org/10.48550/arxiv.2612.04542",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Tight Focusing & Focal Fields",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "We develop an analytical approach for describing the optical absorption and valley-selective response of two-dimensional Dirac materials under arbitrary monochromatic propagating light beams in the low-energy regime. We demonstrate that optical absorption becomes sensitive to the spatial structure of light as the incident beam departs from the paraxial limit. As a representative example, we consider focused Laguerre-Gaussian beams and show that increasing the magnitude of their topological charge can enhance optical absorption by driving the beam progressively into the nonparaxial regime, an effect reinforced by tight focusing. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-04741-41857f",
+      "date": "2026-12-02",
+      "title": "Origins of noise robustness in binary-amplitude wavefront shaping",
+      "authors": "Hakan Alιcι, Hasan Yilmaz",
+      "institutions": [
+        "Bilkent University",
+        "National Nanotechnology Research Center",
+        "Saint Louis University"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.04741",
+      "url": "https://doi.org/10.48550/arxiv.2612.04741",
+      "oa": false,
       "license": "",
       "categories": [
         "Wavefront Shaping & Scattering",
@@ -2306,5 +2493,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 }
