@@ -83,5 +83,10 @@
     "src": "covers/the-european-physical-journal-b.jpg",
     "kind": "cover",
     "credit": "Journal cover · The European Physical Journal B"
+  },
+  "the european physical journal plus": {
+    "src": "covers/the-european-physical-journal-plus.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · The European Physical Journal Plus"
   }
 }

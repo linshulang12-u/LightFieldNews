@@ -1,0 +1,196 @@
+{
+  "id": "2026-12-07",
+  "number": 6,
+  "date": "2026-12-07",
+  "window": [
+    "2026-12-07",
+    "2026-12-07"
+  ],
+  "articles": [
+    {
+      "id": "10-1140-epjp-s13360-026-08569-6-524d9f",
+      "date": "2026-12-06",
+      "title": "Electron plasma wave amplification by self-focused Hermite structured beams in density-gradient plasmas",
+      "authors": "Harjit Singh Ghotra, Sheikh Faizan Musharaf",
+      "institutions": [],
+      "journal": "The European Physical Journal Plus",
+      "doi": "10.1140/epjp/s13360-026-08569-6",
+      "url": "https://doi.org/10.1140/epjp/s13360-026-08569-6",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Strong-Field & Ultrafast"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/the-european-physical-journal-plus.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · The European Physical Journal Plus"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsphotonics-6c02708-0cdffa",
+      "date": "2026-12-06",
+      "title": "Wavelength-Polarization-Multiplexed Metasurface Enabling Dual-Mode Imaging with Suppressed Functional Crosstalk",
+      "authors": "Yang Xiao, Yuning Ye, Hongliang Li, Hao Zhou, Ting Wang, Duk-Yong Choi, Sang-Shin Lee, Fei Ding, Cuifang Kuang, Jisen Wen, Xuechao Yu",
+      "institutions": [
+        "Chinese Academy of Sciences",
+        "Zhejiang University",
+        "Australian National University"
+      ],
+      "journal": "ACS Photonics",
+      "doi": "10.1021/acsphotonics.6c02708",
+      "url": "https://doi.org/10.1021/acsphotonics.6c02708",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "In advanced optical imaging applications, there is a growing demand for integrating distinct imaging modes to support the extraction of more diversified image feature information. However, maintaining distinct wavefront responses for the different imaging modes within one device remains challenging. Combining wavelength and polarization provides additional control over these responses, while realizing such control with lens-based refractive optics remains nontrivial, thereby motivating the adoption of metasurfaces. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117282-38b4ef",
+      "date": "2026-12-05",
+      "title": "Rotational speed measurement of tilted targets using elliptical vortex beams",
+      "authors": "Yuehua Deng, Shiquan Su, Jiawei Niu, Xin Liu, Wenke Xie",
+      "institutions": [
+        "Central South University"
+      ],
+      "journal": "Optics & Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117282",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117282",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117315-c3faa2",
+      "date": "2026-12-05",
+      "title": "Enhancing energy coupling for metal ablation through low-complexity temporal shaping of ultrafast pulses",
+      "authors": "Lorenzo Bacciocchi, D. Dellasega, Margherita Zavelani Rossi",
+      "institutions": [
+        "Politecnico di Milano",
+        "Istituto di Fotonica e Nanotecnologie"
+      ],
+      "journal": "Optics & Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117315",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117315",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Theory & Simulation",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "theory",
+      "summary": "Temporal shaping of ultrafast laser pulses provides a powerful tool to control laser–matter interaction, yet its systematic impact on metal ablation is not fully understood. We investigate the effects of simple temporal shaping of 35-fs pulses on the absorption of pulse energy in copper and aluminum irradiated near the ablation threshold. We focus on the most simple design for shaping that is: elongation in time by propagation in a dispersive medium and splitting into sub-pulses by standard interferometers. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1088-1361-6463-aeca5b-3f35cd",
+      "date": "2026-12-04",
+      "title": "Nonlocal flatband engineering for angle-robust chiral second-harmonic generation in an all-dielectric metasurface",
+      "authors": "Yuhang Yang, Yu Mao, Zhixiang Tang",
+      "institutions": [
+        "Hunan University"
+      ],
+      "journal": "Journal of Physics D: Applied Physics",
+      "doi": "10.1088/1361-6463/aeca5b",
+      "url": "https://doi.org/10.1088/1361-6463/aeca5b",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spatiotemporal Focusing (SSTF)",
+        "Metasurfaces & Flat Optics",
+        "Nonlinear & Quantum Structured Light",
+        "Integrated & On-Chip"
+      ],
+      "glyph": "sstf",
+      "summary": "All-dielectric metasurfaces supporting high-quality (Q) chiral resonances provide an attractive platform for enhancing light–matter interactions at the nanoscale. However, metasurface devices with strong chiral responses are typically limited by pronounced angular dispersion, hindering their practical applications. Here, we propose a nonlocal AlGaAs metasurface with engineered flat-band dispersion based on chiral guided-mode resonances. By tailoring the lateral coupling between neighboring meta-atoms, we realize a nearly dispersionless chiral resonance that maintains strong optical confinement while enabling efficient coupling to free-space circularly polarized waves. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-physics-d-applied-physics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Physics D: Applied Physics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-07464-f19b39",
+      "date": "2026-12-04",
+      "title": "From classical scattering data to Heisenberg-scaling multiparameter sensing",
+      "authors": "Maximilian Weimar, Shuheng Liu, Jakob Hüpfl, Qiongyi He, Stefan Rotter, Giuseppe Vitagliano",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.07464",
+      "url": "https://arxiv.org/abs/2612.07464",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Wavefront Shaping & Scattering",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "speckle",
+      "summary": "Wavefront shaping and quantum light can improve the precision with which target properties are inferred from scattered fields, even in complex media. Yet many sensing tasks require several properties of the same target to be estimated at once. For light-sensitive samples, this calls for optimal multiparameter scattering protocols that operate within a limited photon budget. For passive, lossless scattering with full channel access, we show how a classical calibration of the scattering matrix and its parameter derivatives specifies a complete squeezed-light protocol, from probe wavefronts to homodyne readout. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-1016-j-optcom-2026-134054-45eb49",
+      "date": "2026-12-01",
+      "title": "Multi-focusing propagation and particle manipulation using elliptical Pearcey Airy beams",
+      "authors": "Fayun Zhang, Xiaohui Chen, Yun Hu, Yingxin Liu, Fahui Wang",
+      "institutions": [],
+      "journal": "Optics Communications",
+      "doi": "10.1016/j.optcom.2026.134054",
+      "url": "https://doi.org/10.1016/j.optcom.2026.134054",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams"
+      ],
+      "glyph": "bessel",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-07"
+}
