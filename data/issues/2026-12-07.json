@@ -4,9 +4,317 @@
   "date": "2026-12-07",
   "window": [
     "2026-12-07",
-    "2026-12-07"
+    "2026-12-08"
   ],
   "articles": [
+    {
+      "id": "10-1007-s00340-026-08749-3-d36c3b",
+      "date": "2026-12-08",
+      "title": "Propagation of perfect optical vortex beams in a misaligned optical system",
+      "authors": "Bikash Kumar Das, Camilo Granados, Wenlong Gao, Stephan Fritzsche",
+      "institutions": [],
+      "journal": "Applied Physics B",
+      "doi": "10.1007/s00340-026-08749-3",
+      "url": "https://doi.org/10.1007/s00340-026-08749-3",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Non-Diffracting & Accelerating Beams",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "This work investigates the paraxial propagation of POV beams through misaligned optical systems within the framework of a generalized diffraction integral formalism. An analytical expression is derived for the complex field amplitude of the beam following its propagation through such misaligned configurations. The specific case of a misaligned circular thin lens is analyzed both theoretically and through numerical simulations. We observe that a single-ring POV beam transforms into a multi-ring Bessel-Gauss (BG) beam at the focal plane of the thin lens, and that the center of the BG beam deviates away from the optical axis. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/applied-physics-b.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Applied Physics B"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsnano-6c12744-629080",
+      "date": "2026-12-07",
+      "title": "An Optically Addressable Transmissive Liquid-Crystal Metasurface Spatial Light Modulator",
+      "authors": "Jared Sisler, Claudio U. Hail, Zoey S. Davidson, Austin M. K. Fehr, Jiannan Gao, Ruzan Sokhoyan, Selim Elhadj, Harry A. Atwater",
+      "institutions": [
+        "California Institute of Technology"
+      ],
+      "journal": "ACS Nano",
+      "doi": "10.1021/acsnano.6c12744",
+      "url": "https://doi.org/10.1021/acsnano.6c12744",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "Active wavefront control in high-power laser illumination systems is important for technologies such as additive manufacturing, free-space laser communication, and power transmission. Conventional spatial light modulators (SLMs) and mechanical beam-steering devices are unsuitable for such applications as they rely on metal mirrors and electrical contacts which are damaged under high laser irradiances. Here, we report on the design and realization of an optically addressable metasurface liquid-crystal (LC)-based SLM for the modulation of high-power transmitted light. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adts-70603-cec95b",
+      "date": "2026-12-07",
+      "title": "Engineering Hybrid Surface States in Plasmonic Metasurfaces for Enhanced Light–Matter Interaction and Near‐Infrared Sensing",
+      "authors": "Morid Ali Fouladvand, Ali Farmani, Ali Mir, Abbas Hamouleh‐Alipour",
+      "institutions": [
+        "Department of Electrical and Electronics Engineering Lorestan University Khorramabad Iran",
+        "Department of Biomedical Engineering Hamadan University of Technology Hamadan Iran"
+      ],
+      "journal": "Advanced Theory and Simulations",
+      "doi": "10.1002/adts.70603",
+      "url": "https://doi.org/10.1002/adts.70603",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "meta",
+      "summary": "Engineering strongly confined hybrid electromagnetic states with tailored spectral dispersion is vital for next‐generation nanophotonic sensing platforms. Here, we report a multimode plasmonic metasurface operating in the near‐infrared (NIR) regime through the coherent coupling of surface plasmon polaritons (SPPs) and transverse‐magnetic (TM) cavity resonances. Rather than single localized resonances, the metal–dielectric–metal architecture establishes a hierarchical landscape of four spectrally distinct, narrow hybrid surface states. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-josaa-613928-80c7e5",
+      "date": "2026-12-07",
+      "title": "Energy Flow Control of Tightly Focused Azimuthally Polarized Lorentz-Gaussian Beams with Twisted and Vortex Phases",
+      "authors": "jinsong li, Peng JunTao, hao wang, Yuqian Li, Shenghua Zhou",
+      "institutions": [],
+      "journal": "Journal of the Optical Society of America A",
+      "doi": "10.1364/josaa.613928",
+      "url": "https://doi.org/10.1364/josaa.613928",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Tight Focusing & Focal Fields"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0359361-e76d1d",
+      "date": "2026-12-07",
+      "title": "Observation of coherence-enabled orbital angular momentum reconfiguration in partially coherent vortex beams",
+      "authors": "Chengyao Zhong, Ziyu Chen, Shuangshuang Xu, Lai Wei, Kuiyang Qiu, Yongtao Zhang, Fei Wang, Yangjian Cai",
+      "institutions": [
+        "School of Physics and Information Engineering"
+      ],
+      "journal": "APL Photonics",
+      "doi": "10.1063/5.0359361",
+      "url": "https://doi.org/10.1063/5.0359361",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Coherence & Partially Coherent Fields",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Coherence is a fundamental property of light and advances the understanding of many branches of optics, ranging from singular optics and wave optics to quantum optics. Recently, it has been theoretically revealed that the state of coherence can cause changes in the spatial distribution of orbital angular momentum (OAM) flux density of partially coherent beams during propagation, providing a new degree of freedom for controlling the OAM. However, the experimental evidence of this effect is largely unexplored since it involves notorious calculations of coherence phase partial differentiation, thus requiring ultra-high precision coherence phase measurements in experiments. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1103-vfnr-8rh4-f36ca3",
+      "date": "2026-12-07",
+      "title": "Quasi-bound rings in the continuum with photonic time crystals",
+      "authors": "Haoyu Qin, Weixuan Zhang, Lei Huang, Xiangdong Zhang",
+      "institutions": [],
+      "journal": "Physical Review Letters",
+      "doi": "10.1103/vfnr-8rh4",
+      "url": "https://doi.org/10.1103/vfnr-8rh4",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Time-Varying Media & Temporal Interfaces"
+      ],
+      "glyph": "timevary",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-622432-e930a8",
+      "date": "2026-12-07",
+      "title": "Antithetic Temporal Multiplexing in Pupil-Constrained Computer-Generated Holography for Near-Eye Displays",
+      "authors": "Yulang Peng, Jiayao Zhu, Yiwen Zhang, Bisheng Quan, Zichun Le",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.622432",
+      "url": "https://doi.org/10.1364/oe.622432",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Optical Communication"
+      ],
+      "glyph": "slm",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ao-615859-f74738",
+      "date": "2026-12-07",
+      "title": "Non-iterative double-phase computer-generated holography with fast image scaling and temporal speckle suppression",
+      "authors": "Wei-Feng Hsu, Wei-Ren Chen, Ya-Hsuan Lee",
+      "institutions": [],
+      "journal": "Applied Optics",
+      "doi": "10.1364/ao.615859",
+      "url": "https://doi.org/10.1364/ao.615859",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Wavefront Shaping & Scattering"
+      ],
+      "glyph": "slm",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acs-nanolett-6c03149-d44402",
+      "date": "2026-12-07",
+      "title": "Scalable Plasmonic Metasurface-Enabled Physics-Guided Self-Supervised Cellular Imaging",
+      "authors": "Cheng Zhang, Susobhan Choudhury, Kerstin Jansen, Johannes Balkenhol, Katrin G. Heinze",
+      "institutions": [
+        "Julius-Maximilians-Universität Würzburg (JMU)"
+      ],
+      "journal": "Nano Letters",
+      "doi": "10.1021/acs.nanolett.6c03149",
+      "url": "https://doi.org/10.1021/acs.nanolett.6c03149",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Integrated & On-Chip",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "High-quality cellular imaging, especially in live cells, remains constrained by the tradeoff among signal-to-noise ratio, phototoxicity, and instrumentation complexity. Here, we report a scalable plasmonic metasurface that generates a spatially ordered array of fluorescence-enhancing near-field hotspots and enables self-supervised denoising of fluorescence images acquired using a conventional wide-field microscope, thereby revealing cellular features that would otherwise be obscured by noise. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72337-e6b45d",
+      "date": "2026-12-07",
+      "title": "Multi‐Pattern and Multi‐Target Diffractive Neural Network Using a Single‐Layer Terahertz Metasurface",
+      "authors": "Zhichen Mao, Huijun Zhao, Yunyun Ji, Yu Hou, Mingyang Gong, Hao Wang, Jierong Cheng, Shengjiang Chang, Fei Fan",
+      "institutions": [
+        "College of Physical Science and Technology Tangshan Normal University Tangshan China",
+        "Academy for Advanced Interdisciplinary Studies Nankai University Tianjin China"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72337",
+      "url": "https://doi.org/10.1002/lpor.72337",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "Diffractive neural networks (DNNs) offer unique advantages in object recognition due to high speed and low power consumption. However, existing DNNs are limited to recognizing fixed‐orientation, single‐target standard datasets (digits, fashion), failing to handle real‐world object complexities of distance, position, class, direction, and multi‐target coexistence. To address this, we propose a multi‐pattern and multi‐target DNN (MPT‐DNN) based on a single‐layer terahertz metasurface. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-11032-0f0c36",
+      "date": "2026-12-07",
+      "title": "Conical Refraction: phenomenon and applications",
+      "authors": "Diana Galiakhmetova, Nawal Mohamed, Fatima Khanom, Shakti Singh, Anton Sdobnov, Ivan Lopushenko, Alexander Bykov, Igor Meglinski, Edik Rafailov",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.11032",
+      "url": "https://arxiv.org/abs/2612.11032",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Characterization & Metrology",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Conical Refraction (CR) is an optical phenomenon that occurs when a light beam propagates along the optic axis of a biaxial crystal, experiences a 3D beam reshaping, and refracts into a hollow light cylinder. This phenomenon is recognised as an efficient method for generating complex structured light with finely tunable orbital and spin angular momentum (OAM, SAM, respectively), including non-integer or fractional topological charges, and with a continuously varying vector polarisation landscape. CR uniqly provides a powerful natural mechanism to give these properties without conventional modulators or diffractive elements. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-10993-172a26",
+      "date": "2026-12-07",
+      "title": "Phase-Stable OAM-Spectrum Detector",
+      "authors": "Nilakshi Senapati, Radhika Prasad, Anand K Jha",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.10993",
+      "url": "https://arxiv.org/abs/2612.10993",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Nonlinear & Quantum Structured Light",
+        "Characterization & Metrology",
+        "Quantum Information"
+      ],
+      "glyph": "vortex",
+      "summary": "The existing methods for measuring the orbital angular momentum(OAM) spectrum require strict interferometric stability, which makes them unsuitable for field deployment. In this work, we present a Sagnac-interferometer-based OAM Schmidt-mode detector that enables accurate and intrinsically stable measurement of the OAM Schmidt spectrum of entangled photons. In contrast to existing interferometric implementations, the common-path architecture provides exceptional phase stability, making the technique robust and long-term stable without realignment, which is suitable for the practical quantum photonic applications.",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
     {
       "id": "10-1140-epjp-s13360-026-08569-6-524d9f",
       "date": "2026-12-06",
@@ -63,6 +371,83 @@
       "source": "crossref"
     },
     {
+      "id": "10-1038-s41467-026-80330-0-1d7483",
+      "date": "2026-12-06",
+      "title": "High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing",
+      "authors": "Bing Yang, Keer Zhang, Fangzhen Hu, Elena Goi, Haoyi Yu, Jiapeng Zheng, Xi Chen, Miṅ Gu",
+      "institutions": [
+        "University of Shanghai for Science and Technology",
+        "Friedrich Schiller University Jena"
+      ],
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-80330-0",
+      "url": "https://doi.org/10.1038/s41467-026-80330-0",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Inverse Design & AI",
+        "Optical Computing"
+      ],
+      "glyph": "ai",
+      "summary": "With over 285 million visually impaired individuals relying on Braille, developing high-accuracy assistive technologies remains a critical challenge. Current neuromorphic Braille recognition suffers from insufficient feature distinctiveness, limiting accuracy to below 97%, far from the 0.01% standard error rate for published materials. Here, we present a high-accuracy Braille interaction system enabling synaptic tactile visualization and optical neural network processing. The approach integrates a pressure-sensing array with an electrochromic array to convert Braille patterns into binary images. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-3390-atmos17121210-be9897",
+      "date": "2026-12-06",
+      "title": "Predicting Monthly Significant Wave Height Using Wavelet Transform and Decomposition Methods",
+      "authors": "Ali Osman Şafak, Mehmet Sandalcı",
+      "institutions": [
+        "Sakarya University"
+      ],
+      "journal": "Atmosphere",
+      "doi": "10.3390/atmos17121210",
+      "url": "https://doi.org/10.3390/atmos17121210",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Mode Multiplexing & Fibers",
+        "Inverse Design & AI"
+      ],
+      "glyph": "modes",
+      "summary": "Accurate estimation of significant wave height (SWH) is essential for coastal planning and the design of marine structures. In the study area, waves from the northern sector drive sediment transport that periodically causes coastal erosion and damage to structures in the coastal settlement. This study predicts monthly SWH along the Karasu coast in the Western Black Sea, Türkiye, using an artificial neural network (ANN) and three hybrid models that couple the ANN with wavelet transform (WT), empirical mode decomposition (EMD), and variational mode decomposition (VMD). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-09919-fec408",
+      "date": "2026-12-06",
+      "title": "Bright chiral high harmonics in molecular enantiomers driven by focused vector beams",
+      "authors": "Nicola Mayer, Anne Weber, Daniele Toffoli, Emilio Pisanty, Margarita Khokhlova",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.09919",
+      "url": "https://arxiv.org/abs/2612.09919",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Tight Focusing & Focal Fields",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "Synthetic chiral light (SCL) can drive highly enantiosensitive high-harmonic generation responses in randomly oriented chiral molecules through purely electric-dipole interactions. However, its experimental detection remains elusive, as the most enantiosensitive harmonics are typically orders of magnitude weaker than the achiral harmonic response. Here, we show that this limitation can be overcome by matching the chirality profile of the driving field to its intensity profile. To do so, we introduce globally chiral vector beams created by combining a tightly focused radially polarized beam at frequency ω with an azimuthally polarized beam at 2ω. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
       "id": "10-1016-j-optlastec-2026-117282-38b4ef",
       "date": "2026-12-05",
       "title": "Rotational speed measurement of tilted targets using elliptical vortex beams",
@@ -111,6 +496,32 @@
       "feature": false,
       "fig": null,
       "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-09041-ce3cfe",
+      "date": "2026-12-05",
+      "title": "Propagation of few-cycle spatiotemporal optical vortices",
+      "authors": "Miguel A. Porras",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.09041",
+      "url": "https://arxiv.org/abs/2612.09041",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Spatiotemporal Optical Vortices",
+        "Spatiotemporal Focusing (SSTF)",
+        "Vortex & OAM Beams",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "stov",
+      "summary": "As the generation of spatiotemporal optical vortices (STOVs) pushes into the few-cycle regime, understanding their propagation dynamics becomes essential for ultrafast applications. We derive analytical expressions governing the free-space propagation of broadband, few-cycle STOVs of any topological charge and dual tilted Hermite-lobed (THL) fields. Unlike quasimonochromatic models, our formulation accounts for pulse-front curvature and reveals pronounced spatiotemporal couplings, including symmetry breaking upon propagation, axial red/blue shifts, and competing transverse chirps and peripheral redshifts. As a result, the well-known STOV/THL double duality is lost.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1088-1361-6463-aeca5b-3f35cd",
@@ -192,5 +603,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
