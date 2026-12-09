@@ -4,9 +4,38 @@
   "date": "2026-12-07",
   "window": [
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-09"
   ],
   "articles": [
+    {
+      "id": "10-1007-s00340-026-08730-0-abd10b",
+      "date": "2026-12-09",
+      "title": "Dielectric metasurface generated sidelobe-suppressed bessel beams for advanced light sheet microscopy",
+      "authors": "Jerin Geogy George, Nandan Satish Bhat, Shanti Bhattacharya, Kishan Dholakia",
+      "institutions": [],
+      "journal": "Applied Physics B",
+      "doi": "10.1007/s00340-026-08730-0",
+      "url": "https://doi.org/10.1007/s00340-026-08730-0",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "bessel",
+      "summary": "Bessel beams have been used extensively in light sheet microscopy due to their propagation-invariant and self-healing nature. While Bessel beams offer significant benefits, their sidelobes can limit axial resolution and image contrast. We present the experimental generation of both a zeroth- and first-order sidelobe-suppressed Bessel beam (SSBB) using a silicon nitride metasurface. The generated SSBBs exhibit approximately 57% (zeroth-order) and 45% (first-order) reduction in the sidelobe peak intensity compared to the standard Bessel beams. We further propagated these beams through fluorescent dyes and observed an overall reduced background. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "figs/10-1007-s00340-026-08730-0-abd10b.jpg",
+        "kind": "figure",
+        "credit": "CC BY 4.0 · via link.springer.com"
+      },
+      "source": "crossref"
+    },
     {
       "id": "10-1007-s00340-026-08749-3-d36c3b",
       "date": "2026-12-08",
@@ -35,6 +64,275 @@
         "credit": "Journal cover · Applied Physics B"
       },
       "source": "crossref"
+    },
+    {
+      "id": "10-1103-zvct-h8tw-349f1e",
+      "date": "2026-12-08",
+      "title": "Digitally controlled randomness and its impact on structured light",
+      "authors": "Kelsey Everts, Cade Peters, Andrew Forbes",
+      "institutions": [],
+      "journal": "Physical Review Applied",
+      "doi": "10.1103/zvct-h8tw",
+      "url": "https://doi.org/10.1103/zvct-h8tw",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ao-618532-5aeda1",
+      "date": "2026-12-08",
+      "title": "Confidence-guided laser stripe center recovery with spatial constraints for multi-line structured light calibration",
+      "authors": "HAORAN GAO, Weimin Zhong, Pengxiang Ge, renhao zheng, Ruhai Zhao, Huining Zhao",
+      "institutions": [],
+      "journal": "Applied Optics",
+      "doi": "10.1364/ao.618532",
+      "url": "https://doi.org/10.1364/ao.618532",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-josaa-621107-ee0f59",
+      "date": "2026-12-08",
+      "title": "Coupling Characteristics and Joint Optimization of Perfect Optical Vortex Beams and Step-Index Few-Mode Fibers under Atmospheric Turbulence",
+      "authors": "wenting zhang, Yupin Ji, Yan Qin",
+      "institutions": [],
+      "journal": "Journal of the Optical Society of America A",
+      "doi": "10.1364/josaa.621107",
+      "url": "https://doi.org/10.1364/josaa.621107",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Mode Multiplexing & Fibers",
+        "Characterization & Metrology",
+        "Turbulence & Free-Space Links"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ao-613344-d46e54",
+      "date": "2026-12-08",
+      "title": "Thermal Blooming Effect of Ince-Gaussian beam and Helical Ince-Gaussian beam Propagating through the Atmosphere",
+      "authors": "Jun Gao, Zhengcheng Hou, Mingming Zhang, Jinyue Chen, Jun Liu, Youyou Hu, Zhiyu Zhu",
+      "institutions": [],
+      "journal": "Applied Optics",
+      "doi": "10.1364/ao.613344",
+      "url": "https://doi.org/10.1364/ao.613344",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Turbulence & Free-Space Links"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0348909-bb7452",
+      "date": "2026-12-08",
+      "title": "1600th-order vortex laser based on off-axis pumping",
+      "authors": "Quan Sheng, Jianing Li, Zhibo Zhao, Tianchang Liu, Yangjun Hu, Dechen Zhan, Chunpeng Shi, Allam Srinivasa Rao, Pengbo Jiang, Wei Shi, Jianquan Yao, Takashige Omatsu",
+      "institutions": [
+        "Tianjin University 1",
+        "School of Precision Instrument and Optoelectronics Engineering",
+        "Molecular Chirality Research Center"
+      ],
+      "journal": "Harmonics and Scattering",
+      "doi": "10.1063/5.0348909",
+      "url": "https://doi.org/10.1063/5.0348909",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Mode Multiplexing & Fibers",
+        "Sensing & Metrology"
+      ],
+      "glyph": "vortex",
+      "summary": "We demonstrate ultrahigh-order vortex laser generation by off-axis pumping in a compact V-shaped laser cavity. By exploiting cavity astigmatism to shape the eigenmode family and further optimizing the cavity geometry and pump conditions, order-tunable Hermite–Gaussian output up to ∼1600th order is obtained from an end-pumped Nd:YVO4 laser and subsequently converted into the corresponding Laguerre–Gaussian vortices through unitary astigmatic mode conversion. The measured relation between pump displacement and mode order agrees well with overlap-integral analysis, confirming the validity of this mode-selection mechanism in the ultrahigh-order regime. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-prj-619380-0513df",
+      "date": "2026-12-08",
+      "title": "Direct Generation of Femtosecond Optical Vortices at 2-µm",
+      "authors": "Yongguang Zhao, Yinyin Wang, Wenlong Wei, Minqiang Kang, Heng Ding, Huaijin Zhang, Haohai Yu, Jingqin Su",
+      "institutions": [],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.619380",
+      "url": "https://doi.org/10.1364/prj.619380",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s44519-026-00026-2-f046c3",
+      "date": "2026-12-08",
+      "title": "Scalable multilayer diffractive neural network with all-optical nonlinear activation",
+      "authors": "Yiying Dong, Bohan Zhang, Ruiqi Liang, Wenhe Jia, Kunpeng Chen, Junye Zou, Futai Hu, Sheng Liu, Xiaokai Li, Yuanmu Yang",
+      "institutions": [],
+      "journal": "PhotoniX Synergy",
+      "doi": "10.1007/s44519-026-00026-2",
+      "url": "https://doi.org/10.1007/s44519-026-00026-2",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Inverse Design & AI"
+      ],
+      "glyph": "ai",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1367-2630-aecb98-201718",
+      "date": "2026-12-08",
+      "title": "Entanglement concentration for two-photon systems in the orbital-angular-momentum degree of freedom",
+      "authors": "Guanyu Wang, Lupei Qin",
+      "institutions": [
+        "Beijing University of Chemical Technology",
+        "Tianjin University"
+      ],
+      "journal": "New Journal of Physics",
+      "doi": "10.1088/1367-2630/aecb98",
+      "url": "https://doi.org/10.1088/1367-2630/aecb98",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Recently, photonic orbital angular momentum (OAM) entanglement has emerged as a core resource in quantum communication, and the concentration of these entangled states has become a critical technique to avoid fidelity and security degradation in long-distance quantum communication. Here, we present two entanglement concentration protocols (ECPs) for the two-photon systems in the partially entangled states in the OAM degree of freedom (DOF) with unknown and known parameters, respectively. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1093-epl-afdag039-c68800",
+      "date": "2026-12-08",
+      "title": "Dynamic switching of multichannel focused beams with polarization-multiplexing vortices in a bilayer metasurface",
+      "authors": "Danyang Wang, Jiayu Wang, Pujin Zhong, Zhengyong Song",
+      "institutions": [
+        "School of Electronic Science and Engineering"
+      ],
+      "journal": "Europhysics Letters",
+      "doi": "10.1093/epl/afdag039",
+      "url": "https://doi.org/10.1093/epl/afdag039",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Metasurfaces & Flat Optics",
+        "Integrated & On-Chip",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "With subwavelength meta-atoms, metasurfaces enable unprecedented control over terahertz (THz) waves, allowing precise modulation of amplitude, phase, and polarization within an ultra-compact form factor. Despite these static capabilities, achieving dynamic and fully polarization-multiplexing wavefront manipulation remains an open challenge. Notably, metasurfaces have demonstrated remarkable proficiency in generating vortex beams (VBs), which are indispensable for large-capacity optical information processing, precise particle trapping, and super-resolution imaging. By merging metalens and VB functionalities, they offer a powerful platform for compact and multifunctional optical systems. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-andp-70334-47cf0f",
+      "date": "2026-12-08",
+      "title": "Surface Plasmon Modes in THz Graphene Metasurface Composed of Coaxial Double‐Disks",
+      "authors": "Amanda Evangelista, Cristiano Oliveira, Victor Dmitriev",
+      "institutions": [
+        "Institute of Technology Federal University of Pará Pará Brazil",
+        "Federal Institute of Education Science and Technology of Roraima Roraima Brazil"
+      ],
+      "journal": "Annalen der Physik",
+      "doi": "10.1002/andp.70334",
+      "url": "https://doi.org/10.1002/andp.70334",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Sensing & Metrology"
+      ],
+      "glyph": "meta",
+      "summary": "Graphene‐based THz metasurfaces have attracted great attention as dynamically tunable optoelectronic devices, such as biochemical sensors, filters, modulators, and switches. In this work, we investigate electromagnetic properties of a THz periodic structure where the unit cell consists of two separated coaxial graphene disks. Symmetry of the array unit cell is described by the point group . Focus of the analysis is on the dipole modes of the disks and their hybridization in the structure consisting of a pair of disks. Near‐field interaction of plasmonic modes governs frequency separation of the in‐phase and out‐of‐phase modes. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-13563-ec17fb",
+      "date": "2026-12-08",
+      "title": "Fast and efficient algorithm for scalable atomic rearrangement using lightweight convolutional neural networks",
+      "authors": "Jingjie Zhou, Zihheng Liang, Bo Song",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.13563",
+      "url": "https://arxiv.org/abs/2612.13563",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Inverse Design & AI",
+        "Optical Computing"
+      ],
+      "glyph": "slm",
+      "summary": "Atomic rearrangement is crucial for scaling up neutral-atom arrays for quantum computing and simulation. Notably, recently proposed implementations of Shor's algorithm require tens of thousands of reconfigurable qubits. However, path optimization and its computational cost remain challenging in scaling up atom arrays. Here, we develop an atomic rearrangement algorithm based on a convolutional neural network (CNN) initially trained on data generated using breadth-first search (BFS), and benchmark its performance for both acousto-optic deflectors (AODs) and spatial light modulators (SLMs). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1021-acsnano-6c12744-629080",
@@ -314,6 +612,121 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-1364-oe-620212-4af413",
+      "date": "2026-12-07",
+      "title": "Tip-and-tilt-guided predictive piston correction for coherent vortex synthesis with a phased laser array under atmospheric turbulence",
+      "authors": "Jing Zuo, shanglin jiang, Zhijie Pan, Shunren Hu, Lixia Ji, Shuang Li, Ao Tang, Ziqiang Li, Gui Tian",
+      "institutions": [
+        "Institute of Optics and Electronics, Chinese Academy of Sciences"
+      ],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.620212",
+      "url": "https://doi.org/10.1364/oe.620212",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Adaptive Optics & Aberrations",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "slm",
+      "summary": "Dynamic piston errors limit coherent vortex synthesis when sensing and actuation are separated in time. Decomposed predictive piston correction (DPPC-Net) combines slope histories reflecting tip/tilt (TT) errors with internal optical diagnostics to forecast relative-piston increments. The numerical controller uses normalized focal-point intensity for stochastic parallel gradient descent (SPGD) locking with zero vortex phase. The fixed l = 2 vortex phase is loaded after locking. At the prescribed 3-ms numerical prediction horizon, DPPC-Net reduces trajectory-mean root-mean-square (RMS) piston error by 19.94% relative to SPGD on 84 core trajectories. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-oe-618748-b643c1",
+      "date": "2026-12-07",
+      "title": "Full vectorial reconstruction of tightly focused fields via Mie-scattering nanointerferometry",
+      "authors": "Mengxi Dong, Wei Wang, Haifeng Hu, Qiwen Zhan",
+      "institutions": [
+        "Fudan University",
+        "Shanghai Zhangjiang Laboratory",
+        "Zhangjiang Laboratory"
+      ],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.618748",
+      "url": "https://doi.org/10.1364/oe.618748",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spatiotemporal Measurement",
+        "Vector & Polarization Fields",
+        "Tight Focusing & Focal Fields",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "stmeas",
+      "summary": "Tightly focused vector fields are three-dimensional electromagnetic structures. High-numerical-aperture focusing reshapes the input amplitude, phase, and polarization distributions, generating coupled transverse–longitudinal components and localized structured polarization features. Full experimental characterization of these fields remains challenging because conventional measurements, such as near-field scanning optical microscopy, usually provide only partial information about the focal field. Mie scattering nanointerferometry offers a route for field reconstruction by using a nanoparticle probe to encode the vectorial field information into back-focal-plane intensity measurements. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-apxr-70223-8f9646",
+      "date": "2026-12-07",
+      "title": "Three‐Dimensional Trapping of a Quantum Scatterer by Two Counter‐Propagating Matter‐Wave Bessel Beams",
+      "authors": "Mujtahid Nishan, Prottay Saha, Mahdy Rahman Chowdhury",
+      "institutions": [
+        "Computer Engineering North South University",
+        "NSU Optics Lab North South University",
+        "NSU Center of Quantum Computing North South University"
+      ],
+      "journal": "Advanced Physics Research",
+      "doi": "10.1002/apxr.70223",
+      "url": "https://doi.org/10.1002/apxr.70223",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "Theory & Simulation"
+      ],
+      "glyph": "bessel",
+      "summary": "Structured light routinely traps small particles, whereas theoretical studies of engineered matter‐wave forces have reported only pulling and lateral forces. Two coherent, counter‐propagating zeroth‐order Bessel beams of helium atoms are incident on a heavy, atomic‐scale model scatterer. The force is obtained from full‐wave solutions of the stationary Schrödinger equation through the quantum‐mechanical stress tensor. The node of the resulting standing wave is a stable trap: the force vanishes there by symmetry, the stiffness matrix is positive‐definite, and the nearby force is conservative. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-jhep12-2026-065-d5c965",
+      "date": "2026-12-07",
+      "title": "Flat holography for spinor fields",
+      "authors": "Dmitry S. Ageev, Anna S. Bernakevich",
+      "institutions": [
+        "Russian Academy of Sciences",
+        "Lomonosov Moscow State University",
+        "Moscow Institute of Physics and Technology"
+      ],
+      "journal": "Journal of High Energy Physics",
+      "doi": "10.1007/jhep12(2026)065",
+      "url": "https://doi.org/10.1007/jhep12(2026)065",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Theory & Simulation"
+      ],
+      "glyph": "slm",
+      "summary": "A bstract We extend the hyperbolic Milne-slicing construction of flat holography in four-dimensional Minkowski spacetime from scalar fields to massless spin- \\frac12 1 2 fields. We solve the massive mode equation and restrict the boundary source-response analysis to the massless sector. Decomposition into harmonics on three-dimensional hyperbolic space, labeled by a continuous principal-series parameter, yields a separated-point nonlocal kernel up to the action normalization and local contact terms. The kernel has the universal form required by two-dimensional conformal covariance for spin- \\frac12 1 2 principal-series primaries. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-high-energy-physics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of High Energy Physics"
+      },
+      "source": "crossref"
     },
     {
       "id": "10-1140-epjp-s13360-026-08569-6-524d9f",
@@ -600,8 +1013,54 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optcom-2026-134084-80dd05",
+      "date": "2026-12-01",
+      "title": "Generation and Dynamic Control of Vector Vortex Beams Based on a Ge2Sb2Se4Te1 Phase-Change Metasurface",
+      "authors": "Xiang LU, Junwei XU, Xiangyang DUAN, Ximin TIAN, Zhengyang CHEN, Yingguo ZHANG, Lilong YANG",
+      "institutions": [],
+      "journal": "Optics Communications",
+      "doi": "10.1016/j.optcom.2026.134084",
+      "url": "https://doi.org/10.1016/j.optcom.2026.134084",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-wavemoti-2026-103909-7e7bdd",
+      "date": "2026-12-01",
+      "title": "Dynamics of novel localized waves and soliton molecules in new (3+1)-dimensional integrable equations",
+      "authors": "Jingfeng Quan, Xiaoyan Tang",
+      "institutions": [],
+      "journal": "Wave Motion",
+      "doi": "10.1016/j.wavemoti.2026.103909",
+      "url": "https://doi.org/10.1016/j.wavemoti.2026.103909",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Light Bullets & X-Waves",
+        "Nonlinear & Quantum Structured Light"
+      ],
+      "glyph": "bullet",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     }
   ],
   "removed": [],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

@@ -88,5 +88,10 @@
     "src": "covers/the-european-physical-journal-plus.jpg",
     "kind": "cover",
     "credit": "Journal cover · The European Physical Journal Plus"
+  },
+  "journal of high energy physics": {
+    "src": "covers/journal-of-high-energy-physics.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Journal of High Energy Physics"
   }
 }
