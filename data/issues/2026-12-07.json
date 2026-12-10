@@ -4,9 +4,82 @@
   "date": "2026-12-07",
   "window": [
     "2026-12-07",
-    "2026-12-09"
+    "2026-12-10"
   ],
   "articles": [
+    {
+      "id": "10-1364-oe-619294-5119a0",
+      "date": "2026-12-10",
+      "title": "Holographic beam-pointing stabilization using a spatial light modulator",
+      "authors": "Satoshi Hasegawa, Yoshio Hayasaki",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.619294",
+      "url": "https://doi.org/10.1364/oe.619294",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography"
+      ],
+      "glyph": "slm",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41598-026-73119-0-f88326",
+      "date": "2026-12-10",
+      "title": "Quantum-enhanced graphene–plasmonic metasurface spr biosensor for ultrasensitive multiplex cancer biomarker detection",
+      "authors": "Fahad A. Almalki, Faris A. Almalki",
+      "institutions": [],
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-026-73119-0",
+      "url": "https://doi.org/10.1038/s41598-026-73119-0",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Characterization & Metrology",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "Cancer remains one of the leading causes of death with the requirement of an ultra sensitive biosensing platform capable of detecting many clinically relevant biomarkers down to early stages of disease. In this paper we present a quantum enhanced surface plasmon resonance (SPR) biosensor platform, which benefits from quantum tunneling effects taking place in the gap between the plasmonic nanomaterials, and enhances electromagnetic field confinement and resonance sensitivity enabling high sensitivity screening of multiple types of cancer based on the multiplex detection of prostate-specific antigen (PSA), carcinoembryonic antigen (CEA), alpha-fetoprotein (AFP) and circulating tumor DNA …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-ap-9-1-016012-286edb",
+      "date": "2026-12-10",
+      "title": "Multi-order diffraction decoupled on-chip metasurface with expanded functionalities",
+      "authors": "Jiacheng Sun, Tao Li",
+      "institutions": [
+        "Nanjing University"
+      ],
+      "journal": "Advanced Photonics",
+      "doi": "10.1117/1.ap.9.1.016012",
+      "url": "https://doi.org/10.1117/1.ap.9.1.016012",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Integrated & On-Chip",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "Diffraction gratings distribute the optical energy across distinct orders but intrinsically lack the ability to encode arbitrary phase profiles and polarization states. By contrast, metasurfaces offer exceptional versatility for multidimensional light field manipulation, whereas they fall short in simultaneously tailoring multiple diffraction orders. A multi-order Jones matrix framework of on-chip metasurface is proposed to elaborate on the simultaneous multi-order diffraction control over amplitude, phase, and polarization. It provides a thorough explanation of the detour phase effect for arbitrary lattice arrangements. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
     {
       "id": "10-1007-s00340-026-08730-0-abd10b",
       "date": "2026-12-09",
@@ -34,6 +107,80 @@
         "kind": "figure",
         "credit": "CC BY 4.0 · via link.springer.com"
       },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-josaa-615908-15ab34",
+      "date": "2026-12-09",
+      "title": "Design of pixelated spiral photon sieves for optical vortex generation via simulated annealing",
+      "authors": "Shunda Wang, Haiyun Mao, Yan Zhang, Xunhong Chen, Yindong Wang, Ping Jiang, Huajun Yang",
+      "institutions": [],
+      "journal": "Journal of the Optical Society of America A",
+      "doi": "10.1364/josaa.615908",
+      "url": "https://doi.org/10.1364/josaa.615908",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "SLM, DMD & Holography",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "A simulated annealing-based optimization method for pixelated spiral photon-sieve design is proposed for optical vortex generation. By introducing the Metropolis acceptance criterion, the optimization capability for discrete pinhole arrangements is improved. Considering the pixelated characteristics of spatial light modulators (SLMs), a square-pinhole photon-sieve model compatible with SLM display is developed. Numerical simulations and experiments demonstrate the generation of transverse vortex arrays and photon gears with opposite topological charges, while numerical analysis further verifies multi-plane vortex generation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0351251-6b792c",
+      "date": "2026-12-09",
+      "title": "Physics-aware optical diffractive neural networks for robust quantitative phase cell classification",
+      "authors": "Ru Zhang, Liang Zhao, Anhui Liu, Yanping He",
+      "institutions": [
+        "School of Artificial Intelligence Science and Technology",
+        "Institute of Photonic Chips"
+      ],
+      "journal": "APL Photonics",
+      "doi": "10.1063/5.0351251",
+      "url": "https://doi.org/10.1063/5.0351251",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Adaptive Optics & Aberrations",
+        "Inverse Design & AI",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "ao",
+      "summary": "The growing demand for high-throughput and real-time single-cell analysis with enhanced quantitative contrast has highlighted the inherent limitations of existing flow-based single-cell analysis platforms, which remain heavily dependent on fluorescence labeling and electronic data processing. As biological cells are transparent weak-phase objects and, therefore, poorly distinguishable under intensity-based imaging, quantitative phase imaging (QPI) provides a label-free and physically grounded modality by directly measuring optical path length variations. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1103-27db-xk5m-9363b9",
+      "date": "2026-12-09",
+      "title": "Thouless pumping of wave action in photonic time crystals",
+      "authors": "Minwook Kyung, Younsung Kim, Kyungmin Lee, Hee Chul Park, Moon Jip Park, Bumki Min",
+      "institutions": [],
+      "journal": "Physical Review Research",
+      "doi": "10.1103/27db-xk5m",
+      "url": "https://doi.org/10.1103/27db-xk5m",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Time-Varying Media & Temporal Interfaces"
+      ],
+      "glyph": "timevary",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
       "source": "crossref"
     },
     {
@@ -937,6 +1084,34 @@
       "source": "arxiv"
     },
     {
+      "id": "10-48550-arxiv-2612-09127-b73312",
+      "date": "2026-12-05",
+      "title": "Phase transfer and interference in degenerate four-wave mixing with Laguerre-Gaussian pump beams",
+      "authors": "Alexandre A. C. de Almeida, Pedro Henrique Castro Magalhães [UNESP] Ferreira, Mateus R. L. da Motta, Marco P. M. de Souza, Sandra S. Vianna",
+      "institutions": [
+        "Universidade Federal de Pernambuco",
+        "Universidade Federal de Rondônia"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.09127",
+      "url": "https://doi.org/10.48550/arxiv.2612.09127",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Nonlinear & Quantum Structured Light",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "We study how a spatially uniform phase applied to one of two Laguerre-Gaussian pump beams is transferred to the fields generated by degenerate four-wave mixing in rubidium vapor. Both pump beams originate from a single laser and establish a common phase reference for the two nonlinear signals. By superimposing the generated fields coaxially, we observe a petal-shaped interference pattern that rotates as we scan the phase of one pump. We examine this rotation for different input topological charges and matched or unequal output paths. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
       "id": "10-1088-1361-6463-aeca5b-3f35cd",
       "date": "2026-12-04",
       "title": "Nonlocal flatband engineering for angle-robust chiral second-harmonic generation in an all-dielectric metasurface",
@@ -1059,8 +1234,125 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-infrared-2026-107067-c49858",
+      "date": "2026-12-01",
+      "title": "Continuously tunable-order Laguerre-Gaussian laser generation from a simple side-pumped Nd:YAG module cavity",
+      "authors": "Tao Chen, Yikai Gong, Wei Xia, Bin Jin, Jiaqi Shi, Chao Wang, Yuhu Ren, H. Zhang",
+      "institutions": [
+        "University of Jinan",
+        "Weifang University",
+        "Shenzhen Technology University"
+      ],
+      "journal": "Infrared Physics & Technology",
+      "doi": "10.1016/j.infrared.2026.107067",
+      "url": "https://doi.org/10.1016/j.infrared.2026.107067",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-optcom-2026-134070-18de43",
+      "date": "2026-12-01",
+      "title": "Improved wavefront control with spatial light modulators using single-pass phase precompensation",
+      "authors": "YuanHao Jiang, Tomohiro Maeda, Hideyuki Sotobayashi",
+      "institutions": [],
+      "journal": "Optics Communications",
+      "doi": "10.1016/j.optcom.2026.134070",
+      "url": "https://doi.org/10.1016/j.optcom.2026.134070",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "SLM, DMD & Holography"
+      ],
+      "glyph": "slm",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optcom-2026-134093-b58376",
+      "date": "2026-12-01",
+      "title": "Beating Phenomenon of Elliptical Light Bullets in Nonlinear Metamaterials",
+      "authors": "V. Sabeer, A.K. Shafeeque Ali, Mustafa Bayram, Peediyekkal Jayaram, P. Sudheesh",
+      "institutions": [],
+      "journal": "Optics Communications",
+      "doi": "10.1016/j.optcom.2026.134093",
+      "url": "https://doi.org/10.1016/j.optcom.2026.134093",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Light Bullets & X-Waves"
+      ],
+      "glyph": "bullet",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optcom-2026-134088-ce2cbc",
+      "date": "2026-12-01",
+      "title": "Polarization-Engineered Reflective Confocal Microscopy Using Azimuthally Polarized Vortex Illumination",
+      "authors": "Shuhao Shen, Yupeng Zhang, Jing Huang, Rui Chen, Xueli Chen",
+      "institutions": [],
+      "journal": "Optics Communications",
+      "doi": "10.1016/j.optcom.2026.134088",
+      "url": "https://doi.org/10.1016/j.optcom.2026.134088",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optcom-2026-134091-9bbb9d",
+      "date": "2026-12-01",
+      "title": "Bayesian-optimized system based on dual two-dimensional Dammann vortex gratings for orbital angular momentum multiplexing and demultiplexing under atmospheric turbulence",
+      "authors": "Pengjie Wang, Yan Zhang, Weiwei Zhou, Huajun Yang, Ping JIang",
+      "institutions": [],
+      "journal": "Optics Communications",
+      "doi": "10.1016/j.optcom.2026.134091",
+      "url": "https://doi.org/10.1016/j.optcom.2026.134091",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Mode Multiplexing & Fibers",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     }
   ],
   "removed": [],
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
 }

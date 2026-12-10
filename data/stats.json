@@ -738,5 +738,25 @@
   "relevant": 247,
   "added": 18,
   "venue_rejected": 8
+ },
+ {
+  "date": "2026-12-10 18:41",
+  "issue": "2026-12-07",
+  "window": [
+   "2026-12-07",
+   "2026-12-10"
+  ],
+  "sources": {
+   "europepmc": 0,
+   "openalex": 505,
+   "crossref": 8725,
+   "crossref_core_journals": 0,
+   "arxiv": 9
+  },
+  "raw": 9239,
+  "unique": 4914,
+  "relevant": 107,
+  "added": 12,
+  "venue_rejected": 3
  }
 ]
