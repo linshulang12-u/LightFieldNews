@@ -4,9 +4,87 @@
   "date": "2026-12-07",
   "window": [
     "2026-12-07",
-    "2026-12-10"
+    "2026-12-11"
   ],
   "articles": [
+    {
+      "id": "10-1016-j-optlastec-2026-117414-72a86e",
+      "date": "2027-04-01",
+      "title": "CDC-Net: Dynamic consistency supervision for efficient and high-fidelity phase-only hologram generation",
+      "authors": "Kang You, Chao Han, Minzhi Dong, Zhenyu Tong, Shuaiwei Yin",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117414",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117414",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography"
+      ],
+      "glyph": "slm",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1674-1056-aecd63-f52bae",
+      "date": "2026-12-11",
+      "title": "Inverse design of the pump profile for balanced broadband two-photon orbital angular momentum entanglement",
+      "authors": "Dong Chai, Jianxin Wang, Jingjing Fan, Yilin Hua",
+      "institutions": [
+        "University of Shanghai for Science and Technology"
+      ],
+      "journal": "Chinese Physics B",
+      "doi": "10.1088/1674-1056/aecd63",
+      "url": "https://doi.org/10.1088/1674-1056/aecd63",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Mode Multiplexing & Fibers",
+        "Inverse Design & AI",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "vortex",
+      "summary": "Orbital angular momentum (OAM) entanglement of photons is intrinsically high-dimensional and serves as an important resource for quantum information processing. However, when a fundamental Gaussian beam is used as the pump in spontaneous parametric down-conversion (SPDC), the two-photon OAM spectrum decays with increasing mode order, limiting the spiral bandwidth and effective entanglement dimensionality. Although spatial shaping of the pump field can broaden the OAM spectrum, conventional approaches based on predefined analytic profiles generally yield non-uniform coincidence probabilities across a prescribed target subspace. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1674-1056-aecd6c-fb8876",
+      "date": "2026-12-11",
+      "title": "Metasurface-based decoding for coaxial four-channel polarization multiplexing and power reconstruction",
+      "authors": "Jiateng Lu, Pengchao He, Ying Kou, Dong Yao",
+      "institutions": [
+        "Chinese Academy of Sciences"
+      ],
+      "journal": "Chinese Physics B",
+      "doi": "10.1088/1674-1056/aecd6c",
+      "url": "https://doi.org/10.1088/1674-1056/aecd6c",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "Polarization multiplexing is an important technique to boost the capacity of free-space laser communication. However, conventional polarization multiplexing relies on two mutually orthogonal polarization states, which limits the number of available polarization channels. To address this challenge, we propose a metasurface-based decoding scheme for four-channel nonorthogonal polarization multiplexing. The metasurface maps the combined field from four channels with prescribed input polarizations (0° and 45° linear polarization, left and right circular polarization) onto four spatially separated focal spots, producing four polarization-dependent intensity responses. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
     {
       "id": "10-1364-oe-619294-5119a0",
       "date": "2026-12-10",
@@ -79,6 +157,199 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1088-2040-8986-aeccf7-d22007",
+      "date": "2026-12-10",
+      "title": "Vector vortex pin-like and inverted-pin beams in turbulent biological tissue",
+      "authors": "D. Abouelaoualim, Morad EL KHOU",
+      "institutions": [
+        "Cadi Ayyad University"
+      ],
+      "journal": "Journal of Optics",
+      "doi": "10.1088/2040-8986/aeccf7",
+      "url": "https://doi.org/10.1088/2040-8986/aeccf7",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Pin-like beams use a power-law radial phase to control how the energy of a structured field converges onto the optical axis, but their vector counterparts have so far been studied only in atmospheric turbulence. We investigate vector vortex pin-like beams (VVPBs) and vector vortex inverted-pin beams (VVIPBs) in weakly to moderately scattering biological tissue. A depth-based design rule fixes the phase coefficient so that the pin, Bessel–Gauss and inverted-pin regimes reach the same target depth with the same first-ring radius, and an analytical expression for this radius reproduces the free-space evolution. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-optics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Optics"
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-1021-acsphotonics-6c01240-eb1923",
+      "date": "2026-12-10",
+      "title": "Polarization-Encoded RMCW LiDAR with Intrinsic Background-Light Rejection via Metasurface-Enabled Differential Detection",
+      "authors": "Yunxiao Ji, Chu Wang, Hanwen Guo, Shaotang Wei, Xiaoguang Zhao, Kaichun Zhao, Zilun Wang, Lingyun Zhang, Junya Wang, Zheng You",
+      "institutions": [
+        "Huazhong University of Science and Technology",
+        "Tsinghua University"
+      ],
+      "journal": "ACS Photonics",
+      "doi": "10.1021/acsphotonics.6c01240",
+      "url": "https://doi.org/10.1021/acsphotonics.6c01240",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "Robust laser ranging under background illumination remains a challenge for Light Detection and Ranging (LiDAR), as ambient light and intensity fluctuations degrade the received signal. Here, we propose a polarization-encoded random-modulated continuous-wave (RMCW) LiDAR based on polarization shift keying (PolSK) and differential detection. The pseudo-random code is mapped onto orthogonal circular polarization states, allowing continuous optical transmission and complementary reception in two channels. A dielectric metasurface combines polarization separation and focusing in a single planar receiver element. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-622906-b8b3ca",
+      "date": "2026-12-10",
+      "title": "Emulating system impairments in free-space optical links using standard optical communications components",
+      "authors": "Yisong Xu, Chawaphon Prayoonyong, Yonghang Sun, Benjamin Dix-Matthews, David Gozzard, Sascha Schediwy, Arthur Lowery, Bill Corcoran",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.622906",
+      "url": "https://doi.org/10.1364/oe.622906",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Optical Communication"
+      ],
+      "glyph": "skyrmion",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-nap2-70399-5c0d93",
+      "date": "2026-12-10",
+      "title": "End‐to‐End Beam Shaping via Physics‐Embedded Deep Learning for Femtosecond Laser Direct Patterning",
+      "authors": "Xupeng Yuan, Junyong Zhang, Yan Xue, Cong Chen, Ke Liu, Xin Zheng, Xiao Liang, Yanli Zhang, Xiuping Zhang, Yang Liao, Yuxin Leng",
+      "institutions": [
+        "CAS Center for Excellence in Ultra‐intense Laser Science Shanghai China"
+      ],
+      "journal": "Nanophotonics",
+      "doi": "10.1002/nap2.70399",
+      "url": "https://doi.org/10.1002/nap2.70399",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Inverse Design & AI",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "slm",
+      "summary": "High‐precision phase design for laser beam shaping is critical for improving the processing efficiency and fabrication quality of femtosecond laser direct patterning. Existing approaches mostly learn the intensity‐to‐phase mapping purely from data, or employ the physical model only as an output‐level loss; both suffer from insufficient physical consistency and depend on large‐scale labeled datasets. To address these bottlenecks, this work proposes a strongly coupled physics‐embedded deep learning framework with feature‐level embedding for high‐accuracy phase prediction. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/nanophotonics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Nanophotonics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-2040-8986-aeccf8-b6bda8",
+      "date": "2026-12-10",
+      "title": "Numerical Investigation of an End-to-End Simulation Framework for Metasurface-Based Optical Convolutional Neural Networks for Image Classification",
+      "authors": "Wanjun Wang, Jiayi Hu, Jiaqi Zhao, Siqi Li, Guoxi Wang",
+      "institutions": [
+        "Xi'an Institute of Optics and Precision Mechanics of CAS"
+      ],
+      "journal": "Journal of Optics",
+      "doi": "10.1088/2040-8986/aeccf8",
+      "url": "https://doi.org/10.1088/2040-8986/aeccf8",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "The rapid advancement of artificial intelligence has driven the widespread adoption of convolutional neural networks in image recognition. However, their high computational complexity and frequent data movement pose challenges for deployment in embedded and real time systems. In this work, we propose an end-to-end simulation framework to explore the application of metasurfaces in image classification. This method supports both single-channel and multi-channel input image classification. For single-channel inputs, grayscale image classification is achieved via transmission-phase modulation of the metasurface. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-optics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Optics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-16835-ae2232",
+      "date": "2026-12-10",
+      "title": "Photon statistics of spatially structured phase-conjugated light",
+      "authors": "Aaron A. Aguilar-Cardoso, Tobey J. B. Luck, Manuel F. Ferrer-Garcia, Cheng Li, Jeremy Upham, Jeff S. Lundeen, Robert W. Boyd",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.16835",
+      "url": "https://arxiv.org/abs/2612.16835",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Wavefront Shaping & Scattering",
+        "Theory & Simulation"
+      ],
+      "glyph": "vortex",
+      "summary": "Stimulated parametric down-conversion offers an all-optical approach to phase conjugation through nonlinear optical interactions. To characterize the photon statistics of spatially structured phase-conjugated fields generated through this process, we develop a multimode quantum theoretical model combining the spatial decomposition of the nonlinear interaction with the quantum theory of parametric amplification. Our model shows that the phase-conjugated field is described by a multimode product of displaced thermal states, with each spatial mode characterized by a mode-dependent squeezing parameter. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-16468-872de7",
+      "date": "2026-12-10",
+      "title": "The diffraction of laser pulses is inherently mediated by space-time vortices",
+      "authors": "Marcos G. Barriopedro, Spencer W. Jolly",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.16468",
+      "url": "https://arxiv.org/abs/2612.16468",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Space-Time Wave Packets",
+        "Spatiotemporal Optical Vortices",
+        "Vortex & OAM Beams",
+        "Tight Focusing & Focal Fields",
+        "Theory & Simulation"
+      ],
+      "glyph": "stov",
+      "summary": "Spatiotemporal optical vortices (STOVs) are phase singularities that live in the space-time plane of a light pulse. Until now, they have been produced by imposed space-time couplings, such as tilt, chirp or nonlinear effects. Here we show that the chromatic nature of diffraction induces STOVs in ultrashort pulses with no imposed spatiotemporal coupling. Using an analytical approximation of the focal field, we identify the singularities and their charges from the spatial structure of the pupil. We then show that the topology can be tailored to produce high-order topological charges, and space-time links and knots.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1007-s00340-026-08730-0-abd10b",
@@ -182,6 +453,30 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1364-opticaopen-35235283-a86ad8",
+      "date": "2026-12-09",
+      "title": "Improving modulation accuracy in liquid crystal spatial light modulators by transferring a measured subpixel phase model",
+      "authors": "Yuanhao Jiang, Tomohiro Maeda, Hideyuki Sotobayashi",
+      "institutions": [],
+      "journal": "",
+      "doi": "10.1364/opticaopen.35235283",
+      "url": "https://doi.org/10.1364/opticaopen.35235283",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Mode Multiplexing & Fibers",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "slm",
+      "summary": "Coupling between neighboring pixels smooths the phase steps commanded on a liquid crystal spatial light modulator. A factory lookup table assigns a fixed phase to each drive code, regardless of the codes on neighboring pixels. We used the measured phase response to select drive patterns that produce an optical field closer to the target. We trained a fully convolutional network on microscopic phase maps from one modulator and transferred it to a second unit of the same model. With the network weights fixed, we used ten holograms within the nominal 2π range to fit the phase lookup tables and optical geometry on the second unit. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1007-s00340-026-08749-3-d36c3b",
@@ -480,6 +775,90 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-1103-klsk-mcd2-56b88c",
+      "date": "2026-12-08",
+      "title": "Direct generation of hybrid entangled states in three-dimensional nonlinear photonic crystals",
+      "authors": "Qian Yu, Xiaoyi Xu, Xinzhe Yang, Chuan Xu, Pengcheng Chen, Lijian Zhang, Shining Zhu, Min Xiao, Yong Zhang",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/klsk-mcd2",
+      "url": "https://doi.org/10.1103/klsk-mcd2",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Mode Multiplexing & Fibers",
+        "Characterization & Metrology",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Hybrid entangled states (HES) not only provide multiple dimensions to encode information but also leverage the unique characteristics of different degrees of freedom for advanced quantum tasks. However, previous efforts to generate these states in light generally involves a multi-step process, i.e., the generation of entangled photons and the subsequent post-selection or mode conversion. In this work, we propose to use the laser-poled 3D nonlinear photonic crystals (NPC) for direct generation of an orbital angular momentum (OAM)-path HES. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-oe-615849-d18b2a",
+      "date": "2026-12-08",
+      "title": "Inverse-designed ultra-compact on-chip OAM generators with mode multiplexing, direction-decoupled control, and phase-change tunability",
+      "authors": "Ziteng Hu, Wangzhe Zhou, Hansi Ma, Yiyi Li, Wei Li, Hang Cheng, Lan 兰 Zhou 周, Lushibei Fan, Jia-Gui Wu, Teng Li, Hengfeng Yan, Junbo Yang",
+      "institutions": [
+        "Hunan University of Technology and Business",
+        "Harbin Institute of Technology",
+        "Zhejiang Normal University"
+      ],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.615849",
+      "url": "https://doi.org/10.1364/oe.615849",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Mode Multiplexing & Fibers",
+        "Integrated & On-Chip",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Orbital angular momentum (OAM) provides a versatile degree of freedom for light-field manipulation, spurring extensive research in optical communications and quantum photonics. Integrated OAM generators are attractive for on-chip systems, yet achieving high capacity, propagation-direction decoupling, and dynamic reconfigurability within a compact footprint remains challenging. Here, we present three types of ultracompact silicon OAM generators to address these challenges. First, a dual-port multimode OAM generator employs TE 0 and TM 0 inputs to respectively generate y -pol. OAM ±1 and x -pol. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1038-s41467-026-79991-8-b8ba56",
+      "date": "2026-12-08",
+      "title": "Quantitative label-free histological imaging via an engineered meta-pupil",
+      "authors": "Huijie Hao, Xinwei Wang, Yifei Mu, Xinran Kong, Chengfeng Pan, Shutao Zhang, Bochang Wu, Joel K. W. Yang, Jian Liu, Hao Wang, Patrice Genevet, Xumin Ding, Guangwei Hu",
+      "institutions": [
+        "Harbin Institute of Technology",
+        "Nanyang Technological University",
+        "Shanghai Jiao Tong University"
+      ],
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79991-8",
+      "url": "https://doi.org/10.1038/s41467-026-79991-8",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Characterization & Metrology",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "meta",
+      "summary": "High-fidelity imaging of biological structures requires absorption and phase information, yet multimodal imaging often relies on complex optical systems. We present a complex-amplitude microscopy approach based on a k -space meta-pupil for quantitative label-free histological characterization using a monolithic metasurface. The device provides five polarization-controllable Fourier-plane amplitude transfer functions within a single static element, enabling switching between bright-field and quantitative phase imaging. Bright-field imaging captures tissue geometry through light attenuation, while phase imaging resolves microstructural details and refractive index variations. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1021-acsnano-6c12744-629080",
@@ -1351,8 +1730,119 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-dt-2026-11-008-cebc2b",
+      "date": "2026-12-01",
+      "title": "Complex-amplitude manipulation of orthogonal circularly polarized terahertz waves based on near-field interference in all-dielectric metasurface",
+      "authors": "Jialuo Ding, Li Luo, 徐航, Jiatong Liu, Yuni Zheng, Yuanyuan Lv, Lin Liu, Menghan Chen, Yan Zhang, Jie Li, Jianquan Yao",
+      "institutions": [
+        "Chengdu University of Information Technology",
+        "Tianjin University",
+        "Capital Normal University"
+      ],
+      "journal": "Defence Technology",
+      "doi": "10.1016/j.dt.2026.11.008",
+      "url": "https://doi.org/10.1016/j.dt.2026.11.008",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "To address the limitations of conventional metasurface complex-amplitude manipulation techniques, this paper proposes and systematically investigates a metasurface platform based on near-field interference of chiral meta-atoms. Through combined simulation analysis and experimental verification, the device performance is validated and complex-amplitude manipulation of orthogonal circularly polarized terahertz waves is realized. Each meta-pixel unit consists of two different chiral meta-atoms arranged in an interleaved manner. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-26599-nr-2026-94909383-84ddef",
+      "date": "2026-11-30",
+      "title": "Hybrid metasurface-MoS 2 optoelectronic synapses for broadband neuromorphic visual perception and imaging",
+      "authors": "Juan Li, Ye Liu, Wajid Ali, Ming Huang, Fenghao Yu, Xiao Liu, Ziwei Li, Anlian Pan",
+      "institutions": [],
+      "journal": "Nano Research",
+      "doi": "10.26599/nr.2026.94909383",
+      "url": "https://doi.org/10.26599/nr.2026.94909383",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "The neuromorphic optoelectronic visual system based on two-dimensional (2D) semiconductors exhibits considerable potential for applications in image recognition and adaptive perception imaging. However, the intrinsic bandgap characteristics and limited optoelectronic conversion efficiency restrict their operations, which fails to meet the demands for hyperspectral detection in industrial vision inspection. In this study, we demonstrate an optoelectronic synaptic device based on a hybrid metasurface-molybdenum disulfide (MoS2) structure, which achieves broadband neuromorphic visual perception and high-accuracy objective detection. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/nano-research.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Nano Research"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-84041-iem-260105-fd58e8",
+      "date": "2026-07-31",
+      "title": "Inverse Design of Polygon-like Vortex Beam Manipulation Based on Deep Learning",
+      "authors": "Xuan Xu, Xufeng Jing",
+      "institutions": [
+        "China Jiliang University"
+      ],
+      "journal": "Intelligent Electronics &amp; Metrology",
+      "doi": "10.84041/iem.260105",
+      "url": "https://doi.org/10.84041/iem.260105",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Inverse Design & AI",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Vector vortex beams hold significant application value in quantum information, optical micromanipulation, and related fields. However, their efficient generation and flexible manipulation remain challenging. Conventional optimization of metasurface unit structures relies on exhaustive scanning or empirical design, which suffers from low efficiency and difficulty in guaranteeing global optimality. To address these issues, this paper introduces a deep learning-based inverse design approach and constructs a cascaded neural network model for the rapid and precise optimization of all-dielectric alumina metasurface unit structures. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-84041-iem-260104-324dfb",
+      "date": "2026-07-31",
+      "title": "Design of Broadband and Ultra-Narrowband Tunable Metasurface Absorber Based on Hybrid Ceramic and Vanadium Dioxide Materials",
+      "authors": "Ke Jiang, Xufeng Jing",
+      "institutions": [
+        "China Jiliang University"
+      ],
+      "journal": "Intelligent Electronics &amp; Metrology",
+      "doi": "10.84041/iem.260104",
+      "url": "https://doi.org/10.84041/iem.260104",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "With the rapid advancement of terahertz (THz) technology, metasurface absorbers featuring high-efficiency absorption and dynamic tunability have exhibited broad application prospects in fields such as stealth technology, sensing, and energy regulation. However, conventional metallic absorbers suffer from inherent issues including high loss and insufficient tunability. To address these drawbacks, this paper proposes and designs a tunable terahertz metasurface absorber based on an alumina dielectric structure integrated with an ultra-thin vanadium dioxide (VO₂) coating. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     }
   ],
   "removed": [],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }

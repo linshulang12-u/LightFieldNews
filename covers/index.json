@@ -93,5 +93,15 @@
     "src": "covers/journal-of-high-energy-physics.jpg",
     "kind": "cover",
     "credit": "Journal cover · Journal of High Energy Physics"
+  },
+  "nanophotonics": {
+    "src": "covers/nanophotonics.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Nanophotonics"
+  },
+  "nano research": {
+    "src": "covers/nano-research.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Nano Research"
   }
 }
