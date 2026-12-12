@@ -4,7 +4,7 @@
   "date": "2026-12-07",
   "window": [
     "2026-12-07",
-    "2026-12-11"
+    "2026-12-12"
   ],
   "articles": [
     {
@@ -22,6 +22,74 @@
         "SLM, DMD & Holography"
       ],
       "glyph": "slm",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117298-1a96e6",
+      "date": "2027-04-01",
+      "title": "Biological phase imaging via a liquid-crystal Pancharatnam-Berry phase optical differentiator",
+      "authors": "Shuoqing Liu, Bingran Zhang, Xiang Zhou, Wenhao Xu",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117298",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117298",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117406-ae0b15",
+      "date": "2027-04-01",
+      "title": "Metarelief based on biconic microaxicons’ array for generating and selectively detecting inhomogeneous polarization in the near field",
+      "authors": "Pavel A. Khorin, Sergey A. Degtyarev, Stanislav K. Sergunin, Nikolay A. Ivliev, Svetlana N. Khonina",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117406",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117406",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams"
+      ],
+      "glyph": "bessel",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-engappai-2026-116932-7a4ded",
+      "date": "2027-02-01",
+      "title": "Model-free weld seam extraction from structured-light point clouds via part-level segmentation",
+      "authors": "Chengyuan Ma, Zheng Meng, Zhongqi Wang, Mingyuan Ma, Bo Chen, Caiwang Tan, Xiaoguo Song",
+      "institutions": [],
+      "journal": "Engineering Applications of Artificial Intelligence",
+      "doi": "10.1016/j.engappai.2026.116932",
+      "url": "https://doi.org/10.1016/j.engappai.2026.116932",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
       "summary": "",
       "why": "",
       "pick": false,
@@ -78,6 +146,257 @@
       ],
       "glyph": "vector",
       "summary": "Polarization multiplexing is an important technique to boost the capacity of free-space laser communication. However, conventional polarization multiplexing relies on two mutually orthogonal polarization states, which limits the number of available polarization channels. To address this challenge, we propose a metasurface-based decoding scheme for four-channel nonorthogonal polarization multiplexing. The metasurface maps the combined field from four channels with prescribed input polarizations (0° and 45° linear polarization, left and right circular polarization) onto four spatially separated focal spots, producing four polarization-dependent intensity responses. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1103-3wm1-9knb-cb83d2",
+      "date": "2026-12-11",
+      "title": "Collective decoherence of quantum structured light in random media",
+      "authors": "Li-Ping Yang",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/3wm1-9knb",
+      "url": "https://doi.org/10.1103/3wm1-9knb",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Nonlinear & Quantum Structured Light"
+      ],
+      "glyph": "nonlinear",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1088-1361-6501-aecda1-f510bf",
+      "date": "2026-12-11",
+      "title": "A rapid non-contact measurement method for spur gear tooth thickness deviation based on linestructured light",
+      "authors": "Tao Wang, Boquan Song, Shengbing Xie, Jingang Liu, Hua Qiao, Yue Zhang",
+      "institutions": [
+        "Xiangtan University"
+      ],
+      "journal": "Measurement Science and Technology",
+      "doi": "10.1088/1361-6501/aecda1",
+      "url": "https://doi.org/10.1088/1361-6501/aecda1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
+      "summary": "Accurate measurement of tooth thickness deviation is of great significance for ensuring the transmission performance of gears. In current industrial practice, the measurement of tooth thickness deviation still encounters challenges such as long measurement times, operator-dependent manual measurements, and difficulty in achieving accurate full-profile evaluation, especially under the requirements of high-precision and automated inspection. To address this issue, this paper proposes a non-contact method for measuring the tooth thickness deviation of spur gears based on line-structured light. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/measurement-science-and-technology.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Measurement Science and Technology"
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-josaa-614736-a08ef9",
+      "date": "2026-12-11",
+      "title": "Spatial degree of polarization of vectorial vortex beams propagating through a turbulent atmosphere",
+      "authors": "Guowei Yang, Dicheng Ma, Jiankai Hong",
+      "institutions": [],
+      "journal": "Journal of the Optical Society of America A",
+      "doi": "10.1364/josaa.614736",
+      "url": "https://doi.org/10.1364/josaa.614736",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Theory & Simulation",
+        "Optical Communication",
+        "Reviews"
+      ],
+      "glyph": "vortex",
+      "summary": "While the nonseparability invariance of vectorial vortex beams under unitary atmospheric turbulence has been revealed from a quantum-optics perspective, such treatments regard the optical field and the channel each as an entirety and exclude practical system parameters. This work addresses this limitation by embedding nonseparability analysis within classical coherence and polarization theory, wherein we establish its macroscopic counterpart characterized by the spatial degree of polarization (DOP). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1126-sciadv-aei5761-038b3c",
+      "date": "2026-12-11",
+      "title": "Translationally deformed topological charge nanolaser with an ultrasmall mode volume",
+      "authors": "Shengqun Guo, Feng Tian, Yuhua Liao, Bowen Han, Taojie Zhou",
+      "institutions": [
+        "South China University of Technology"
+      ],
+      "journal": "Science Advances",
+      "doi": "10.1126/sciadv.aei5761",
+      "url": "https://doi.org/10.1126/sciadv.aei5761",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Theory & Simulation",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "vortex",
+      "summary": "Developing vortex nanolasers is highly desirable for on-chip multidimensional large-capacity information processing. Topological optical modes hold great promise for achieving coherent emission with diverse functionalities. However, the development of the robust and ultracompact topological charge lasing operation remains insufficiently explored. Here, we theoretically propose that the confined mode emerges under the synthetic Chern number mismatch across the two-dimensional photonic crystal interfaces and experimentally demonstrate the corresponding lasing emission with a low lasing threshold of around 0.74 microwatts. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-prj-609453-9d0aec",
+      "date": "2026-12-11",
+      "title": "Breathing k-Gap Events and ‘Instability on Instability’ in Nonlinear Photonic Time Crystals",
+      "authors": "Liang Zhang, Chenhao Pan, Yiming Pan",
+      "institutions": [],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.609453",
+      "url": "https://doi.org/10.1364/prj.609453",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Time-Varying Media & Temporal Interfaces",
+        "Nonlinear & Quantum Structured Light"
+      ],
+      "glyph": "timevary",
+      "summary": "Photonic time crystals (PTCs) host momentum bandgaps, or k gaps, that enable parametric amplification and lasing of seeded fields. In nonlinear PTCs, Kerr saturation dynamically suppresses the exponential growth, reshaping k-gap amplification into an active, spatially homogeneous k gap soliton train. Here, we show that a localized perturbation on this unstable background then nucleates a transient spatiotemporal excitation: the breathing k gap event. Unlike Peregrine breathers emerging from modulational instability on a planewave background, this event extracts energy from competing host k gap solitons and remains sustained by their interaction. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1117-1-ap-8-6-066005-0fcfce",
+      "date": "2026-12-11",
+      "title": "Strong epsilon-near-zero confinement and interface-controlled dynamics in inverse-designed transparent conducting oxide cavities",
+      "authors": "Jae Ik Choi, Ludmila J. Prokopeva, Vahagn K. Mkhitaryan, Yuheng Chen, Vladimir M. Shalaev, Alexandra Boltasseva",
+      "institutions": [
+        "Purdue University West Lafayette"
+      ],
+      "journal": "Advanced Photonics",
+      "doi": "10.1117/1.ap.8.6.066005",
+      "url": "https://doi.org/10.1117/1.ap.8.6.066005",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Time-Varying Media & Temporal Interfaces",
+        "Theory & Simulation"
+      ],
+      "glyph": "timevary",
+      "summary": "Achieving optical modulation that is both strong and ultrafast remains a central challenge in time-varying photonics. We theoretically demonstrate that combining inverse-designed cavities that utilize transparent conducting oxides (TCOs) operating at the epsilon-near-zero (ENZ) point with boundaries that support carrier transport can meet this requirement. This is achieved by leveraging ENZ-enhanced optical absorption and electron heating with interface-engineered carrier relaxation. A multilayer inverse-design framework, combined with a structural disorder-aware correction loop, is developed to preserve robust resonant absorption in ultrathin TCO films under realistic material disorder. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-3389-fmars-2026-2040324-e76a47",
+      "date": "2026-12-11",
+      "title": "Underwater-to-air image reconstruction through a dynamic water–air interface: methods and challenges for marine observation",
+      "authors": "Zehua Li, Bijian Jian, Xu Tian, Ting Peng",
+      "institutions": [
+        "Taiyuan Institute of Technology",
+        "Ningde Normal University",
+        "Guilin University of Electronic Technology"
+      ],
+      "journal": "Frontiers in Marine Science",
+      "doi": "10.3389/fmars.2026.2040324",
+      "url": "https://doi.org/10.3389/fmars.2026.2040324",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Microscopy & Imaging"
+      ],
+      "glyph": "beam",
+      "summary": "Underwater-to-air (U2A) imaging allows a submerged camera to observe above-water targets through a dynamic water–air interface. Random surface fluctuations induce spatiotemporally varying refractive distortions that complicate image reconstruction. This review categorizes existing solutions into four groups, namely physics-based modeling, temporal-sequence, structured-light-assisted, and learning-based approaches. Physics-based methods achieve geometrically interpretable corrections through interface estimation and inverse ray tracing, but their accuracy depends critically on surface-normal precision and system calibration. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-optlaseng-2026-110315-5880f5",
+      "date": "2026-12-11",
+      "title": "Target recognition using 3D printed metasurface diffractive neural networks incorporating physical constraints",
+      "authors": "Yibin Yu, Manna Gu, Ying Xiao, Dongping Zhang, Ying Tian, Bo Fang, Chenxia Li, Jing Xu",
+      "institutions": [
+        "China Jiliang University"
+      ],
+      "journal": "Optics and Lasers in Engineering",
+      "doi": "10.1016/j.optlaseng.2026.110315",
+      "url": "https://doi.org/10.1016/j.optlaseng.2026.110315",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Inverse Design & AI"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-oe-613279-2b027a",
+      "date": "2026-12-11",
+      "title": "Broadband Polarization Compensation with Link Segment Reconstruction for Quantum Optical Links",
+      "authors": "Qingyu Shi, Erwan Trad, Julien Chénedé, Tobias Vogl",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.613279",
+      "url": "https://doi.org/10.1364/oe.613279",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)"
+      ],
+      "glyph": "skyrmion",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acs-nanolett-6c05037-220542",
+      "date": "2026-12-11",
+      "title": "Multimode Optical Logic and Information Encoding Enabled by Brillouin-Zone Folding in Encoded Nonlocal Metasurfaces",
+      "authors": "Mimi Zhou, Haoxuan He, Guozhong Zhang, Jie Liu, Lulu Wang, Hong Xiang, Chaobiao Zhou, Dezhuan Han",
+      "institutions": [
+        "Chongqing University",
+        "Guizhou Minzu University"
+      ],
+      "journal": "Nano Letters",
+      "doi": "10.1021/acs.nanolett.6c05037",
+      "url": "https://doi.org/10.1021/acs.nanolett.6c05037",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Integrated & On-Chip",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "The excitation of multiple quasi-bound resonant modes in nonlocal metasurfaces provides a platform for optical information encoding. However, conventional designs face challenges in achieving independent control of multiple modes, limiting their applications in optical logic. In this work, we propose a Brillouin-zone folding strategy in a composite tetramer grating metasurface to generate multiple band-folding modes. By employing a single degree of freedom, mode-specific perturbations enable tuning of system symmetry and radiative decay rate, allowing independent excitation and modulation of multiple resonances. …",
       "why": "",
       "tier": "notable",
       "pick": false,
@@ -350,6 +669,34 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-1080-09500340-2026-2775081-408445",
+      "date": "2026-12-10",
+      "title": "Coincidence of the longitudinal components of the Poynting vectors and the canonical energy flux in the sharp focus of an optical vortex with azimuthal polarization",
+      "authors": "Victor Victorovich Kotlyar, Sergey S. Stafeev, E. V. Telegina",
+      "institutions": [
+        "Kurchatov Institute",
+        "Samara National Research University",
+        "Image Processing Systems Institute"
+      ],
+      "journal": "Journal of Modern Optics",
+      "doi": "10.1080/09500340.2026.2775081",
+      "url": "https://doi.org/10.1080/09500340.2026.2775081",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Tight Focusing & Focal Fields",
+        "Theory & Simulation"
+      ],
+      "glyph": "vector",
+      "summary": "We show theoretically that, at the tight focus of an azimuthally polarized optical vortex, the longitudinal component of the Poynting vector coincides with the longitudinal component of the canonical flow of electrical energy vector. This occurs because, during propagation and focusing, an azimuthally polarized optical vortex has no electric field component in the longitudinal direction and, therefore, no longitudinal component of the spin flow vector. We demonstrate numerically that, in the focal plane and near the focal plane, subwavelength regions exist in which the longitudinal component of the canonical energy flow is negative; that is, a reverse energy flow occurs in these regions. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1007-s00340-026-08730-0-abd10b",
@@ -1790,6 +2137,37 @@
       "source": "crossref"
     },
     {
+      "id": "10-1038-s41467-026-78322-1-76b733",
+      "date": "2026-11-04",
+      "title": "A sublattice polarimeter to probe the quantum geometry of synthetic photonic lattices",
+      "authors": "Guillot M, Blanchard C, Pernet N, Morassi M, Lemaître A, Gratiet LL, Harouri A, Sagnes I, Bloch J, Ravets S",
+      "institutions": [
+        "Center for Nanoscience and Nanotechnology"
+      ],
+      "journal": "Nature communications",
+      "doi": "10.1038/s41467-026-78322-1",
+      "url": "https://doi.org/10.1038/s41467-026-78322-1",
+      "oa": true,
+      "license": "CC BY-NC-ND",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "slm",
+      "summary": "Measuring the electronic structure of crystalline materials is key in advancing our understanding of their physical properties. While techniques such as angle-resolved photoemission spectroscopy have provided unprecedented insights into electronic orbitals of natural crystals, an equivalent tool to characterize photonic lattices is still lacking. Here, we introduce a sublattice polarimeter that enables full reconstruction of the Bloch wavefunctions in bipartite photonic lattices. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "figs/10-1038-s41467-026-78322-1-76b733.jpg",
+        "kind": "figure",
+        "credit": "CC BY-NC-ND · via nature.com"
+      },
+      "source": "europepmc"
+    },
+    {
       "id": "10-84041-iem-260105-fd58e8",
       "date": "2026-07-31",
       "title": "Inverse Design of Polygon-like Vortex Beam Manipulation Based on Deep Learning",
@@ -1844,5 +2222,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }
