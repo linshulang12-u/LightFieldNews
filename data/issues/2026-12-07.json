@@ -4,7 +4,7 @@
   "date": "2026-12-07",
   "window": [
     "2026-12-07",
-    "2026-12-12"
+    "2026-12-13"
   ],
   "articles": [
     {
@@ -76,6 +76,52 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-optlastec-2026-117380-a196c4",
+      "date": "2027-04-01",
+      "title": "A flexible and optically transparent anisotropic metasurface for linear to circular polarization conversion",
+      "authors": "Uswa Farooq, Hajra Khan, Hamza Asif Khan, Syed Muzahir Abbas, Samir Salem Al-Bawri",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117380",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117380",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlaseng-2026-110328-6a7de6",
+      "date": "2027-03-01",
+      "title": "An integrated hybrid fiber–free-space system for tunable spatiotemporal Airy wavepacket generation",
+      "authors": "Silin Guo, Yue Cai, Qianyu Yao, Qicheng Wang, Xinhai Zhang",
+      "institutions": [],
+      "journal": "Optics and Lasers in Engineering",
+      "doi": "10.1016/j.optlaseng.2026.110328",
+      "url": "https://doi.org/10.1016/j.optlaseng.2026.110328",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Light Bullets & X-Waves",
+        "Non-Diffracting & Accelerating Beams"
+      ],
+      "glyph": "bullet",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1016-j-engappai-2026-116932-7a4ded",
       "date": "2027-02-01",
       "title": "Model-free weld seam extraction from structured-light point clouds via part-level segmentation",
@@ -86,6 +132,75 @@
       "url": "https://doi.org/10.1016/j.engappai.2026.116932",
       "oa": false,
       "license": "",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41467-026-79755-4-172a7b",
+      "date": "2026-12-12",
+      "title": "Seeing through randomness with topological light",
+      "authors": "Cade Peters, Kelsey Everts, Tatjana Kleine, Pedro Ornelas, Andrew Forbes",
+      "institutions": [],
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79755-4",
+      "url": "https://doi.org/10.1038/s41467-026-79755-4",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Optical Computing"
+      ],
+      "glyph": "skyrmion",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adom-72213-6b2038",
+      "date": "2026-12-12",
+      "title": "Angle‐Tuned Double Resonance in Guided‐Mode‐Derived Resonances for Enhanced Second‐Harmonic Generation",
+      "authors": "Sooseong Ji, Jaesung Kim, Jongwon Lee",
+      "institutions": [],
+      "journal": "Advanced Optical Materials",
+      "doi": "10.1002/adom.72213",
+      "url": "https://doi.org/10.1002/adom.72213",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Nonlinear & Quantum Structured Light"
+      ],
+      "glyph": "meta",
+      "summary": "Simultaneously enhancing both the fundamental and second‐harmonic fields is key to maximizing second‐harmonic generation (SHG) in resonant metasurfaces, yet prior double‐resonant designs typically require two independently engineered resonators, while guided‐mode‐based nonlinear metasurfaces have so far relied on only a single fundamental‐wave resonance. Here, we demonstrate a double‐resonant nonlinear metasurface in which a quasi‐guided‐mode resonance (QGM) at the fundamental wavelength (FW) and a guided‐mode resonance (GMR) at the second‐harmonic wavelength (SW) both emerge from the same underlying guided mode, folded by a single period‐doubled TiO 2 grating on x‐cut lithium niobate. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41467-026-79949-w-c41a5d",
+      "date": "2026-12-12",
+      "title": "Complex wavefront engineering via a dual-plane architecture",
+      "authors": "Virat Tara, Anna Wirth-Singh, Johannes E. Fröch, Arka Majumdar",
+      "institutions": [],
+      "journal": "Nature Communications",
+      "doi": "10.1038/s41467-026-79949-w",
+      "url": "https://doi.org/10.1038/s41467-026-79949-w",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
       "categories": [
         "Other Light-Field Topics"
       ],
@@ -399,6 +514,30 @@
       "summary": "The excitation of multiple quasi-bound resonant modes in nonlocal metasurfaces provides a platform for optical information encoding. However, conventional designs face challenges in achieving independent control of multiple modes, limiting their applications in optical logic. In this work, we propose a Brillouin-zone folding strategy in a composite tetramer grating metasurface to generate multiple band-folding modes. By employing a single degree of freedom, mode-specific perturbations enable tuning of system symmetry and radiative decay rate, allowing independent excitation and modulation of multiple resonances. …",
       "why": "",
       "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-prj-615460-8bcce1",
+      "date": "2026-12-11",
+      "title": "Parallel diffractive deep neural network enabled by polarization-multiplexing metasurfaces",
+      "authors": "Wenqiong Chen, Qian Ma, Alex Wong",
+      "institutions": [],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.615460",
+      "url": "https://doi.org/10.1364/prj.615460",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -2137,6 +2276,34 @@
       "source": "crossref"
     },
     {
+      "id": "https-europepmc-org-article-pmc-pmc13862408-c1020e",
+      "date": "2026-11-25",
+      "title": "Extended-focus second-harmonic generation microscopy of biological tissues using a two-axicon Bessel-beam shaper",
+      "authors": "Bhawna B, Ehteshami F, Cardot J, Gierski E, Singh J, Brown C, Patten S, Plante I, Légaré F, Aghigh A",
+      "institutions": [
+        "INRS - Énergie Matériaux Télécommunications (EMT) Research Centre",
+        "INRS - Centre Armand Frappier Santé Biotechnologie (AFSB)",
+        "School of Mechanical"
+      ],
+      "journal": "Biomedical optics express",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13862408",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "Nonlinear & Quantum Structured Light",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "bessel",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
       "id": "10-1038-s41467-026-78322-1-76b733",
       "date": "2026-11-04",
       "title": "A sublattice polarimeter to probe the quantum geometry of synthetic photonic lattices",
@@ -2219,8 +2386,35 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-84041-iem-260102-013905",
+      "date": "2026-07-31",
+      "title": "Flexible regulation of phase and polarization based on plasma metasurfaces",
+      "authors": "Weiwei Tao, Ying Tian",
+      "institutions": [
+        "China Jiliang University"
+      ],
+      "journal": "Intelligent Electronics &amp; Metrology",
+      "doi": "10.84041/iem.260102",
+      "url": "https://doi.org/10.84041/iem.260102",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "This paper presents a novel plasma metasurface structure composed of a copper metal patch and a polyimide substrate, operating in the terahertz frequency band (1.6 THz). Based on the Pancharatnam-Berry phase theory, the flexible regulation of the phase and polarization state of light waves has been achieved by optimizing the structural design of subwavelength units. The simulation results show that the designed superlens has a numerical aperture (NA) of 0.6 at a focal length of 1 mm and a half-peak full width (FWHM) of 216 μm. The vortex beam generator can efficiently generate vortex beams with a topological charge number l=1, and the mode purity reaches 0.5. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     }
   ],
   "removed": [],
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }
