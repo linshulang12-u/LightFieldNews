@@ -1,0 +1,358 @@
+{
+  "id": "2026-12-14",
+  "number": 7,
+  "date": "2026-12-14",
+  "window": [
+    "2026-12-14",
+    "2026-12-14"
+  ],
+  "articles": [
+    {
+      "id": "10-1007-s00340-026-08733-x-db78e3",
+      "date": "2026-12-14",
+      "title": "Frequency-weighted multi-depth angular-spectrum loss for deep-learning computer-generated holography",
+      "authors": "Kai Kumano, Fan Wang, Tomoyoshi Ito, Tomoyoshi Shimobaba",
+      "institutions": [],
+      "journal": "Applied Physics B",
+      "doi": "10.1007/s00340-026-08733-x",
+      "url": "https://doi.org/10.1007/s00340-026-08733-x",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Inverse Design & AI",
+        "Displays, Security & AR"
+      ],
+      "glyph": "slm",
+      "summary": "Holographic displays can present three-dimensional images with correct focus cues, and neural networks can generate holograms in a single forward pass. Most models are trained with a pixel-wise loss, computed either on the hologram plane or on reconstructions after propagation, as in multi-plane and camera-in-the-loop training. Image quality, however, is determined at the reconstruction planes, and a pixel-wise loss tends to concentrate its gradient in the low spatial frequencies. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/applied-physics-b.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Applied Physics B"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1103-v5x6-s7gy-6ec1c8",
+      "date": "2026-12-13",
+      "title": "Classification of vortices in microcavity exciton-polaritons via machine learning",
+      "authors": "Tobias Schneider, Boqiang Huang, Stefan Schumacher, Xuekai Ma",
+      "institutions": [
+        "University of Arizona",
+        "Paderborn University"
+      ],
+      "journal": "Physical Review Research",
+      "doi": "10.1103/v5x6-s7gy",
+      "url": "https://doi.org/10.1103/v5x6-s7gy",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Inverse Design & AI",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "vortex",
+      "summary": "Optical vortices carry quantized phase information (topological charge) and are considered candidates for information processing in all-optical circuits. Accurately identifying the quantized vortex charge in a way that is most efficient is essential for data processing. Here, we demonstrate that using only density information of exciton-polariton condensates, machine learning algorithms are able to classify vortices into distinct phase categories using a properly trained model. The density data is obtained from computer simulations. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-adom-72147-ae9263",
+      "date": "2026-12-13",
+      "title": "Wide‐Angle and Thermally Adaptive Water‐Based Metasurface Absorber Inspired by Cactus",
+      "authors": "Ziyi Xu, Chang Ding, Yali Zeng, Yuancheng Fan, Fuli Zhang",
+      "institutions": [],
+      "journal": "Advanced Optical Materials",
+      "doi": "10.1002/adom.72147",
+      "url": "https://doi.org/10.1002/adom.72147",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Optical Computing"
+      ],
+      "glyph": "meta",
+      "summary": "Inspired by the structural geometry of cacti, we propose a bionic ABS‐water metasurface absorber to tackle the angular mismatch and thermal drift common in conventional water‐based absorbers. By tracking the morphological transition from a pure water block to a six‐fold symmetric stepped spine, we show that this cactus‐like profile acts as a smooth gradient impedance layer. Under transverse electric (TE) polarization, the design achieves a 90% absorption band spanning 5.472–20 GHz (a fractional bandwidth of 114.1%) at normal incidence, maintaining broadband stability up to 50°. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72347-7fe711",
+      "date": "2026-12-13",
+      "title": "Quasi‐Perfect Vortices With Large Topological Charge Enabled by Momentum‐Space Polarization Singularities in Photonic Crystal Slabs",
+      "authors": "Xinyang Zhang, Junzheng Hu, Renwu Dong, Yao Jiang, Hui Huang, Haotian Li, Shiqi Li, Yunlang Wang, Fanxin Liu, Peng Zhan",
+      "institutions": [
+        "School of Physics Zhejiang University of Technology Hangzhou China"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72347",
+      "url": "https://doi.org/10.1002/lpor.72347",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Characterization & Metrology",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Perfect vortex beams (PVBs), characterized by a ring radius independent of topological charge, are promising for optical processing that use orbital angular momentum (OAM) as an information‐carrying degree of freedom. However, achieving high quality PVBs with large OAM, while maintaining uniform annular energy distributions remains challenging. Photonic crystal slabs (PhCs) supporting momentum‐space polarization singularities offer an alternative route, where the vortex phase is generated intrinsically rather than imposed by a spatially patterned phase profile. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-admt-71523-a7bf0e",
+      "date": "2026-12-13",
+      "title": "Multifunctional Metasurface With Power‐Driven Transition From Polarization Conversion to Strong Absorption",
+      "authors": "Ashif Aminulloh Fathnan, M. Salman Abdul Mujib, Fajri Darwis, Arie Setiawan, Eko Joni Pristianto, Deni Permana, Ken Paramayudha, Taufiqqurrachman, Husneni Mukhtar, Badreddine Ratni, Shah Nawaz Burokur",
+      "institutions": [
+        "School of Electrical Engineering Telkom University Bandung West Java Indonesia"
+      ],
+      "journal": "Advanced Materials Technologies",
+      "doi": "10.1002/admt.71523",
+      "url": "https://doi.org/10.1002/admt.71523",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation"
+      ],
+      "glyph": "vector",
+      "summary": "Natural materials can exhibit polarization conversion and absorption, but they are generally bulky and lack tunable control for modern photonic and electromagnetic applications. In contrast, metasurfaces with their ability to precisely manipulate electromagnetic waves provide new avenues for realizing tunable absorbers and polarization converters using ultrathin and subwavelength architecture. While earlier works mainly targeted single functionalities, recent designs of metasurface absorbers and polarization converters increasingly focus on multifunctional operation that provide higher degrees of adaptability and dynamic control. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-opticaopen-35289433-747e55",
+      "date": "2026-12-12",
+      "title": "Dual-dimensional Multiplexing Optical Communication through Scattering Media with Generalized Perfect Optical Vortex",
+      "authors": "Jiaju Wu, Yuru Huang, Wenkai Wang, Rushi Yang, Yuhan Liu, Shengqiang Zhong, Chunyan Tao, Han Zhang, Xiantao Jiang",
+      "institutions": [],
+      "journal": "",
+      "doi": "10.1364/opticaopen.35289433",
+      "url": "https://doi.org/10.1364/opticaopen.35289433",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Wavefront Shaping & Scattering",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Optical vortex beams carrying orbital angular momentum (OAM) enable high-capacity optical communications via spatial mode multiplexing. To expand the spatial degrees of freedom beyond conventional OAM, we introduce a dual-dimensional multiplexing framework that establishes the engineered geometric contours of generalized perfect optical vortices (GPOVs) as an independent encoding dimension alongside topological charges. Nevertheless, propagation through strongly scattering media severely scrambles GPOV fields into random speckle patterns, making the retrieval of high-dimensional spatial information notoriously challenging. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · "
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "https-arxiv-org-abs-2612-17837-55a6d8",
+      "date": "2026-12-11",
+      "title": "Conditional Classification of Structured Light Propagating in Turbulent Media",
+      "authors": "Martin Guerra, Qin Li, Samuel N. Stechmann, Leonardo Zepeda-Núñez",
+      "institutions": [
+        "University of Wisconsin–Madison",
+        "Google (United States)"
+      ],
+      "journal": "arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.17837",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Adaptive Optics & Aberrations",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "ao",
+      "summary": "Optical turbulence in atmospheric or underwater media distorts the intensity patterns of structured optical beams, severely degrading their classification under strong turbulence. We propose conditioning an intensity-based neural classifier on known pilot beams that propagate through the same turbulence realization as the unknown signal. The received pilot patterns provide realization-specific information about the refractive-index fluctuations experienced by the signal, enabling accurate classification without explicit channel estimation or wavefront correction. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "https-arxiv-org-abs-2612-18005-8eef7a",
+      "date": "2026-12-11",
+      "title": "Generation of Vortex Beams with Multiple Topological Charge Modes",
+      "authors": "Xiaofei Li, Yuanyuan Liu, Ting Xiao, Mengxiao Shi, Haotian Zhang, SiGui Wu, Mingyuan Yang, Xiaomei Zhang, Baifei Shen",
+      "institutions": [
+        "Shanghai Normal University"
+      ],
+      "journal": "arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.18005",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Vortex beams with a spatial topological structure and multiple orbital angular momentum (OAM) modes have attracted considerable attention in laser-plasma interactions. Here, we propose a scheme that uses a multi-ring plasma light fan to generate vortex beams with multiple topological charge modes. Modulating the target thickness and partitioning it radially into rings controls the phase of the incident Gaussian beam across different radial regions. We used three-dimensional particle-in-cell simulations to examine the generation and propagation of the resulting beam. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1117-1-ap-9-1-016013-f81581",
+      "date": "2026-12-11",
+      "title": "Architected metasurfaces enable compensation-free multidimensional visible light communication through complex underwater turbulence",
+      "authors": "Baichuan Bo, Zhilan Lu, Zengyi Xu, Junwen Zhang, Ziwei Li, Zhixue He, Lai Wang, Shumin Xiao, Nan Chi",
+      "institutions": [
+        "Harbin Institute of Technology",
+        "Fudan University",
+        "Pengcheng Laboratory"
+      ],
+      "journal": "Advanced Photonics",
+      "doi": "10.1117/1.ap.9.1.016013",
+      "url": "https://doi.org/10.1117/1.ap.9.1.016013",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "Visible light communication has emerged as a pivotal technology for integrated space-air-ground-sea networks owing to its ultrawide bandwidth and abundant unlicensed spectrum. However, sustaining high-quality information transmission in harsh environments is severely compromised by coupled dynamic turbulence and static channel impairments. Here, we report a multidimensional meta-optical communication framework featuring a robust hardware-software synergy enabled by architected metasurfaces to overcome these limitations. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-18567-3e8fc6",
+      "date": "2026-12-11",
+      "title": "Prospects of probing atomic parity violation with vector light beams",
+      "authors": "J. Richter, B. Hoppe, R. P. Schmidt, A. A. Peshkov, A. Afanasev, D. Budker, A. Surzhykov",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.18567",
+      "url": "https://arxiv.org/abs/2612.18567",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "We present a theoretical study of the prospects for using structured light for atomic parity-violation (APV) spectroscopy. Our analysis focuses on atomic photoexcitation that can proceed via parity-conserving magnetic-dipole (M1) and weak-induced electric-dipole (E1) channels and is driven by a coherent superposition of radially and azimuthally polarized modes, forming an azimuthally-radially polarized beam (ARPB). We demonstrate that varying the relative phase and amplitude ratio of the two constituent modes of the ARPB allows the E1-M1 interference to be controlled and substantially enhanced relative to the parity-conserving M1 background. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-18330-8de4a6",
+      "date": "2026-12-11",
+      "title": "Gain-competition enabled parallel all-optical gate array in a polarization-programmable degenerate laser",
+      "authors": "Yunru Chen, Hengyang Li, Maolin Wang, Yu Xiao, Xiahui Tang, Yingxiong Qin, Gang Xu",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.18330",
+      "url": "https://arxiv.org/abs/2612.18330",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "slm",
+      "summary": "Gain competition arising from shared population inversion offers a promising path for all-optical control within laser resonators, yet practical implementation of spatially parallel logic functionality has remained elusive. Here, we realize a parallel all-optical gate array inside a polarization-programmable self-imaging degenerate Nd:YAG laser. With this architecture, two spatial light modulators (SLMs) independently impose local cavity loss profiles on vertically polarized signal patterns and horizontally polarized control patterns. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-1016-j-ijleo-2026-172989-68a3c3",
+      "date": "2026-12-01",
+      "title": "Practical realization of pancharatnam type wavelength-tunable compound q-plate device",
+      "authors": "Nilesh Rajput, Kanaka Raju P., G. Raghavan",
+      "institutions": [
+        "Defence Institute of Advanced Technology"
+      ],
+      "journal": "Optik",
+      "doi": "10.1016/j.ijleo.2026.172989",
+      "url": "https://doi.org/10.1016/j.ijleo.2026.172989",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-photonics-2026-101701-0a6c5f",
+      "date": "2026-12-01",
+      "title": "Reflective and transmittive chiral plasmonic metasurface for strong intrinsic chirality, ellipticity and polarization rotation",
+      "authors": "Prasanta Mandal",
+      "institutions": [
+        "University of Petroleum and Energy Studies"
+      ],
+      "journal": "Photonics and Nanostructures - Fundamentals and Applications",
+      "doi": "10.1016/j.photonics.2026.101701",
+      "url": "https://doi.org/10.1016/j.photonics.2026.101701",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Integrated & On-Chip"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-14"
+}
