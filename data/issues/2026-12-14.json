@@ -4,9 +4,131 @@
   "date": "2026-12-14",
   "window": [
     "2026-12-14",
-    "2026-12-14"
+    "2026-12-16"
   ],
   "articles": [
+    {
+      "id": "10-1016-j-jmapro-2026-12-002-b3af56",
+      "date": "2027-01-01",
+      "title": "Beam shaping and layer-thickness effects on density-constrained nominal core build rate in Ti6Al4V PBF-LB/M",
+      "authors": "R. Rothfelder, M. Bayat, M. Döring, L. Chechik, D. Bartels, J. Hattel, M. Schmidt",
+      "institutions": [],
+      "journal": "Journal of Manufacturing Processes",
+      "doi": "10.1016/j.jmapro.2026.12.002",
+      "url": "https://doi.org/10.1016/j.jmapro.2026.12.002",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1103-s4h5-bzmy-d3ef87",
+      "date": "2026-12-15",
+      "title": "Locking of longitudinal gradients in structured-light quadrupole transitions due to transversality",
+      "authors": "Kayn A. Forbes, Dale Green, Abdullah F. Alharbi, A. Salam",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/s4h5-bzmy",
+      "url": "https://doi.org/10.1103/s4h5-bzmy",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0360753-1c071c",
+      "date": "2026-12-15",
+      "title": "Orbital angular momentum conservation in harmonic and high-order harmonic generation: Universal scaling laws for structured light",
+      "authors": "M. G. Barriopedro, R. Martín-Hernández, M. A. Porras",
+      "institutions": [
+        "Instituto de Fusión Nuclear “Gillermo Velarde"
+      ],
+      "journal": "APL Photonics",
+      "doi": "10.1063/5.0360753",
+      "url": "https://doi.org/10.1063/5.0360753",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Nonlinear & Quantum Structured Light",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Nonlinear frequency upconversion driven by structured light fields represents a cornerstone for tailoring extreme-ultraviolet radiation and attosecond pulses. In harmonic and high-order harmonic generation (HHG) driven by structured light carrying vortices, the conventional linear scaling of the driver topological charge and orbital angular momentum (OAM) per photon with harmonic order break down in upconversion settings where OAM is commonly assumed to be conserved. Here, we uncover the universal physical magnitude that scales in harmonic and HHG if the longitudinal or transverse, total or intrinsic OAM are conserved in a physical upconversion setting. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-optica-621596-d83792",
+      "date": "2026-12-15",
+      "title": "Circular polarization conversion dichroism enabled tensor polarization hologram for light field manipulation",
+      "authors": "Xiaodi Tan, JinYu Wang, ruixian chen, dakui lin, Yi Yang",
+      "institutions": [],
+      "journal": "Optica",
+      "doi": "10.1364/optica.621596",
+      "url": "https://doi.org/10.1364/optica.621596",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "SLM, DMD & Holography"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0362001-3614ad",
+      "date": "2026-12-15",
+      "title": "Multi-pulse optical vortex laser ablation in liquid: Potential contribution of plasmonic effects to asymmetric microstructure growth",
+      "authors": "Haruki Kawaguchi, Ryo Yasuhara, Reina Miyagawa, Koji Sugioka, Yoshiaki Nishijima, Hiroaki Furuse, Masato Ota, Hiyori Uehara",
+      "institutions": [
+        "National Institute for Fusion Science",
+        "The Graduate University for Advanced Studies",
+        "Nagoya Institute of Technology 3"
+      ],
+      "journal": "APL Photonics",
+      "doi": "10.1063/5.0362001",
+      "url": "https://doi.org/10.1063/5.0362001",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Structured Lasers & Sources",
+        "Theory & Simulation",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "vortex",
+      "summary": "Multi-pulse femtosecond optical vortex laser ablation in liquids was demonstrated as a new laser microfabrication approach. Despite the incident optical vortex beam’s symmetric, ring-shaped intensity profile, asymmetric, three-dimensional, bow-tie-like microstructures formed on a tungsten surface. The structural asymmetry developed in the direction of linear polarization and became increasingly pronounced with multi-pulse accumulation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
     {
       "id": "10-1007-s00340-026-08733-x-db78e3",
       "date": "2026-12-14",
@@ -34,6 +156,286 @@
         "credit": "Journal cover · Applied Physics B"
       },
       "source": "crossref"
+    },
+    {
+      "id": "10-1088-2040-8986-aecde5-f24439",
+      "date": "2026-12-14",
+      "title": "Stimulated Parametric Down-Conversion: From Foundational Coherence to Structured Light Applications",
+      "authors": "M. F. Z. Arruda, M.G. Damaceno, G. H. dos Santos, R. Medeiros de Araújo, N. Rubiano da Silva, Stephen Patrick Walborn, P. H. Souto Ribeiro",
+      "institutions": [
+        "Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso",
+        "Universidade Federal de Santa Catarina",
+        "Universidad de Concepción"
+      ],
+      "journal": "Journal of Optics",
+      "doi": "10.1088/2040-8986/aecde5",
+      "url": "https://doi.org/10.1088/2040-8986/aecde5",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Theory & Simulation",
+        "Quantum Information"
+      ],
+      "glyph": "vortex",
+      "summary": "Stimulated parametric down-conversion (StimPDC) is the seeded version of the process that underlies much of photonic quantum information. Replacing the vacuum at one input port with a coherent seed leaves the interaction Hamiltonian, the phase-matching function and the two-photon amplitude unchanged, while raising the output to levels accessible with ordinary classical detectors. This review treats the transverse spatial physics of that process. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-optics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Optics"
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-5194-isprs-archives-l-2-w1-2026-231-2026-6392e0",
+      "date": "2026-12-14",
+      "title": "Motion-tracking-based direct Registration of multi-scale 3D Data from structured Light and terrestrial Laser Scanning for geometric Quality Control in Additive Manufacturing",
+      "authors": "M. Savadkouhi, Mehdi Maboudi, M. Gerke",
+      "institutions": [],
+      "journal": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+      "doi": "10.5194/isprs-archives-l-2-w1-2026-231-2026",
+      "url": "https://doi.org/10.5194/isprs-archives-l-2-w1-2026-231-2026",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Sensing & Metrology"
+      ],
+      "glyph": "beam",
+      "summary": "Geometric quality control is an integral part of additive manufacturing in construction and is implemented using a wide range of reality capture sensors, depending on the specific application and requirements. These sensors provide 3D data with varying coverage and density, making them suitable for different spatial scales. However, integrating multi-scale 3D data on construction sites remains challenging due to varying spatial coverage, data densities, as well as occlusions and the dynamic nature of construction environments. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-oe-618992-c25c0a",
+      "date": "2026-12-14",
+      "title": "Turbulence-resilient multi-dimensional information encoding/decoding using power-exponent-phase perfect vortex beam array",
+      "authors": "Lang Zhou, Andong Wang, Long Zhu",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.618992",
+      "url": "https://doi.org/10.1364/oe.618992",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-624093-ccf4a1",
+      "date": "2026-12-14",
+      "title": "A synchronously pumped diamond Raman vortex laser system with eightfold repetition-rate multiplication to 1.8 GHz",
+      "authors": "MinHao Sun, zirui zeng, Muye Li, Yuxiang Sun, Yan Feng, Xuezong Yang",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.624093",
+      "url": "https://doi.org/10.1364/oe.624093",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Structured Lasers & Sources"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adom-72167-49c647",
+      "date": "2026-12-14",
+      "title": "Reconfigurable Geometric‐Phase Chiroptics Enabled by Nanomotor‐Incorporated Heliconical Architectures",
+      "authors": "Anup Kumar Sahoo, Ching‐Han Yang, Ya‐Han Zheng, Yi‐Chen Shen, Zhi‐Qun Wang, Chia‐Rong Lee",
+      "institutions": [
+        "Department of Photonics National Cheng Kung University Tainan city Taiwan"
+      ],
+      "journal": "Advanced Optical Materials",
+      "doi": "10.1002/adom.72167",
+      "url": "https://doi.org/10.1002/adom.72167",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Displays, Security & AR"
+      ],
+      "glyph": "vortex",
+      "summary": "The dynamic and reversible control of chirality and structured light under multiple external stimuli remains a key challenge in reconfigurable photonics and geometric‐phase optics. Herein, we present a soft‐matter photonic platform that enables the programmable manipulation of circularly polarized light on the basis of an oblique helicoidal (heliconical) architecture. By combining achiral liquid‐crystal dimers with light‐driven chiral nanomotors, the system achieves stimulus‐addressable chirality inversion at customized photonic bandgaps (PBG) under electric field, ultraviolet illumination, and thermal stimuli: a capability that is inaccessible in existing geometric‐phase platforms. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72356-cdb989",
+      "date": "2026-12-14",
+      "title": "Reciprocal Janus Metasurfaces for Bidirectional Nonorthogonal Polarization Holography",
+      "authors": "Shuyao Chen, Jie Wang, Feilong Yu, Jin Chen, Rongsheng Chen, Guanhai Li, Xiaoshuang Chen, Wei Lu",
+      "institutions": [
+        "University of Chinese Academy of Sciences Beijing China",
+        "Shanghai Key Laboratory of Optical Coatings and Spectral Modulation"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72356",
+      "url": "https://doi.org/10.1002/lpor.72356",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "Reciprocal metasurfaces provide compact platforms for polarization control, yet local Jones‐matrix operations intrinsically constrain bidirectional high‐dimensional multiplexing due to reciprocity‐related channel correlations. Here, a propagation‐mediated nonlocal vectorial diffraction operator is introduced in cascaded silicon metasurfaces, enabling a reciprocal Janus operator that programs forward and backward projected polarization channel matrices separately without breaking reciprocity. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1367-2630-aece2e-2ade1c",
+      "date": "2026-12-14",
+      "title": "Kardar-Parisi-Zhang and glassy properties in 2D Anderson localization: eigenstates, Green functions and wave packets",
+      "authors": "Noam Izem, B Georgeot, Jiangbin Gong, Gabriel Lemarié, Sen Mu",
+      "institutions": [
+        "Université Toulouse",
+        "Universite Paul Sabatier",
+        "National University of Singapore"
+      ],
+      "journal": "New Journal of Physics",
+      "doi": "10.1088/1367-2630/aece2e",
+      "url": "https://doi.org/10.1088/1367-2630/aece2e",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Light Bullets & X-Waves",
+        "Theory & Simulation"
+      ],
+      "glyph": "bullet",
+      "summary": "Despite decades of investigation, the universal structure of fluctuations in Anderson localization remains only partially understood. Here we show that individual eigenstates in two-dimensional (2D) Anderson localization possess a highly anisotropic spatial structure closely analogous to directed polymers in random medium (DPRM). The localized eigenstate is concentrated along preferential branches of weaker localization separated by regions of stronger exponential decay. We demonstrate that these branches resemble the dominant paths and glassy properties typical of pinned elastic manifolds, including pinning and avalanche behavior. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adfm-80251-06b2db",
+      "date": "2026-12-14",
+      "title": "Self‐Powered Triboelectric Pulse‐Driven Reversible GST Phase‐Change Switching for Mechanically Triggered Programmable Nonvolatile Memory Integration",
+      "authors": "Zhenyu Fang, Hao Chen, Fangqi Chen, Aolin Liu, Guangyan Liu, Weiye He, Yonghui Wu, Haiwu Zheng",
+      "institutions": [],
+      "journal": "Advanced Functional Materials",
+      "doi": "10.1002/adfm.80251",
+      "url": "https://doi.org/10.1002/adfm.80251",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Characterization & Metrology"
+      ],
+      "glyph": "meta",
+      "summary": "Ge 2 Sb 2 Te 5 (GST) has attracted extensive interest for applications in nonvolatile switching and metasurfaces due to its significant resistivity contrast and optical contrast between its amorphous and crystalline states. However, since GST phase transitions demand nanosecond‑scale pulse durations, conventional GST‑based devices inevitably rely on external pulse power sources, which severely limits their integration into self‑powered, low‑power, and highly integrated systems. Herein, we demonstrate for the first time a tunable GST phase‑change strategy driven by triboelectric pulses. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-nap2-70403-f5454d",
+      "date": "2026-12-14",
+      "title": "Centimeter‐Scale Monolithic Metasurface for Edge Imaging",
+      "authors": "Kunyu Fu, Tianpu Zhao, Yifan Qin, Xin Zhang, Dongjin Wu, Junfei Yang, Lei Wang, Junxiao Zhou, Shining Zhu, Tao Li",
+      "institutions": [],
+      "journal": "Nanophotonics",
+      "doi": "10.1002/nap2.70403",
+      "url": "https://doi.org/10.1002/nap2.70403",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "Optical differentiation provides a direct optical route to edge enhancement and analog image processing. Here, a multifunctional imaging platform combining a laser‐written Pancharatnam–Berry (PB) metasurface with a conventional refractive lens is experimentally demonstrated. The refractive lens provides the primary imaging power, while the metasurface introduces opposite spin‐dependent optical power contributions, producing two axially separated image planes. With crossed linear polarizers and a detector positioned between the two image planes, interference between the two spin channels suppresses slowly varying image regions and enhances two‐dimensional boundaries. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/nanophotonics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Nanophotonics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-22632-32f3ee",
+      "date": "2026-12-14",
+      "title": "Tunneling properties of ultracold atoms in holographic Y-junctions",
+      "authors": "Nikita Titov, Renzo Testa, Donatella Cassettari, Andrea Trombettoni",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.22632",
+      "url": "https://arxiv.org/abs/2612.22632",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Theory & Simulation"
+      ],
+      "glyph": "slm",
+      "summary": "Ultracold atoms in tunable potentials provide a versatile platform for controlling quantum dynamics in a variety of geometries and configurations. Among them, junctions of three (or more) waveguides merging in a central region, forming a Y-shaped structure, constitute fundamental building blocks. They can be used to enable the splitting and recombination of matter waves and to create more complicated circuits. Here, we study the tunneling across the center of two different Y-junction geometries: a discrete geometry consisting of three lattice chains, and a continuous geometry consisting of three continuous waveguides. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-21491-427b97",
+      "date": "2026-12-14",
+      "title": "Quantum Evolution of Vortex Wave Packets in External Strong Fields",
+      "authors": "Shiyu Liu, Xuesong Geng, Liangliang Ji",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.21491",
+      "url": "https://arxiv.org/abs/2612.21491",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Theory & Simulation",
+        "Strong-Field & Ultrafast"
+      ],
+      "glyph": "vortex",
+      "summary": "We develop a semiclassical 3D particle-in-cell (PIC) framework to simulate relativistic quantum wave-packet evolution in dynamic laser wakefields, resolving centroid motion and helical phase topology. A vortex electron with momentum 500\\,keV/c and orbital angular momentum (OAM) 4\\hbar is accelerated above 11\\,MeV and compressed by wake focusing. On-axis injection preserves 91\\% of the initial mode by symmetry, while off-axis injection causes OAM tilt and mode mixing. Parameter scans find a low-density, a0=2 window balancing gradient, injection tolerance, and minimal self-injection.",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1103-v5x6-s7gy-6ec1c8",
@@ -303,6 +705,88 @@
       "source": "arxiv"
     },
     {
+      "id": "10-48550-arxiv-2612-17837-c32f5b",
+      "date": "2026-12-11",
+      "title": "Conditional Classification of Structured Light Propagating in Turbulent Media",
+      "authors": "Martin Guerra, Qin Li, Samuel N. Stechmann, Leonardo Zepeda-Núñez",
+      "institutions": [
+        "University of Wisconsin–Madison",
+        "Google (United States)"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.17837",
+      "url": "https://doi.org/10.48550/arxiv.2612.17837",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Adaptive Optics & Aberrations",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "ao",
+      "summary": "Optical turbulence in atmospheric or underwater media distorts the intensity patterns of structured optical beams, severely degrading their classification under strong turbulence. We propose conditioning an intensity-based neural classifier on known pilot beams that propagate through the same turbulence realization as the unknown signal. The received pilot patterns provide realization-specific information about the refractive-index fluctuations experienced by the signal, enabling accurate classification without explicit channel estimation or wavefront correction. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-18005-7b9ad1",
+      "date": "2026-12-11",
+      "title": "Generation of Vortex Beams with Multiple Topological Charge Modes",
+      "authors": "Xiaofei Li, Yuanyuan Liu, Ting Xiao, Mengxiao Shi, Haotian Zhang, SiGui Wu, Mingyuan Yang, Xiaomei Zhang, Baifei Shen",
+      "institutions": [
+        "Shanghai Normal University"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.18005",
+      "url": "https://doi.org/10.48550/arxiv.2612.18005",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Vortex beams with a spatial topological structure and multiple orbital angular momentum (OAM) modes have attracted considerable attention in laser-plasma interactions. Here, we propose a scheme that uses a multi-ring plasma light fan to generate vortex beams with multiple topological charge modes. Modulating the target thickness and partitioning it radially into rings controls the phase of the incident Gaussian beam across different radial regions. We used three-dimensional particle-in-cell simulations to examine the generation and propagation of the resulting beam. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-opticaopen-35235283-v1-9f19d0",
+      "date": "2026-12-09",
+      "title": "Improving modulation accuracy in liquid crystal spatial light modulators by transferring a measured subpixel phase model",
+      "authors": "Yuanhao Jiang, Tomohiro Maeda, Hideyuki Sotobayashi",
+      "institutions": [],
+      "journal": "",
+      "doi": "10.1364/opticaopen.35235283.v1",
+      "url": "https://doi.org/10.1364/opticaopen.35235283.v1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Mode Multiplexing & Fibers",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "slm",
+      "summary": "Coupling between neighboring pixels smooths the phase steps commanded on a liquid crystal spatial light modulator. A factory lookup table assigns a fixed phase to each drive code, regardless of the codes on neighboring pixels. We used the measured phase response to select drive patterns that produce an optical field closer to the target. We trained a fully convolutional network on microscopic phase maps from one modulator and transferred it to a second unit of the same model. With the network weights fixed, we used ten holograms within the nominal 2π range to fit the phase lookup tables and optical geometry on the second unit. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · "
+      },
+      "source": "openalex"
+    },
+    {
       "id": "10-1016-j-ijleo-2026-172989-68a3c3",
       "date": "2026-12-01",
       "title": "Practical realization of pancharatnam type wavelength-tunable compound q-plate device",
@@ -351,8 +835,30 @@
       "feature": false,
       "fig": null,
       "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-sab-2026-107721-449664",
+      "date": "2026-12-01",
+      "title": "Synergistic enhancement of LIBS quantitative performance via beam shaping and image-based internal standard fusion strategy",
+      "authors": "Peichao Zheng, Yi Zhang, Jinmei Wang, Guanghui Chen, Panyang Dai, Haoxuan Huang, Lianbo Guo",
+      "institutions": [],
+      "journal": "Spectrochimica Acta Part B: Atomic Spectroscopy",
+      "doi": "10.1016/j.sab.2026.107721",
+      "url": "https://doi.org/10.1016/j.sab.2026.107721",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     }
   ],
   "removed": [],
-  "updated": "2026-12-14"
+  "updated": "2026-12-16"
 }
