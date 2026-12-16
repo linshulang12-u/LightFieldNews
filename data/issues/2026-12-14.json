@@ -30,6 +30,33 @@
       "source": "crossref"
     },
     {
+      "id": "10-1088-1612-202x-aecc19-aef3f3",
+      "date": "2026-12-16",
+      "title": "Birth of isolated spatiotemporal optical vortices in self-action of fully axially symmetric light pulses in the isotropic phase of cholesteric liquid crystal",
+      "authors": "K S Grigoriev, G M Shishkov, V A Makarov",
+      "institutions": [
+        "Lomonosov Moscow State University"
+      ],
+      "journal": "Laser Physics Letters",
+      "doi": "10.1088/1612-202x/aecc19",
+      "url": "https://doi.org/10.1088/1612-202x/aecc19",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spatiotemporal Optical Vortices",
+        "Vortex & OAM Beams",
+        "SLM, DMD & Holography",
+        "Theory & Simulation"
+      ],
+      "glyph": "stov",
+      "summary": "Nonlinear self-action of an inhomogeneously polarized light pulse in the isotropic phase of a cholesteric liquid crystal near the phase transition temperature is investigated numerically. The influence of the initial distribution of polarization ellipses on the pulse evolution is studied. The formation of near-axis vector spatiotemporal optical vortices is observed during pulse propagation, and the conditions for their formation are established. In particular, the decisive role of the initial orientation of the polarization ellipses and the degree of chirality of the medium is demonstrated.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1103-s4h5-bzmy-d3ef87",
       "date": "2026-12-15",
       "title": "Locking of longitudinal gradients in structured-light quadrupole transitions due to transversality",
@@ -128,6 +155,292 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1103-ps91-vj4l-4d7f68",
+      "date": "2026-12-15",
+      "title": "Spatial quantum correlations in self-healing bright structured twin beams",
+      "authors": "Jerin A. Thachil, Chirang R Patel, Ashok Kumar",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/ps91-vj4l",
+      "url": "https://doi.org/10.1103/ps91-vj4l",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "Nonlinear & Quantum Structured Light",
+        "Optical Communication"
+      ],
+      "glyph": "bessel",
+      "summary": "Structured quantum light constitutes a valuable resource for quantum technologies owing to the high-dimensional Hilbert space associated with its spatial degree of freedom. Understanding how the quantum properties of structured light respond to external perturbations is essential for their controlled manipulation. Here, we generate bright twin beams in a superposition of Laguerre–Gaussian modes, exhibiting petal-like transverse intensity distributions, via four-wave mixing in a double-Λ configuration in hot {85}^Rb vapor. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-josaa-623330-b2ff89",
+      "date": "2026-12-15",
+      "title": "Influence of Optical Aberrations on Vortex Beam Generation by Generalized Binary Spiral Zone Plates and an Aberration-Compensated Design Strategy",
+      "authors": "Yan Zhang, Jiaqi Lu, Yunjia Hu, Haiyun Mao, Dongyin Wang, Ping Jiang, Yang Huajun",
+      "institutions": [],
+      "journal": "Journal of the Optical Society of America A",
+      "doi": "10.1364/josaa.623330",
+      "url": "https://doi.org/10.1364/josaa.623330",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Adaptive Optics & Aberrations"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1103-3tbm-g86k-f84fb1",
+      "date": "2026-12-15",
+      "title": "Non-Littrow-induced distortion of optical vortices from fork gratings in pulse compression",
+      "authors": "Yubo Wu, Yuxing Han, Hongchao Cao, Fanyu Kong, Yibin Zhang, Xinliang Wang, Yunxia Jin, Yuxin Leng, Jianda Shao",
+      "institutions": [],
+      "journal": "Physical Review Research",
+      "doi": "10.1103/3tbm-g86k",
+      "url": "https://doi.org/10.1103/3tbm-g86k",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Petawatt ultrafast lasers rely almost universally on Treacy pulse compressors, yet this architecture is not naturally compatible with the generation of diffraction-limited optical vortices. When the final grating of a Treacy compressor is replaced by a fork grating, the beam acquires orbital angular momentum during compression, but it also inherits the large-angle non-Littrow diffraction geometry of the compressor, leading to severe focal-field distortion. Here we develop the first analytical theory for focal-region vortex distortion induced by a fork grating under non-Littrow diffraction and astigmatic focusing. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-josab-619880-24c914",
+      "date": "2026-12-15",
+      "title": "Multifunctional programmable space-time-coding metasurface enabled by phase modulation",
+      "authors": "QiaoYincheng Qiao, Kai Wu, Lihao Huang, Lin Chen",
+      "institutions": [
+        "Southeast University",
+        "Nanyang Technological University"
+      ],
+      "journal": "Journal of the Optical Society of America B",
+      "doi": "10.1364/josab.619880",
+      "url": "https://doi.org/10.1364/josab.619880",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Metasurfaces & Flat Optics",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "vortex",
+      "summary": "Digital programmable metasurfaces enable reconfigurable electromagnetic-wave manipulation through programmable coding states. However, conventional digital coding metasurfaces mainly rely on spatial coding for wavefront control, while the temporal degree of freedom is not used for harmonic phase manipulation. Here, we propose a reflective space-time-coding metasurface based on 1-bit programmable meta-atoms. An FPGA controls the embedded PIN diodes according to an 8-bit temporal coding sequence and its cyclic shifts, enabling equivalent 3-bit discrete phase modulation at the +1st-order harmonic while maintaining high reflection amplitude. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-prj-606243-8dba09",
+      "date": "2026-12-15",
+      "title": "Statistics of speckles formed by a spatial light modulator",
+      "authors": "Lorry Mazzella, jennifer murugan, Thomas Mangeat, Anne Sentenac, Loic Legoff",
+      "institutions": [],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.606243",
+      "url": "https://doi.org/10.1364/prj.606243",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Wavefront Shaping & Scattering"
+      ],
+      "glyph": "slm",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-nap2-70413-575f8c",
+      "date": "2026-12-15",
+      "title": "Localized Plasmonic Polarization‐Conversion Metasurface for a Single‐Beam Optically Pumped Atomic Magnetometer",
+      "authors": "Wanming Fu, Shuo Sun, Jiawei Li, Jiahao Zhang, Jin Li",
+      "institutions": [
+        "School of Instrumentation and Optoelectronic Engineering Beihang University Beijing China",
+        "College of Optical and Electronic Technology China Jiliang University Hangzhou China"
+      ],
+      "journal": "Nanophotonics",
+      "doi": "10.1002/nap2.70413",
+      "url": "https://doi.org/10.1002/nap2.70413",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Integrated & On-Chip",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "vector",
+      "summary": "We present a single‐layer plasmonic metasurface for polarization conversion in the pump optical path of a single‐beam optically pumped atomic magnetometer (OPM) operating at the 795 nm 87 Rb D1 transition. The device consists of a single‐layer array of asymmetric Ag nanopillar pairs on a SiO 2 substrate. Its anisotropic localized plasmonic response controls the transmitted amplitudes and phases, converting normally incident linearly polarized light oriented at 45° into elliptically polarized light for both atomic pumping and probing. The device has a 50 nm thick Ag functional layer and an active patterned area of 2 mm × 2 mm. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/nanophotonics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Nanophotonics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72367-fc22b8",
+      "date": "2026-12-15",
+      "title": "Evolution of Polarization Singularities and Bulk Fermi arcs in Brillouin‐Zone‐Folded Photonic Crystals",
+      "authors": "Qilin Duan, Jiangbin Li, Weijia Xiong, Ying Chen, Shan Zhu, Yuhang Yin, Huanyang Chen",
+      "institutions": [
+        "Department of Physics College of Science Shantou University Shantou China",
+        "Department of Physics Xiamen University Xiamen China",
+        "College of Information Science and Engineering Huaqiao University Xiamen China"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72367",
+      "url": "https://doi.org/10.1002/lpor.72367",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Theory & Simulation"
+      ],
+      "glyph": "vector",
+      "summary": "Bound states in the continuum (BICs) are polarization singularities whose interband migration and charge reversal can control the far‐field topology. Here, we investigate their evolution in a Brillouin‐zone‐folded honeycomb photonic crystal slab by continuously deforming circular air holes into elliptical ones. Reducing the symmetry from to lifts the original Γ‐point degeneracy and generates Dirac points (DPs). In the presence of radiative loss, each DP splits into a pair of exceptional points connected by a bulk Fermi arc (BFA). Increasing the deformation drives two interband migrations of accidental BICs and redistributes polarization charges. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1093-epl-afdag069-b030eb",
+      "date": "2026-12-15",
+      "title": "Sloshing phase wave carried by chaotic swarmalators",
+      "authors": "Kevin O’Keeffe1",
+      "institutions": [
+        "Starling Research Institute"
+      ],
+      "journal": "Europhysics Letters",
+      "doi": "10.1093/epl/afdag069",
+      "url": "https://doi.org/10.1093/epl/afdag069",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams"
+      ],
+      "glyph": "bessel",
+      "summary": "In a stadium wave the spectators stay seated; the wave passes through their changing postures. Phase waves of oscillators usually work the same way: the phases evolve while the oscillators stay in place. We report a “sloshing” phase wave that works the other way around: the oscillators move back and forth while their phases change only slowly. The setting is a population of swarmalators, oscillators that move as they synchronize, confined to a line. The wave completes many more turns than any individual phase. The swarmalators’ motion is strongly chaotic, yet at the stronger of two repulsions tested, the fluctuations of the wave’s speed and amplitude shrink as their number increases. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-s26247941-8348d4",
+      "date": "2026-12-15",
+      "title": "Graphene-Tunable Dielectric Metasurface for Programmable Transmission and Reflection Control in the Sub-Terahertz Band",
+      "authors": "Ilaria Marasco, Luciano Lops, Antonella D’Orazio, Giovanni Magno",
+      "institutions": [
+        "Polytechnic University of Bari"
+      ],
+      "journal": "Sensors",
+      "doi": "10.3390/s26247941",
+      "url": "https://doi.org/10.3390/s26247941",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation"
+      ],
+      "glyph": "meta",
+      "summary": "This paper presents a graphene-based dielectric metasurface for programmable transmission and reflection control below 300 GHz. The unit cell combines a high-permittivity silicon resonator, a fused-quartz substrate, and a single patterned graphene layer. The silicon resonator provides a resonant phase response and field confinement, whereas the graphene layer enables electrical tuning through chemical-potential variation without metallic resonant inclusions. Two reflection states and two transmission states are selected at different operating frequencies, enabling separate demonstrations of 1-bit wavefront control in reflection and transmission. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1361-6463-aecea3-26e9fc",
+      "date": "2026-12-15",
+      "title": "Deep-learning-assisted inverse design of metasurface-integrated K₂CsSb photocathodes for enhanced quantum efficiency",
+      "authors": "Qi Wu, Ping Chen, XuZheng Wang, Hulin Liu, Yonglin Wei, Kuinian Li, Yuran Tan, Zhi Zhao, Xinnan Zhao, Xue Yang, Zuoqiao Yang, Jinshou Tian",
+      "institutions": [
+        "Chinese Academy of Sciences Xi'an Institute of Optics and Precision Mechanics",
+        "Chinese Academy of Sciences",
+        "Xi’an Institute of Optics and Precision Mechanics of CAS"
+      ],
+      "journal": "Journal of Physics D: Applied Physics",
+      "doi": "10.1088/1361-6463/aecea3",
+      "url": "https://doi.org/10.1088/1361-6463/aecea3",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Inverse Design & AI"
+      ],
+      "glyph": "meta",
+      "summary": "The quantum efficiency of K₂CsSb photocathodes is constrained by the competing requirements of strong optical absorption and efficient photoelectron transport. Here, we develop a deep-learningassisted inverse-design framework for metasurface-integrated K₂CsSb photocathodes that jointly considers optical-field engineering and photoelectron emission. A coupled finite-difference timedomain-Monte Carlo model links spatially resolved optical absorption to photoelectron generation, transport, and surface escape, enabling direct prediction of both photocathode absorptance and quantum efficiency. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-physics-d-applied-physics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Physics D: Applied Physics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-24590-9f8af0",
+      "date": "2026-12-15",
+      "title": "Temporal topology and Dyson anomaly in disordered chiral time-varying media",
+      "authors": "Thomas F. Allard, Paloma A. Huidobro",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.24590",
+      "url": "https://arxiv.org/abs/2612.24590",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Time-Varying Media & Temporal Interfaces",
+        "Optical Computing"
+      ],
+      "glyph": "timevary",
+      "summary": "Time-varying media whose properties are modulated on timescales shorter than the period of the waves propagating within them feature phenomena with no counterpart in static media. Notable examples include temporal reflection and momentum gaps, as well as disorder-induced wave amplification or temporal topological localization. The possible interplay between disorder and topology in these systems is however unexplored. Here, we address this question by studying wave scattering in time-varying media with chiral-symmetric disorder, a temporal analogue of disordered chiral chains. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1007-s00340-026-08733-x-db78e3",
@@ -436,6 +749,59 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "https-arxiv-org-abs-2612-23193-df1d57",
+      "date": "2026-12-14",
+      "title": "Secure Stokes communications with partially coherent light",
+      "authors": "Abbas Shiri, Amin Hashemi, Mukund Balasubramanian, Bahaa E. A. Saleh, Andrea Blanco‐Redondo, Ayman F. Abouraddy",
+      "institutions": [
+        "University of Central Florida"
+      ],
+      "journal": "arXiv",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.23193",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Coherence & Partially Coherent Fields",
+        "Integrated & On-Chip",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "In optical communications, the cornerstone of worldwide inter-connectivity, information is typically encoded in the amplitude and/or phase of a lightfield mode. This information is vulnerable to an eavesdropper tapping power from the mode, which is usually remedied through cryptographic encryption. The prospect of quantum computing re-exposes this vulnerability and has motivated the development of communication schemes whose security is founded upon unique properties of quantum states of light. While these may provide absolute security, they nevertheless pose implementation difficulties such as precluding the use of optical amplifiers. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-lpor-72361-7696d5",
+      "date": "2026-12-14",
+      "title": "Self‐Ensemble Driven Complex‐Domain‐Relaying Diffractive Deep Neural Network via Kramers‐Kronig Relations",
+      "authors": "Jiang Ban, Tingkui Mu, Liang Taopeng, Pengfei Xu, Xuechan Lang, Na Zhang",
+      "institutions": [
+        "Xi'an Jiaotong University"
+      ],
+      "journal": "Laser & Photonics Review",
+      "doi": "10.1002/lpor.72361",
+      "url": "https://doi.org/10.1002/lpor.72361",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Inverse Design & AI",
+        "Optical Communication",
+        "Reviews"
+      ],
+      "glyph": "ai",
+      "summary": "The diffractive deep neural network () provides an all‐optical computing perspective relative to traditional machine learning which relies on electronic‐based backend systems. However, existing ‐based architectures typically make decisions based solely on intensity information, thereby overlooking the complex‐domain information inherently contained in the optical field. In this work, we present an optoelectronic computing framework: complex‐domain‐relaying diffractive deep neural network () based on a self‐ensemble learning (SEL) strategy. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1103-v5x6-s7gy-6ec1c8",
@@ -857,6 +1223,31 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1002-alz71966-000617-0bacc5",
+      "date": "2026-12-01",
+      "title": "Supplement: Biomarkers",
+      "authors": "Smith MM, Keating M, Flanagan ME, Seshadri S, Bieniek K",
+      "institutions": [
+        "Glenn Biggs Institute for Alzheimer's and Neurodegenerative Diseases"
+      ],
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "doi": "10.1002/alz71966_000617",
+      "url": "https://doi.org/10.1002/alz71966_000617",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Inverse Design & AI",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "ai",
+      "summary": "Background Neurodegenerative diseases, such as Alzheimer's disease (AD), are characterized by progressive regional loss of cortical tissue. In neuropathology, three-dimensional (3D) model segmentation and analysis via magnetic resonance imaging (MRI) is the gold standard for quantifying cortical atrophy. MRI requires access to specialized facilities, advanced technical training, neuroimaging expertise, and is time-consuming. To address these challenges, we have developed pipeline leveraging structured-light scanning and deep learning to investigate structural patterns of atrophy associated with AD and other neurodegenerative diseases. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
     }
   ],
   "removed": [],
