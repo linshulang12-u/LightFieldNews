@@ -103,5 +103,10 @@
     "src": "covers/nano-research.jpg",
     "kind": "cover",
     "credit": "Journal cover · Nano Research"
+  },
+  "jetp letters": {
+    "src": "covers/jetp-letters.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · JETP Letters"
   }
 }

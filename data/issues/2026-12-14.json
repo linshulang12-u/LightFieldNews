@@ -4,9 +4,31 @@
   "date": "2026-12-14",
   "window": [
     "2026-12-14",
-    "2026-12-16"
+    "2026-12-17"
   ],
   "articles": [
+    {
+      "id": "10-1016-j-optlastec-2026-117471-d4accf",
+      "date": "2027-05-01",
+      "title": "A polarization fusion method for line-structured-light imaging on highly reflective surfaces based on ideal stripe consistency and DoLP constraints",
+      "authors": "Zhenmin Zhu, Yongkang Cheng, Fucai Wang, Xuebing Liu",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117471",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117471",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Microscopy & Imaging"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
     {
       "id": "10-1016-j-jmapro-2026-12-002-b3af56",
       "date": "2027-01-01",
@@ -23,6 +45,61 @@
       ],
       "glyph": "beam",
       "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41598-026-72337-w-bad154",
+      "date": "2026-12-17",
+      "title": "Transverse orbital angular momentum of twisted spatiotemporal optical vortex random beams",
+      "authors": "Chengyao Zhong, Yongtao Zhang, Fei Wang, Yangjian Cai",
+      "institutions": [],
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-026-72337-w",
+      "url": "https://doi.org/10.1038/s41598-026-72337-w",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Spatiotemporal Optical Vortices",
+        "Vortex & OAM Beams",
+        "Coherence & Partially Coherent Fields",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "stov",
+      "summary": "In this study, we investigate the transverse orbital angular momentum properties of twisted spatiotemporal optical vortex beams which are partially coherent sources simultaneously carrying a twist phase and a vortex phase coupling their space and time dimensions. With the aid of the Huygens-Fresnel integral, the transverse linear momentum density and transverse OAM flux density per photon are formulated and numerically analyzed under free-space propagation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "figs/10-1038-s41598-026-72337-w-bad154.jpg",
+        "kind": "figure",
+        "credit": "CC BY 4.0 · via nature.com"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1051-0004-6361-202660510-d24bc6",
+      "date": "2026-12-17",
+      "title": "Quantum-optimal coronagraphy with spatial mode sorting for direct exoplanet observations",
+      "authors": "Y. Xin, S.Y. Haffert, Y.J. Kim, J. Lin",
+      "institutions": [],
+      "journal": "Astronomy &amp; Astrophysics",
+      "doi": "10.1051/0004-6361/202660510",
+      "url": "https://doi.org/10.1051/0004-6361/202660510",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Mode Multiplexing & Fibers",
+        "Nonlinear & Quantum Structured Light",
+        "Theory & Simulation",
+        "Quantum Information"
+      ],
+      "glyph": "modes",
+      "summary": "Conventional coronagraphs struggle to reach the theoretical limit of exoplanet detection at close separations to the star, particularly when the telescope has a complex aperture or when the star is partially resolved. Coronagraphy or nulling using spatial mode-sorting can reach the theoretical limit, but the optimal solution has so far only been calculated for an idealized unresolved star, whose signal lies entirely in the piston mode of the telescope. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -51,6 +128,189 @@
       "glyph": "stov",
       "summary": "Nonlinear self-action of an inhomogeneously polarized light pulse in the isotropic phase of a cholesteric liquid crystal near the phase transition temperature is investigated numerically. The influence of the initial distribution of polarization ellipses on the pulse evolution is studied. The formation of near-axis vector spatiotemporal optical vortices is observed during pulse propagation, and the conditions for their formation are established. In particular, the decisive role of the initial orientation of the polarization ellipses and the degree of chirality of the medium is demonstrated.",
       "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-618298-68acba",
+      "date": "2026-12-16",
+      "title": "Generation of 12 dB squeezed light from a waveguide optical parametric amplifier using a machine-learning-controlled spatial light modulator",
+      "authors": "Gyeongmin Ha, Kazuki Hirota, Takahiro Kashiwazaki, Takumi Suzuki, Akito Kawasaki, warit Asavanant, Mamoru Endo, Akira Furusawa",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.618298",
+      "url": "https://doi.org/10.1364/oe.618298",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Nonlinear & Quantum Structured Light",
+        "Integrated & On-Chip",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "slm",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1402-4896-aecff4-281098",
+      "date": "2026-12-16",
+      "title": "Intrinsic writhe as topological charge: a vortex model of knot crossings",
+      "authors": "Xu-Guang Shi",
+      "institutions": [
+        "Beijing Forestry University"
+      ],
+      "journal": "Physica Scripta",
+      "doi": "10.1088/1402-4896/aecff4",
+      "url": "https://doi.org/10.1088/1402-4896/aecff4",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Nonlinear & Quantum Structured Light",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "We establish an analytic correspondence between the crossing points of a knot and vortices in a two-dimensional field theory. By constructing a Bishop-framed companion curve, a knot is mapped to a complex function whose zeros encode the crossings. We prove that these zeros are in one-to-one correspondence with the zeros of an auxiliary complex scalar field, whose topological current theory characterizes them as the vortices with quantized charge. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1134-s0021364026609383-86750a",
+      "date": "2026-12-16",
+      "title": "Liquid-Crystal Metasurfaces on Ion-Beam-Microstructured Alignment Layers (Brief Review)",
+      "authors": "A. V. Mamonova, M. V. Gorkunov",
+      "institutions": [],
+      "journal": "JETP Letters",
+      "doi": "10.1134/s0021364026609383",
+      "url": "https://doi.org/10.1134/s0021364026609383",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/jetp-letters.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · JETP Letters"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-620156-a0c7df",
+      "date": "2026-12-16",
+      "title": "Generation of V-point polarization singularities through a multimode fiber",
+      "authors": "Gauri Arora, Lyubov Amitonova",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.620156",
+      "url": "https://doi.org/10.1364/oe.620156",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Mode Multiplexing & Fibers"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsphotonics-6c02281-a7c04e",
+      "date": "2026-12-16",
+      "title": "Crystallinity-Multiplexed Phase-Change Metasurfaces for Reconfigurable and High-Capacity Holography Enabled by End-to-End Design",
+      "authors": "Subinuer Rouzi, Chao Wang, Kaiting Zhu, Weikang Fang, Xinyu Cai, Yang Guo, Changzhi Gu, Sha Hu",
+      "institutions": [
+        "Henan University of Technology",
+        "Chinese Academy of Sciences"
+      ],
+      "journal": "ACS Photonics",
+      "doi": "10.1021/acsphotonics.6c02281",
+      "url": "https://doi.org/10.1021/acsphotonics.6c02281",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "Metasurfaces have emerged as compact platforms for wavefront engineering, yet optical information applications increasingly require higher-capacity multiplexing and reconfigurable functionality. Phase-change metasurfaces offer dynamic optical modulation; however, most implementations rely on binary switching between amorphous and crystalline states, limiting their information capacity. Here, we demonstrate a crystallinity-multiplexed Sb2S3 phase-change metasurface realized through end-to-end inverse design. By exploiting the multilevel crystallinity of Sb2S3 nanopillars as the sole multiplexing dimension, five crystallinity-selective holographic channels are realized. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41598-026-83062-9-e88336",
+      "date": "2026-12-16",
+      "title": "Design and prediction of plasmonic metasurface sensor based on a perfect absorber using deep neural networks",
+      "authors": "Mehrnoosh Salemizadeh, Mohsen Ghaffari-Miab",
+      "institutions": [],
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-026-83062-9",
+      "url": "https://doi.org/10.1038/s41598-026-83062-9",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Inverse Design & AI",
+        "Optical Computing"
+      ],
+      "glyph": "meta",
+      "summary": "In this work, we present a plasmonic metasurface biosensor based on nanostructured aluminum (Al) and silicon (Si) operating in the infrared (IR) region for the highly sensitive detection of analytes. The strong absorption spectrum of the proposed structure enables efficient absorption while providing tunable and selective optical properties for sensing applications. The optical response of the plasmonic sensor is numerically investigated using the finite-difference time-domain (FDTD) method. The simulation results indicate a high sensitivity of up to 791.6 \\fracnmRIU . …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsphotonics-6c01798-d2722d",
+      "date": "2026-12-16",
+      "title": "Broadband LWIR Photothermal Response Enabled by a Multimode Au/SiO2/Pt MIM Metasurface",
+      "authors": "Yang Wan, Jinchang Meng, Tingwei Yan, Bin Zhang, Weiping Chen, Ling Li",
+      "institutions": [
+        "Harbin Institute of Technology",
+        "The 11th Research Institute"
+      ],
+      "journal": "ACS Photonics",
+      "doi": "10.1021/acsphotonics.6c01798",
+      "url": "https://doi.org/10.1021/acsphotonics.6c01798",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "meta",
+      "summary": "Broadband metamaterial absorbers enable efficient utilization and manipulation of long-wave infrared (LWIR) radiation, which is essential for infrared sensing, thermal imaging, and radiative thermal management. Traditional broadband metamaterial absorbers often rely on the superposition of multiple resonator units in either lateral or vertical directions to broaden absorption peaks, resulting in increased structural and fabrication complexity. Here we demonstrate a planar Au/SiO2/Pt metal–insulator–metal (MIM) metasurface absorber that realizes broadband LWIR absorption through the spectral overlap of multiple dissipative resonances within a single-sized planar MIM unit cell. …",
+      "why": "",
+      "tier": "notable",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -437,6 +697,31 @@
       "glyph": "timevary",
       "summary": "Time-varying media whose properties are modulated on timescales shorter than the period of the waves propagating within them feature phenomena with no counterpart in static media. Notable examples include temporal reflection and momentum gaps, as well as disorder-induced wave amplification or temporal topological localization. The possible interplay between disorder and topology in these systems is however unexplored. Here, we address this question by studying wave scattering in time-varying media with chiral-symmetric disorder, a temporal analogue of disordered chiral chains. …",
       "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-25531-97c2c6",
+      "date": "2026-12-15",
+      "title": "Deep coherent anti-Stokes Raman scattering imaging via wavefront shaping",
+      "authors": "Shupeng Zhao, Sylvain Gigan, Hilton B. de Aguiar",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.25531",
+      "url": "https://arxiv.org/abs/2612.25531",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Wavefront Shaping & Scattering",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "vector",
+      "summary": "Light scattering limits high-resolution optical imaging deep inside biological tissues. Wavefront shaping has emerged as a powerful approach to increase the penetration depth of optical microscopy, typically relying on fluorescence guidestars. However, fluorescence-based wavefront shaping suffers from two major limitations: photobleaching and sparse labeling, the latter limiting the accessible field of view due to the finite optical memory-effect range. …",
+      "why": "",
+      "tier": "notable",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -1251,5 +1536,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
