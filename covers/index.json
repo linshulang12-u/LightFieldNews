@@ -108,5 +108,10 @@
     "src": "covers/jetp-letters.jpg",
     "kind": "cover",
     "credit": "Journal cover · JETP Letters"
+  },
+  "plasmonics": {
+    "src": "covers/plasmonics.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Plasmonics"
   }
 }
