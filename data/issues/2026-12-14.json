@@ -4,7 +4,7 @@
   "date": "2026-12-14",
   "window": [
     "2026-12-14",
-    "2026-12-18"
+    "2026-12-19"
   ],
   "articles": [
     {
@@ -115,6 +115,226 @@
       "glyph": "bullet",
       "summary": "",
       "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1051-0004-6361-202662969-64f138",
+      "date": "2026-12-21",
+      "title": "The Bi-O edge wavefront sensor: Laboratory validation",
+      "authors": "F. Leroux, C.-T. Héritier, C. Vérinaud, V. Chambouleyron, R. J.-L. Fétick, M. Kasper, S. Y. Haffert, R. Landman, D. Doelman, F. Snik, T. Fusco",
+      "institutions": [],
+      "journal": "Astronomy &amp; Astrophysics",
+      "doi": "10.1051/0004-6361/202662969",
+      "url": "https://doi.org/10.1051/0004-6361/202662969",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Adaptive Optics & Aberrations",
+        "Inverse Design & AI",
+        "Sensing & Metrology"
+      ],
+      "glyph": "slm",
+      "summary": "Fourier-filtering wavefront sensors (FFWFSs) have become widely used in extreme adaptive optics (XAO) because of their high sensitivity, which enables wavefront sensing on fainter targets and allows adaptive optics (AO) systems to operate at higher loop frequencies. Among these, the modulated pyramid wavefront sensor has become a key technology for most first-light instruments of the extremely large telescopes (ELTs). This paper presents the first experimental implementation of the Bi-O edge (bi-orthogonal Foucault knife-edge) wavefront sensor in the laboratory. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-2040-8986-aed0cb-c4d85b",
+      "date": "2026-12-18",
+      "title": "Phase singularities as observables: From optical curiosities to probes of wavefronts, matter, and beyond",
+      "authors": "Manuel Francisco Ferrer García, Carlos Lopez-Mariscal, Mateusz Szatkowski",
+      "institutions": [
+        "University of Ottawa",
+        "Nicolaus Copernicus University",
+        "Wroclaw University of Science and Technology"
+      ],
+      "journal": "Journal of Optics",
+      "doi": "10.1088/2040-8986/aed0cb",
+      "url": "https://doi.org/10.1088/2040-8986/aed0cb",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Inverse Design & AI",
+        "Laser Processing & Fabrication",
+        "Reviews"
+      ],
+      "glyph": "ai",
+      "summary": "Over the past decade, structured light research has primarily focused on accessing and expanding new optical degrees of freedom. We argue the next frontier is not a new one, but the oldest: the phase singularity, reimagined as a dynamic, particle-like observable. The position, three-dimensional trajectories, and topological reactions of singularities encode deep structural information about the media through which they propagate and interact. Here, we outline a visionary perspective on singularometry, in which singularity dynamics serve as ultra-sensitive probes across classical interfaces, complex and turbulent media, light-matter interactions, and the quantum regime. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-optics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Optics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1555-6611-aecc1b-c0ec52",
+      "date": "2026-12-18",
+      "title": "Spatiotemporal optical vortices arising from intermode conversion of circularly polarized components of a laser pulse propagating in the isotropic phase of a cholesteric liquid crystal near the temperature of the transition to the mesophase",
+      "authors": "G M Shishkov, K S Grigoriev, V A Makarov",
+      "institutions": [
+        "Lomonosov Moscow State University"
+      ],
+      "journal": "Laser Physics",
+      "doi": "10.1088/1555-6611/aecc1b",
+      "url": "https://doi.org/10.1088/1555-6611/aecc1b",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spatiotemporal Optical Vortices",
+        "Vortex & OAM Beams",
+        "SLM, DMD & Holography",
+        "Theory & Simulation"
+      ],
+      "glyph": "stov",
+      "summary": "We numerically study the self-focusing of left-hand circularly polarized Gaussian and right-hand circularly polarized Laguerre–Gaussian laser pulses in the bulk of a cholesteric liquid crystal near the temperature of its transition to the mesophase. Because the medium is chiral, the pulse transfers part of its energy to the initially absent component of the opposite circular polarization. The conversion becomes more efficient as the chirality increases and as the inertia of the nonlinear optical response decreases. We also examine how it is affected by the input pulse power, the nonlocality of the nonlinear optical response, absorption and the thermal mechanism of nonlinearity. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1103-659l-4fly-261dc3",
+      "date": "2026-12-18",
+      "title": "Spatiotemporal spherical Gaussian pulses with generalized angular momentum in anomalously dispersive media",
+      "authors": "A. Konzel, R. Almeida, J. Vieira, J. P. Palastro",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/659l-4fly",
+      "url": "https://doi.org/10.1103/659l-4fly",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Light Bullets & X-Waves"
+      ],
+      "glyph": "bullet",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1038-s41598-026-84136-4-216352",
+      "date": "2026-12-18",
+      "title": "Dynamic pulse shaping via combined voltage and angular tuning in LiNbO₃-based one-dimensional photonic crystals",
+      "authors": "Hedayat Pourasiab Dizaj, Samad Roshan Entezar",
+      "institutions": [],
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-026-84136-4",
+      "url": "https://doi.org/10.1038/s41598-026-84136-4",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Theory & Simulation"
+      ],
+      "glyph": "theory",
+      "summary": "We numerically investigate how linearly and cubic-phase chirped Gaussian pulses (0.3 ps) are reshaped on transmission through a one-dimensional photonic crystal containing an electro-optically tunable lithium niobate (LiNbO₃) defect layer, using the transfer matrix method and Fourier-transform-based pulse propagation. At normal incidence, bias voltages of + 60 V and − 60 V shift the defect mode by 8.5 nm toward longer and 8.8 nm toward shorter wavelengths, respectively, while an incidence angle of 0.4 rad shifts it by 17.3 nm toward shorter wavelengths. Voltage polarity and incidence angle thus act as complementary controls of the detuning between the resonance and a fixed carrier. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-2040-8986-aed0c9-28a601",
+      "date": "2026-12-18",
+      "title": "Terahertz Dammann Grating Based on Deep Silicon Etching",
+      "authors": "Zeqi Li, Dayong Wang, Hao Lin, Jianhui Wu, Yuyuan Tian, He Ma, Yiming Liu, Lu Rong, Yan Zhang, Yishi Shi, Min Wan",
+      "institutions": [
+        "Beijing University of Technology",
+        "Capital Normal University",
+        "University of Chinese Academy of Sciences"
+      ],
+      "journal": "Journal of Optics",
+      "doi": "10.1088/2040-8986/aed0c9",
+      "url": "https://doi.org/10.1088/2040-8986/aed0c9",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Mode Multiplexing & Fibers",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "modes",
+      "summary": "Phase gratings are key passive diffraction components that play crucial roles in beam splitting, dispersion, coupling, and steering in optical field control at the terahertz band. As a phase-type beam demultiplexer, the Dammann grating is distinguished by its ability to achieve uniform beam splitting. In this letter, we propose transmissive binary Dammann gratings which are extended to 2.52 THz. 2×2 and 5×5 gratings are designed using a simulated annealing algorithm, and fabricated using a deep silicon etching scheme. Grating's profiles are characterized, and their diffraction efficiencies in the Fresnel region are measured to be 53.9% and 52.5%, respectively. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-optics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Optics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72378-66c65f",
+      "date": "2026-12-18",
+      "title": "Narrowband Wavefront Shaping Enabled by Guided‐Mode Resonances for On‐Chip Nonlocal Metasurfaces",
+      "authors": "Xinglong Li, Runlong Rao, Zejing Wang, Qing Huang, Shuai Wan, Chao Xu, Cheng Yi, Zhongyang Li, Yangyang Shi",
+      "institutions": [
+        "Electronic Information School Wuhan University Wuhan China",
+        "Wuhan Institute of Quantum Technology Wuhan China",
+        "Hubei Optical Fundamental Research Center Wuhan China"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72378",
+      "url": "https://doi.org/10.1002/lpor.72378",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Wavefront Shaping & Scattering",
+        "Integrated & On-Chip",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "Artificial nanostructures integrated with waveguides, known as on‐chip metasurfaces, provide a powerful platform for manipulating in‐plane guided waves and emerge as indispensable components in photonic integrated circuits. Although substantial progress has been made in controlling the amplitude, phase, and polarization of guided waves, achieving phase manipulation of extracted light with high temporal coherence on an on‐chip platform remains challenging due to the limited spectral selectivity of conventional extraction schemes. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0362529-696b9f",
+      "date": "2026-12-18",
+      "title": "All-dielectric flatband metasurface with highly localized mode constriction",
+      "authors": "Zhiyuan Zheng, Zhiyuan Gu",
+      "institutions": [
+        "School of Science",
+        "College of Physics and Optoelectrics"
+      ],
+      "journal": "Journal of Applied Physics",
+      "doi": "10.1063/5.0362529",
+      "url": "https://doi.org/10.1063/5.0362529",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Nonlinear & Quantum Structured Light",
+        "Integrated & On-Chip",
+        "Sensing & Metrology"
+      ],
+      "glyph": "meta",
+      "summary": "Strong light–matter interactions require both long photon lifetimes and optical confinement below the diffraction limit, yet these properties are difficult to achieve simultaneously in low-loss dielectric structures. Here, we propose an etchless multilayer metasurface that combines the ultrahigh quality (Q) factor of a symmetry-protected bound state in the continuum (SP-BIC) with the field-enhancement mechanism of a dielectric slot waveguide. …",
+      "why": "",
+      "tier": "notable",
       "pick": false,
       "feature": false,
       "fig": null,
@@ -380,6 +600,110 @@
       "source": "crossref"
     },
     {
+      "id": "10-1364-prj-608880-24e920",
+      "date": "2026-12-17",
+      "title": "Coherent composite-vortex fields for multi-mode high-order OAM spatial coding in atmospheric turbulence links",
+      "authors": "Wenyu Liu, 倪文俊, Chunyong Yang, Chuanwen Qian, Ran Xia, Shiyu Long, Wenjia Wang, Ping Shum",
+      "institutions": [
+        "South Central Minzu University",
+        "Southern University of Science and Technology"
+      ],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.608880",
+      "url": "https://doi.org/10.1364/prj.608880",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Multi-mode high-order orbital angular momentum (OAM) transmission in free-space optical communication is vulnerable to turbulence-induced topological degradation. We demonstrate a coherent composite-vortex framework that combines physical-layer robustness with neural-network decoding. A Gaussian reference beam is coherently superimposed with a Laguerre–Gaussian beam, converting OAM-dependent phase information into observable interference fringes for direct signal demodulation. Their common-path propagation also reduces sensitivity to turbulence-induced phase perturbations. An 8-bit coding scheme supports 256-state transmission. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1186-s41935-026-00608-8-150acd",
+      "date": "2026-12-17",
+      "title": "High resolution 3D characterization of projectile induced defects for objective calibre estimation in forensic reconstruction",
+      "authors": "Shikhar Mathur, Pooja Ahuja",
+      "institutions": [
+        "National Forensic Sciences University"
+      ],
+      "journal": "Egyptian Journal of Forensic Sciences",
+      "doi": "10.1186/s41935-026-00608-8",
+      "url": "https://doi.org/10.1186/s41935-026-00608-8",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Characterization & Metrology",
+        "Optical Computing"
+      ],
+      "glyph": "beam",
+      "summary": "Background The forensic examination of deformed firearm projectiles constitutes a cornerstone of ballistic evidence analysis. However, objective and reproducible methods for calibre differentiation whether inferred from ballistic induced defects on the struck surface or from the morphology of the recovered deformed projectile. This study aimed to investigate the caliber dependent ballistic impact features; bullet hole, mist zone and fracture characteristics on the targeted surfaces together with the resulting projectile deformation morphology, using quantitative fracture metrics, high resolution 3D surface digitization (Traso Scan) and 3D structured light superimposition of the recovered …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "figs/10-1186-s41935-026-00608-8-150acd.jpg",
+        "kind": "figure",
+        "credit": "CC BY · via link.springer.com"
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-3724-co-20260141-535850",
+      "date": "2026-12-17",
+      "title": "Wavefront Sensing Technology for Adaptive Optics Systems under Unstable Light Sources",
+      "authors": "Tianyu Zhang, Haibo Li, Peilin Tian",
+      "institutions": [],
+      "journal": "Chinese Optics",
+      "doi": "10.3724/co.20260141",
+      "url": "https://doi.org/10.3724/co.20260141",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Adaptive Optics & Aberrations",
+        "Sensing & Metrology"
+      ],
+      "glyph": "ao",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-28179-a563c9",
+      "date": "2026-12-17",
+      "title": "Compressive Phase-prior Representation for High-fidelity Diffractive Optical Processing",
+      "authors": "Nanxing Chen, Yuxiang Sun, Shuo Wang, Geyang Qu, Qingbo Yang, Kairui Cao, Jingtian Hu",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.28179",
+      "url": "https://arxiv.org/abs/2612.28179",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Wavefront Shaping & Scattering",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "slm",
+      "summary": "Diffractive optical networks are emerging as versatile wavefront processing tools with applications including computational imaging and machine vision. However, their design by deep-learning-based optimization suffers from slow convergence as the model grows in size because of the massive design space, leading to compromised performances. This paper reports fast, effective optimization of diffractive processors using highly compressive layer representations developed from physics-guided principles, enabling high-fidelity and parameter-efficient designs. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
       "id": "10-1088-1612-202x-aecc19-aef3f3",
       "date": "2026-12-16",
       "title": "Birth of isolated spatiotemporal optical vortices in self-action of fully axially symmetric light pulses in the isotropic phase of cholesteric liquid crystal",
@@ -643,6 +967,53 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-27061-00851c",
+      "date": "2026-12-16",
+      "title": "Programmable temporal and spatiotemporal optical diffraction gratings",
+      "authors": "Anthony. C. Harwood, T. V. Raziman, Inesh Mukherjee, William. P. Wardley, Stefan. A. Maier, Euan Hendry, John. B. Pendry, Stefano Vezzoli, Riccardo Sapienza",
+      "institutions": [],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.27061",
+      "url": "https://doi.org/10.48550/arxiv.2612.27061",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Time-Varying Media & Temporal Interfaces"
+      ],
+      "glyph": "timevary",
+      "summary": "Optical diffraction gratings redistribute light among discrete momentum states. Their temporal counterparts promise analogous control over frequency, but they require modulation that is strong, ultrafast and periodic, and have therefore remained inaccessible at optical frequencies. Here we realise temporal and spatiotemporal diffraction gratings with over 500% reflectivity modulation by illuminating an indium tin oxide film with programmable trains of femtosecond pulses. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-27498-6c7789",
+      "date": "2026-12-16",
+      "title": "Topologically induced paraxial spin Hall effect of light for information loading and retrieval",
+      "authors": "Jenna Epstein, Kelsey Everts, Angela L. Dudley, Kayn A Forbes, Andrew Forbes, Isaac Nape",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.27498",
+      "url": "https://arxiv.org/abs/2612.27498",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Topologically driven optical spin and orbital Hall effects, recently reported in the paraxial regime, enable the spatial separation of light according to its spin and orbital angular momentum content, reflecting its chiral features. These effects mirror the principle of spin-dependent transport and separation in electronic systems. Here, we demonstrate that the Pancharatnam topological index can be used to harness spin and orbital Hall effects in paraxial light beams for loading and retrieving digital information. By varying the Pancharatnam topological index and polarisation preparation while keeping the input radial envelope fixed, we construct a six-symbol alphabet. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1103-s4h5-bzmy-d3ef87",
@@ -1794,6 +2165,29 @@
       "source": "openalex"
     },
     {
+      "id": "10-3724-co-en-2026-0010-a2b872",
+      "date": "2026-12-11",
+      "title": "Differential interference theory of vortex beam at interface reflection",
+      "authors": "Liang WANG, Qiang YANG, Long-tao TANG, Shuang-chun WEN, Hai-lu LUO",
+      "institutions": [],
+      "journal": "Chinese Optics",
+      "doi": "10.3724/co.en-2026-0010",
+      "url": "https://doi.org/10.3724/co.en-2026-0010",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Theory & Simulation"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1364-opticaopen-35235283-v1-9f19d0",
       "date": "2026-12-09",
       "title": "Improving modulation accuracy in liquid crystal spatial light modulators by transferring a measured subpixel phase model",
@@ -1820,6 +2214,29 @@
         "credit": "Journal cover · "
       },
       "source": "openalex"
+    },
+    {
+      "id": "10-3724-co-2026-0142-aa5946",
+      "date": "2026-12-08",
+      "title": "Mode decomposition for few-mode fibers based on a physics-informed lightweight neural network",
+      "authors": "Jiajia Zhao, Huaiguang Guo, Guohui Chen, Bowen Bao",
+      "institutions": [],
+      "journal": "Chinese Optics",
+      "doi": "10.3724/co.2026-0142",
+      "url": "https://doi.org/10.3724/co.2026-0142",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Mode Multiplexing & Fibers",
+        "Inverse Design & AI"
+      ],
+      "glyph": "modes",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     },
     {
       "id": "10-1016-j-ijleo-2026-172989-68a3c3",
@@ -1964,6 +2381,28 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-physo-2026-100536-ae2d0d",
+      "date": "2026-12-01",
+      "title": "Coherent control and enhancement of the photonic spin Hall effect in a V-type atomic medium near the Brewster angle",
+      "authors": "Hilal Ahmad, Shabbir Hussain, Najm Ud Din, Ali Akgül, Abeer S. Khalifa, Homan Emadifar, Karim K. Ahmed",
+      "institutions": [],
+      "journal": "Physics Open",
+      "doi": "10.1016/j.physo.2026.100536",
+      "url": "https://doi.org/10.1016/j.physo.2026.100536",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vector & Polarization Fields"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1364-ao-607959-9482eb",
       "date": "2026-11-25",
       "title": "Implementation of a spectral flattener for an astrocomb in the visible: optical design and control software",
@@ -2017,6 +2456,76 @@
       "source": "europepmc"
     },
     {
+      "id": "10-3724-cjlcd-2026-0189-6fedb9",
+      "date": "2026-10-26",
+      "title": "Design of a liquid-crystal-tunable terahertz coding metasurface for beam steering and near-field imaging",
+      "authors": "Yue YANG, Qingqing LI, Bin WU, Jia CONG, Jie ZHAO, Haitao DAI",
+      "institutions": [],
+      "journal": "Chinese Journal of Liquid Crystals and Displays",
+      "doi": "10.3724/cjlcd.2026-0189",
+      "url": "https://doi.org/10.3724/cjlcd.2026-0189",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3724-ope-20263419-3027-666d66",
+      "date": "2026-10-20",
+      "title": "Precision displacement measurement based on vortex beam interferometry： progress， challenges， and perspectives",
+      "authors": "Kaili REN, Yi DU, Yuting DUAN, Yong XU, Siqi LI, Jihong LIU, Guoxi WANG",
+      "institutions": [],
+      "journal": "Optics and Precision Engineering",
+      "doi": "10.3724/ope.20263419.3027",
+      "url": "https://doi.org/10.3724/ope.20263419.3027",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Characterization & Metrology",
+        "Sensing & Metrology"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3724-co-en-2026-0013-161d02",
+      "date": "2026-10-09",
+      "title": "Metasurface generation of directional circular swallowtail beams carrying power-exponent-phase vortices",
+      "authors": "Hao GUO, Ke CHENG, Ling-ling XIONG",
+      "institutions": [],
+      "journal": "Chinese Optics",
+      "doi": "10.3724/co.en-2026-0013",
+      "url": "https://doi.org/10.3724/co.en-2026-0013",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1186-s12903-026-10045-7-9cf3e7",
       "date": "2026-09-26",
       "title": "Comparison of the accuracy of complete-arch scans obtained using different scanning strategies and intraoral scanners on a paediatric typodont model: an in vitro study",
@@ -2046,5 +2555,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
