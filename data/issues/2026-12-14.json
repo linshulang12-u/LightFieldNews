@@ -4,7 +4,7 @@
   "date": "2026-12-14",
   "window": [
     "2026-12-14",
-    "2026-12-19"
+    "2026-12-20"
   ],
   "articles": [
     {
@@ -44,6 +44,29 @@
         "Other Light-Field Topics"
       ],
       "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlaseng-2026-110338-07d249",
+      "date": "2027-04-01",
+      "title": "Perfect vortex beams based on terahertz 3D-printed diffractive divice for optical encryption",
+      "authors": "Chunye Jiang, Yongxing Jin, Guilan Feng, Jianfeng Wang, Bo Fang, Rui Wang, Ying Tian, Xufeng Jing",
+      "institutions": [],
+      "journal": "Optics and Lasers in Engineering",
+      "doi": "10.1016/j.optlaseng.2026.110338",
+      "url": "https://doi.org/10.1016/j.optlaseng.2026.110338",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Displays, Security & AR"
+      ],
+      "glyph": "vortex",
       "summary": "",
       "why": "",
       "pick": false,
@@ -339,6 +362,86 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72349-65b87b",
+      "date": "2026-12-18",
+      "title": "Topological Photonics of Bound States in the Continuum: From Charge Manipulation to Functional Devices",
+      "authors": "Yan Lu, Kuihui Li, Guolan Fu, Xuefen Kan, Xianping Wang, Xiaoshan Liu, Zhengqi Liu, Yanliang He, Guiqiang Liu",
+      "institutions": [
+        "Jiangsu Shipping College",
+        "Jiangxi Normal University"
+      ],
+      "journal": "Laser & Photonics Review",
+      "doi": "10.1002/lpor.72349",
+      "url": "https://doi.org/10.1002/lpor.72349",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Nonlinear & Quantum Structured Light",
+        "Optical Communication",
+        "Reviews"
+      ],
+      "glyph": "vortex",
+      "summary": "Topological photonics, immune to defects and scattering, provides a topologically protected propagation channel for light and creates a brand‐new physical mechanism for addressing the bottlenecks of traditional photonic devices in terms of integration, power consumption, and stability. Here, we provide a comprehensive review of recent advances in topological photonics based on bound states in the continuum (BICs), from their topological nature to the manipulation mechanisms of topological charges and further to their applications in photonic devices. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-oe-616240-e7b8a3",
+      "date": "2026-12-18",
+      "title": "Strain–wavelength cooperative compensation for active focal stabilization in flexible metalenses",
+      "authors": "Yanli Xu, Aihua Shi, HongXu Li, Wenjing Liu",
+      "institutions": [
+        "Guizhou Minzu University"
+      ],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.616240",
+      "url": "https://doi.org/10.1364/oe.616240",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "We design a geometric-phase flexible metasurface with elliptic units, demonstrating anomalous transmission, focusing, and vortex beam generation via independently designed arrays. To address stretching-induced focal drift, we propose a strain-wavelength cooperative strategy. Based on an analytical mapping model λ = λ 0 (1+ ϵ) 2, numerical wavelength optimization is applied to compensate for non-paraxial aberrations. By adaptively matching the wavelength to the applied strain across 421–720 nm, this strategy stabilizes the focal length around 4 μ m (residual errors <1%) with a subwavelength full-width at half-maximum. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1103-qvwz-wgwy-5e5d4d",
+      "date": "2026-12-18",
+      "title": "Entangling two qudits of arbitrary dimension through light-atom Faraday interaction",
+      "authors": "R. Surmay, V.A. Leonov, Evgenii A. Vashukevich",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/qvwz-wgwy",
+      "url": "https://doi.org/10.1103/qvwz-wgwy",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Nonlinear & Quantum Structured Light",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "The paper investigates entangling operations acting on two qudits of arbitrary dimension, with one encoded in the states of a spatially multimode optical field, the other in those of atomic collective spin coherence, both carrying orbital angular momentum (OAM). We demonstrate the generation of a wide range of entangling operations within a protocol consisting of two Faraday interactions and a rotation of atomic and light quadratures between them. All generated gates can be represented as rational powers of the d-dimensional gate SWAPαd. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1038-s41598-026-72337-w-bad154",
@@ -702,6 +805,32 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-27863-20cedf",
+      "date": "2026-12-17",
+      "title": "Generation and transport of electron-positron beams using flying-focus pulses with orbital angular momentum",
+      "authors": "Md Reshad Ur Rahman, Martin S. Formanek, Elias Gerstmayr, Dillon Ramsey, John P. Palastro, Antonino Di Piazza",
+      "institutions": [],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.27863",
+      "url": "https://doi.org/10.48550/arxiv.2612.27863",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Tight Focusing & Focal Fields",
+        "Theory & Simulation",
+        "Strong-Field & Ultrafast"
+      ],
+      "glyph": "vortex",
+      "summary": "The decay of a photon into an electron-positron pair in an intense laser pulse is one of the most fundamental processes in strong-field quantum electrodynamics. We demonstrate the capability of a flying-focus (FF) laser pulse with \\ell = 1 orbital angular momentum (OAM), when colliding with a high-energy photon beam, to both produce electron-positron pairs and transversely confine them over millimeter-scale distances. In contrast to a conventional stationary-focus Laguerre-Gaussian (SFLG) laser pulse, an FF pulse features a focal plane that moves at a programmable velocity. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1088-1612-202x-aecc19-aef3f3",
@@ -2403,6 +2532,34 @@
       "source": "crossref"
     },
     {
+      "id": "10-1360-sst-2026-0214-4cc9f2",
+      "date": "2026-12-01",
+      "title": "All-optical logic operations based on polarization dispersion modulation using metasurface diffractive deep neural networks",
+      "authors": "Zhiquan Chen, Juntao Yang, Dong Hu, Weizhi Yang, Yulan Dong, Hailiang Hou, Jie Chen, Hai He, Hui Yang",
+      "institutions": [
+        "Hunan University of Technology and Business",
+        "Hunan Normal University"
+      ],
+      "journal": "Scientia Sinica Technologica",
+      "doi": "10.1360/sst-2026-0214",
+      "url": "https://doi.org/10.1360/sst-2026-0214",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "All-optical computing, with its advantages of high parallelism, high speed, and low power consumption, has shown the potential to break through the bottlenecks of traditional electronic computing in the post-Moore’s law era. However, existing diffractive neural networks for implementing optical logic gates typically operate at a single wavelength or a single polarization, making it difficult to achieve dynamic switching of functions according to the incident photon state. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
       "id": "10-1364-ao-607959-9482eb",
       "date": "2026-11-25",
       "title": "Implementation of a spectral flattener for an astrocomb in the visible: optical design and control software",
@@ -2555,5 +2712,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
