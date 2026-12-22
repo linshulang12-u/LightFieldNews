@@ -1,0 +1,344 @@
+{
+  "id": "2026-12-21",
+  "number": 8,
+  "date": "2026-12-21",
+  "window": [
+    "2026-12-21",
+    "2026-12-22"
+  ],
+  "articles": [
+    {
+      "id": "10-1016-j-chaos-2026-119679-48a281",
+      "date": "2027-02-01",
+      "title": "Propagation dynamics and deep learning-based prediction of tunable multiple off-axis optical bottle beams",
+      "authors": "Miaoxin Huang, Zijing Zhang, Zihan Liu, Yujie Wu, Yantao Zheng, Jinxiang Qiu, Zhuoyue Sun, Zan Zhang, Chao Sun, Dongmei Deng",
+      "institutions": [],
+      "journal": "Chaos, Solitons &amp; Fractals",
+      "doi": "10.1016/j.chaos.2026.119679",
+      "url": "https://doi.org/10.1016/j.chaos.2026.119679",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "Inverse Design & AI"
+      ],
+      "glyph": "bessel",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1186-s43593-026-00152-x-eece42",
+      "date": "2026-12-21",
+      "title": "Structured single-photon metasource",
+      "authors": "Jun-Yong Yan, Fang-Yuan Li, Zhou Zhou, Yue-Yao Mu, Hang-Yu Ge, Yong-Zheng Ye, Severin Krüger, Jianfeng Chen, Zhe Wang, Fulong Shi, Mengqi Liu, Haoye Qin, Ying Che, Yu-Tong Wang, Yufei Qiao, Nan Li, Yunyan Zhang, Song Han, Zongyin Yang, Huiyun Liu et al.",
+      "institutions": [],
+      "journal": "eLight",
+      "doi": "10.1186/s43593-026-00152-x",
+      "url": "https://doi.org/10.1186/s43593-026-00152-x",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography",
+        "Quantum Information"
+      ],
+      "glyph": "meta",
+      "summary": "Structured quantum light is crucial for high-dimensional quantum information processing, yet its direct generation from quantum emitters remains challenging due to their spatial localization and omnidirectional radiation. Metasurfaces have been adopted for quantum-light wavefront shaping, typically in cascaded or stacked configurations, which come at the cost of additional optical elements or weak emitter–mode overlap. Here, we demonstrate a semiconductor metasource that directly embeds single quantum dots in a nonlocal GaAs metasurface. Spontaneous emission from the quantum dot couples to an extended quasi-bound-state-in-the-continuum mode while sustaining strong emitter–mode overlap. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "figs/10-1186-s43593-026-00152-x-eece42.jpg",
+        "kind": "figure",
+        "credit": "CC BY 4.0 · via link.springer.com"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-photonics13121211-0e9d12",
+      "date": "2026-12-21",
+      "title": "Efficiently Focusing a Laser Beam Beyond an Opaque Obstacle",
+      "authors": "Kamel Aït-Ameur",
+      "institutions": [
+        "Centre de Recherche sur les Ions"
+      ],
+      "journal": "Photonics",
+      "doi": "10.3390/photonics13121211",
+      "url": "https://doi.org/10.3390/photonics13121211",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "SLM, DMD & Holography",
+        "Strong-Field & Ultrafast"
+      ],
+      "glyph": "bessel",
+      "summary": "Directing and focusing a laser beam onto a target in the line of sight positioned behind an opaque obstacle are challenges in optics. One possible strategy for addressing this challenge is to resort to a light beam travelling along a curved path, thereby enabling the obstacle to be bypassed. One of the curved-trajectory beams that has been extensively studied is the Airy beam; this beam results mainly from the reshaping of a Gaussian beam modulated by a spatial light modulator (SLM), which has the drawback of being a very expensive device. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1007-s00170-026-19795-8-e1ee1e",
+      "date": "2026-12-21",
+      "title": "Two-photon polymerization of microstructures with femtosecond bessel beam: modeling and experimental investigations",
+      "authors": "Isaac Obembe, Kh M Asif Raihan, Mingman Sun, Meng Zhang",
+      "institutions": [],
+      "journal": "The International Journal of Advanced Manufacturing Technology",
+      "doi": "10.1007/s00170-026-19795-8",
+      "url": "https://doi.org/10.1007/s00170-026-19795-8",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams"
+      ],
+      "glyph": "bessel",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/the-international-journal-of-advanced-manufacturing-technolo.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · The International Journal of Advanced Manufacturing Technology"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-optica-616856-6ac6bd",
+      "date": "2026-12-21",
+      "title": "On-chip Programmable All-optical Diffractive Processor with Scattering Enhancement",
+      "authors": "Jialong Zhang, Hailong Zhou, Zengguang Cheng, Huanan Pu, Jianji Dong, Xinliang Zhang",
+      "institutions": [],
+      "journal": "Optica",
+      "doi": "10.1364/optica.616856",
+      "url": "https://doi.org/10.1364/optica.616856",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Integrated & On-Chip",
+        "Optical Computing"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ol-621387-67c907",
+      "date": "2026-12-21",
+      "title": "Monolithic generation and higher-order Poincaré sphere evolution of multi-polarization-order concentric grafted vector beams",
+      "authors": "Peiliang Qi, Shuhan Zhang, Yuxuan Song, Yuhan Liu, Xiaoya Li, Po Hu, Juntao Hu, Hao Zhang, Xinzhong Li",
+      "institutions": [],
+      "journal": "Optics Letters",
+      "doi": "10.1364/ol.621387",
+      "url": "https://doi.org/10.1364/ol.621387",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1103-9xzb-b7w1-420454",
+      "date": "2026-12-21",
+      "title": "Bayesian-optimized pulse shaping for targeted elimination of centrifugal-distortion dephasing in molecular alignment",
+      "authors": "Yunxia Huang, Haizhi Fang, Jinyang Xiao, Ruiling He, Shuwu Xu",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/9xzb-b7w1",
+      "url": "https://doi.org/10.1103/9xzb-b7w1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ol-622621-8716a3",
+      "date": "2026-12-21",
+      "title": "Chiral Spin‑Decoupled Modular Metasurface for Multidimensional Holographic Encryption",
+      "authors": "Mingrui Su, Hao Li, Yue Fei, Chuanjie Hu, Daxing Dong, Changdong Chen, Yangyang Fu, Youwen Liu",
+      "institutions": [],
+      "journal": "Optics Letters",
+      "doi": "10.1364/ol.622621",
+      "url": "https://doi.org/10.1364/ol.622621",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography",
+        "Displays, Security & AR"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-s26248082-ef20d1",
+      "date": "2026-12-21",
+      "title": "Computer Vision System Using Digital Holography and Convolutional Neural Networks to Identify Images of Particles in a Matrix Medium",
+      "authors": "Henry S. Geimbukh, Viktor V. Dyomin, Maxim M. Kulesh, Nikolay N. Yudin, Michael M. Zinovev, Vladimir S. Kuznetsov, Sergey N. Podzyvalov, Elena S. Slyunko, Igor G. Polovtsev, Nikolay A. Yudin, Baalbaki Houssain, Yunfei Shang, Chunhui Yang",
+      "institutions": [
+        "Laboratory of Optical Crystals LLC",
+        "National Research Tomsk State University",
+        "Institute of Atmospheric Optics"
+      ],
+      "journal": "Sensors",
+      "doi": "10.3390/s26248082",
+      "url": "https://doi.org/10.3390/s26248082",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Nonlinear & Quantum Structured Light",
+        "Inverse Design & AI",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "slm",
+      "summary": "The quality control of bulk infrared optical materials, such as ZnS, ZnSe, and ZnGeP2, is critical for high-power laser systems. Yet it is challenged by the materials’ opacity in the visible range and high refractive index. This paper presents a computer vision system that integrates inline digital holography (Gabor scheme) with a U-Net convolutional neural network for automated volumetric defect detection and 3D localization. A dedicated algorithm based on the Fourier transform, Laplacian operator, and an averaging kernel is developed to suppress coherent noise, including twin-image effects and scattered-light artifacts, while preserving defect edge information. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-photonics13121213-76d9ea",
+      "date": "2026-12-21",
+      "title": "Hybrid DBR–Metasurface Photonics for Spectral Filter Arrays: In-Plane Channel Selection at a Common Cavity Thickness",
+      "authors": "Khanh Viet Nguyen, Sy Khiem Nguyen, Ba Thong Trinh, Netrapal Singh, Changwook Kim, Ilsun Yoon",
+      "institutions": [
+        "Chungnam National University",
+        "Research Institute of Material Chemistry",
+        "School of Electrical Engineering"
+      ],
+      "journal": "Photonics",
+      "doi": "10.3390/photonics13121213",
+      "url": "https://doi.org/10.3390/photonics13121213",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "Distributed Bragg reflectors (DBRs) confine light along the propagation axis, and metasurfaces shape it in the plane. Combining the two places a metasurface inside a Bragg cavity, on a Bragg mirror, or, as a limit, in place of the mirrors. The channel wavelength is set in the plane, through the effective index of the spacer or the reflection phase of its boundaries, at a common nominal cavity thickness, allowing one patterning step to define an array of distinct channels; sensitivity to spacer thickness remains. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72360-61a340",
+      "date": "2026-12-20",
+      "title": "Broad‐Spectrum Spatiotemporal Optical Vortex",
+      "authors": "Renjing Chen, Yilin Xu, Xiaofeng Xu, Xiong Shen, Jun Liu, Liangliang Ji, Ruxin Li",
+      "institutions": [
+        "Zhangjiang Laboratory Shanghai China"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72360",
+      "url": "https://doi.org/10.1002/lpor.72360",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Spatiotemporal Optical Vortices",
+        "Flying Focus & Programmable Pulses",
+        "Vortex & OAM Beams",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "stov",
+      "summary": "Spatiotemporal optical vortex (STOV), featuring a special spatiotemporal spiral phase and transverse orbital angular momentum (TOAM), is attracting researchers’ attention. Although the researches involving its physical interpretation, generation, evolution, nonlinear transformation and application have been conducted thoroughly, the spectral bandwidth of STOV is still limited to a few nanometers, severely restricting its application. In this article, combining the post‐compression technique with spatiotemporal shaping, a method for generating broad‐spectrum STOV is proposed. The key signatures between the spectrum and TOAM are investigated by simulation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-admt-71580-06d4c5",
+      "date": "2026-12-20",
+      "title": "Optically Transparent Spin‐Decoupled Metasurface for Full‐Space Wavefront Manipulation",
+      "authors": "Sicheng Liu, Haotian Zhang, Xiong Wang, Nan Wang, Linda Shao",
+      "institutions": [
+        "School of Microelectronics Shanghai University Shanghai China",
+        "School of Information Science and Technology ShanghaiTech University Shanghai China"
+      ],
+      "journal": "Advanced Materials Technologies",
+      "doi": "10.1002/admt.71580",
+      "url": "https://doi.org/10.1002/admt.71580",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Conventional metasurfaces for circular polarization struggle to simultaneously achieve optical transparency, unlocked spin states and dual‐mode (e.g., transmission/reflection) operation. Here, a full‐space spin‐decoupled metasurface based on fine metal line (FML) structures is designed to realize independent control of multi‐channel circularly polarized waves. The proposed metasurface is made of five FML films, each separated by air. Geometric phase and propagation phase are integrated through cross‐shaped metallic patterns, and a total of four channels between two spin states and two frequencies are achieved in both transmission and reflection modes. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-31970-c5b971",
+      "date": "2026-12-19",
+      "title": "Observation of Temporal Topological Anderson Insulators",
+      "authors": "Xiaoqi Zhou, Weixuan Zhang, Xiangdong Zhang",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.31970",
+      "url": "https://arxiv.org/abs/2612.31970",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Time-Varying Media & Temporal Interfaces",
+        "Theory & Simulation",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "timevary",
+      "summary": "Spatial disorder can drive a topologically trivial insulator into a phase that supports protected boundary states, giving rise to topological Anderson insulators. In a periodically modulated electromagnetic medium, a wave can likewise localize at a temporal interface between two modulation sequences with distinct momentum-gap topologies. However, temporal disorder is generally expected to disrupt periodicity and can narrow or even close the momentum gap that supports such topological states. Whether temporal disorder can itself induce nontrivial momentum-gap topology and how the resulting transition can be observed experimentally remain open questions. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-22"
+}

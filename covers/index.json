@@ -113,5 +113,10 @@
     "src": "covers/plasmonics.jpg",
     "kind": "cover",
     "credit": "Journal cover · Plasmonics"
+  },
+  "the international journal of advanced manufacturing technology": {
+    "src": "covers/the-international-journal-of-advanced-manufacturing-technolo.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · The International Journal of Advanced Manufacturing Technology"
   }
 }
