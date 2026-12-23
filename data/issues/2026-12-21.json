@@ -4,9 +4,31 @@
   "date": "2026-12-21",
   "window": [
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-23"
   ],
   "articles": [
+    {
+      "id": "10-1016-j-chbr-2026-101557-4aebea",
+      "date": "2027-03-01",
+      "title": "Life satisfaction and problematic smartphone use across adolescence: Evidence from a six-wave within-person analysis",
+      "authors": "Xyle Ku",
+      "institutions": [],
+      "journal": "Computers in Human Behavior Reports",
+      "doi": "10.1016/j.chbr.2026.101557",
+      "url": "https://doi.org/10.1016/j.chbr.2026.101557",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Light Bullets & X-Waves"
+      ],
+      "glyph": "bullet",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
     {
       "id": "10-1016-j-chaos-2026-119679-48a281",
       "date": "2027-02-01",
@@ -28,6 +50,188 @@
       "pick": false,
       "feature": false,
       "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-55766-sujst14105-8968d3",
+      "date": "2026-12-23",
+      "title": "OPTIMIZATION OF DIGITAL HOLOGRAPHY WITH DEEP LEARNING FOR NON-DESTRUCTIVE DEFECT DETECTION IN PHOTOVOLTAIC CELLS",
+      "authors": "Abdullahi Bako, Suebtarkul Suchat, Prathan Buranasiri",
+      "institutions": [],
+      "journal": "Suranaree Journal of Science and Technology",
+      "doi": "10.55766/sujst14105",
+      "url": "https://doi.org/10.55766/sujst14105",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Inverse Design & AI",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "slm",
+      "summary": "Digital holography (DH) is an imaging technique that records the wavefront of an object, enabling reconstruction of both 3D, quantitative phase, and intensity images through computational algorithms. While conventional analysis techniques are constrained by limitations such as the requirement for electrical connections that necessitate direct physical contact for current injection, digital holography is a noncontact method. Conventional methods also typically offer limited automation capabilities due to hardware constraints and struggle to interpret complex or subtle surface defects accurately. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/suranaree-journal-of-science-and-technology.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Suranaree Journal of Science and Technology"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-josaa-613690-c4f689",
+      "date": "2026-12-22",
+      "title": "Polarimetric characterization of underwater propagated optical vortex beams",
+      "authors": "GUNJAN SINHA, Kushal Tripathi, Raj Kumar, Praveen Kumar",
+      "institutions": [],
+      "journal": "Journal of the Optical Society of America A",
+      "doi": "10.1364/josaa.613690",
+      "url": "https://doi.org/10.1364/josaa.613690",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Characterization & Metrology",
+        "Turbulence & Free-Space Links"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-oe-618098-a83d14",
+      "date": "2026-12-22",
+      "title": "Mixed-radix encoding of arbitrary vector vortex beams based on Poincaré sphere representation for free-space optical communication",
+      "authors": "ZhiBo Zou, xiao Chen, Jitao Li, Yiquan Wang, YUANYUAN CAI",
+      "institutions": [],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.618098",
+      "url": "https://doi.org/10.1364/oe.618098",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-ao-612647-ad8d03",
+      "date": "2026-12-22",
+      "title": "A robust hybrid framework for phase-only beam shaping combining physics-driven deep learning with modified Gerchberg-Saxton algorithm",
+      "authors": "yao yu, Qiu Xuemei, Xiao Ling, Xifeng Li, Zeng Zhigang",
+      "institutions": [],
+      "journal": "Applied Optics",
+      "doi": "10.1364/ao.612647",
+      "url": "https://doi.org/10.1364/ao.612647",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Inverse Design & AI"
+      ],
+      "glyph": "slm",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adfm-80199-cb9bd2",
+      "date": "2026-12-22",
+      "title": "Polarization‐Multiplexed Metalens for Imaging and Shack‐Hartmann Wavefront Sensing",
+      "authors": "Le Dai, Xiaotong Li, Youngsun Jeon, Shiqi Hu, Junwoo Yeom, Harit Keawmuang, Junsuk Rho",
+      "institutions": [],
+      "journal": "Advanced Functional Materials",
+      "doi": "10.1002/adfm.80199",
+      "url": "https://doi.org/10.1002/adfm.80199",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "SLM, DMD & Holography",
+        "Characterization & Metrology",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "Wavefront aberrations degrade image resolution, contrast, and fidelity in a wide range of optical systems. Conventional adaptive optics typically requires separate imaging and wavefront‐sensing elements, increasing system and alignment complexity. Here, a polarization‐multiplexed wavefront‐sensing imaging metalens (WSIM) is demonstrated, with an imaging phase profile and a Shack–Hartmann lens‐array phase profile encoded in orthogonal circular‐polarization channels of a shared aperture. In the sensing channel, focal‐spot displacements are converted into local wavefront slopes, and the incident wavefront is reconstructed using a Legendre modal basis. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1785-0220260284-2a5f92",
+      "date": "2026-12-22",
+      "title": "Data-Adaptive Frequency Partitioning for Coda-Wave Interferometry Using Variational Mode Decomposition and the Hilbert Transform",
+      "authors": "Bingfei Chu, Yan Zhang, Shengwen Qi, Bowen Zheng, Guangming Luo",
+      "institutions": [
+        "Institute of Geology and Geophysics",
+        "University of Chinese Academy of Sciences"
+      ],
+      "journal": "Seismological Research Letters",
+      "doi": "10.1785/0220260284",
+      "url": "https://doi.org/10.1785/0220260284",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Mode Multiplexing & Fibers",
+        "Theory & Simulation"
+      ],
+      "glyph": "modes",
+      "summary": "Relative velocity changes (dv/v) from coda-wave interferometry are a fundamental observable for the shallow crust. Spatially heterogeneous velocity changes can produce frequency-dependent dv/v because coda waves at different frequencies have different depth sensitivities. Established estimators use prescribed frequency bands or wavelet scales, which can blur distinct spectral responses. Here, we combine variational mode decomposition and the Hilbert transform (VMD-HT) to derive a data-adaptive spectral partition, conditional on the selected mode number and bandwidth penalty. Synthetic benchmarks show low cross-band scatter and good noise robustness. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-2040-8986-aed23b-2e2497",
+      "date": "2026-12-22",
+      "title": "Compact refractive-index sensing via a quasi-BIC metasurface and four-channel spectral encoding",
+      "authors": "Jiayi Hu, Zhenghang Wang, Yingbo Li, Siqi Li, Guoxi Wang",
+      "institutions": [
+        "Xi'an Institute of Optics and Precision Mechanics of CAS",
+        "Chinese Academy of Sciences"
+      ],
+      "journal": "Journal of Optics",
+      "doi": "10.1088/2040-8986/aed23b",
+      "url": "https://doi.org/10.1088/2040-8986/aed23b",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "All-dielectric metasurfaces supporting quasi-bound states in the continuum (quasi-BICs) provide promising opportunities for refractive-index sensing. However, conventional wavelength-interrogation schemes generally rely on bulky spectrometers, limiting system miniaturization and integration. Here, we propose a compact refractive-index sensing architecture that combines quasi-BIC resonance sensing, metasurface-based spectral encoding, and neural-network-assisted decoding. Exploiting the low-dimensional characteristics of quasi-BIC spectra, a bilayer metasurface is designed to convert refractive-index variations into four intensity measurements through a 2 × 2 spectral-encoding superpixel. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-optics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Optics"
+      },
       "source": "crossref"
     },
     {
@@ -259,6 +463,81 @@
       "source": "crossref"
     },
     {
+      "id": "10-1364-ol-616250-d101b3",
+      "date": "2026-12-21",
+      "title": "Single-aperture dual-mode optical differentiation for both coherent and incoherent illumination",
+      "authors": "Guanzhangao Xiao, Yi Tan, Teng Wang, Zishuo Zhao, Dongliang Tang",
+      "institutions": [
+        "Hunan University"
+      ],
+      "journal": "Optics Letters",
+      "doi": "10.1364/ol.616250",
+      "url": "https://doi.org/10.1364/ol.616250",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "SLM, DMD & Holography",
+        "Optical Communication"
+      ],
+      "glyph": "bessel",
+      "summary": "Optical differentiation plays an important role in edge extraction and feature enhancement in machine vision, yet existing optical differentiators are often restricted to specific illumination conditions. Here, we propose a single-aperture optical system that integrates conventional imaging, coherent optical differentiation, and incoherent intensity-domain differential reconstruction through angular multiplexing. The angular multiplexing architecture spatially separates the imaging and differentiation channels while allowing them to share the same physical aperture and optical path. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1103-lwcz-k7d4-6a8912",
+      "date": "2026-12-21",
+      "title": "Implementation of an optomechanical orbital Beth oscillator at the microscale",
+      "authors": "Georgiy V. Tkachenko, Mangirdas Malinauskas, Saulius Juodkazis, Etienne Brasselet",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/lwcz-k7d4",
+      "url": "https://doi.org/10.1103/lwcz-k7d4",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "vortex",
+      "summary": "Almost a century ago, Beth demonstrated the mechanical detection of spin angular momentum transfer from light to matter using the extreme torque sensitivity of a macroscopic torsion pendulum holding a waveplate acting as a polarization converter. Several decades later, Allen and coworkers proposed an orbital analogue of Beth’s experiment, predicting that light carrying orbital angular momentum should similarly exert a measurable torque when transmitted through a suspended spatial mode converter. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-lpor-72388-2c711c",
+      "date": "2026-12-21",
+      "title": "Single‐Shot Super‐Resolution Imaging Enabled by Metasurface‐Based Vectorial Light Illumination",
+      "authors": "Chengxiu Liu, Renchao Jin, Mingze Liu, Haiyang Ren, Yaqi Jin, Yu Liu, Yilin Wang, Guangzhun Sui, Xuemei Yang, Zhongwen Long, Ting Xu",
+      "institutions": [],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72388",
+      "url": "https://doi.org/10.1002/lpor.72388",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "meta",
+      "summary": "Structured illumination microscopy (SIM) is a method of super‐resolution imaging technique that surpasses the diffraction limit of conventional microscopes. However, most current SIMs require multiple phase‐shifted fringe projections and sequential acquisition of the corresponding fringe images for super‐resolution reconstruction, leading to limited imaging speeds. To address this challenge, we propose a metasurface‐based super‐resolution SIM method based on vectorial structured illumination, which allows multiple phase‐shifted fringe patterns to be captured simultaneously in a single exposure, thereby greatly reducing acquisition time. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1002-lpor-72360-61a340",
       "date": "2026-12-20",
       "title": "Broad‐Spectrum Spatiotemporal Optical Vortex",
@@ -315,6 +594,34 @@
       "source": "crossref"
     },
     {
+      "id": "10-1002-advs-78995-93e2f4",
+      "date": "2026-12-20",
+      "title": "Lensless Multimode-Fiber Microendoscopy Resolves Nuclear Morphology in Vivo in an Orthotopic Lung Tumor Model",
+      "authors": "Zang Y, Zeng X, Xu B, Yu F, Du Y, Yang Y",
+      "institutions": [
+        "Shanghai Pulmonary Hospital",
+        "Hangzhou Institute For Advanced Study",
+        "Shanghai Institute of Optics and Fine Mechanics"
+      ],
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.78995",
+      "url": "https://doi.org/10.1002/advs.78995",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Wavefront Shaping & Scattering",
+        "Mode Multiplexing & Fibers",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "speckle",
+      "summary": "A persistent scale gap separates macroscopic image guidance from the nuclear morphology required for pathological interpretation. We present a lensless fluorescence microendoscope that uses transmission-matrix-guided wavefront shaping to transform a 125 µm-diameter graded-index multimode fiber into a programmable scanning probe, delivering focused excitation and collecting fluorescence through the same fiber for proximal bucket detection, with a bare, mechanically simple distal interface. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
       "id": "10-48550-arxiv-2612-31970-c5b971",
       "date": "2026-12-19",
       "title": "Observation of Temporal Topological Anderson Insulators",
@@ -337,8 +644,86 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-30524-0b21ab",
+      "date": "2026-12-18",
+      "title": "Structured light writes real-space Chern textures in topological insulator films",
+      "authors": "Mohammad Shafiei, M. V. Miloševıć",
+      "institutions": [
+        "University of Antwerp"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.30524",
+      "url": "https://doi.org/10.48550/arxiv.2612.30524",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Floquet engineering can induce topological phases, but spatially uniform illumination controls topology globally. Here we show that structured light can instead write and reconfigure real-space Chern textures in ultrathin topological-insulator films. For slowly varying, off-resonant fields that drive band-edge inversion, rotation and time-translation symmetries establish that the local Floquet topology depends only on the local optical intensity and degree of circular polarization, to all orders in the inverse-frequency expansion. This gives a direct, point-by-point mapping from the beam's Stokes texture to the material's Chern texture. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1103-mfzh-6ssx-d3d484",
+      "date": "2026-12-01",
+      "title": "Three-Dimensional Optical Knots from Intensity Caustics",
+      "authors": "Qian Y, Ma X, Zhang W, Chen L, Karimi E",
+      "institutions": [
+        "Zhejiang Normal University",
+        "Xiamen University",
+        "Chapman University"
+      ],
+      "journal": "Physical review letters",
+      "doi": "10.1103/mfzh-6ssx",
+      "url": "https://doi.org/10.1103/mfzh-6ssx",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Nonlinear & Quantum Structured Light",
+        "Theory & Simulation",
+        "Optical Computing"
+      ],
+      "glyph": "skyrmion",
+      "summary": "Optical knots have primarily been realized as dark singular lines, including phase vortices and polarization C lines, within regions of vanishing or low intensity, limiting their visibility and applications in nonlinear optics and light-matter interactions. Here, we theoretically propose and experimentally demonstrate three-dimensional knotted intensity-caustic networks, from torus knots to nontorus geometries such as Archimedean spirals, within the bright skeletons of structured light fields. These intrinsically energy-carrying, physically robust caustic knots maintain their topological stability during free-space propagation. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1016-j-optcom-2026-134143-5c960f",
+      "date": "2026-12-01",
+      "title": "Engineering the propagation range and field fidelity of metasurface-generated accelerating beams",
+      "authors": "Dong-Jia Sun, Bo Zhao, Qiang Ma, Peng-Xue Jia, Xun-Jun He, Carmelo Rosales-Guzmán",
+      "institutions": [],
+      "journal": "Optics Communications",
+      "doi": "10.1016/j.optcom.2026.134143",
+      "url": "https://doi.org/10.1016/j.optcom.2026.134143",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     }
   ],
   "removed": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
