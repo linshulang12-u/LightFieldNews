@@ -123,5 +123,10 @@
     "src": "covers/suranaree-journal-of-science-and-technology.jpg",
     "kind": "cover",
     "credit": "Journal cover · Suranaree Journal of Science and Technology"
+  },
+  "high power laser science and engineering": {
+    "src": "covers/high-power-laser-science-and-engineering.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · High Power Laser Science and Engineering"
   }
 }

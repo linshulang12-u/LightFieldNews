@@ -4,7 +4,7 @@
   "date": "2026-12-21",
   "window": [
     "2026-12-21",
-    "2026-12-23"
+    "2026-12-24"
   ],
   "articles": [
     {
@@ -53,6 +53,57 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-engappai-2026-117013-24418a",
+      "date": "2027-02-01",
+      "title": "Continuous reinforcement learning with dynamic control damping for intelligent free-space optical link adaptation",
+      "authors": "Morteza Ahmadi Nasab, Zahra Yasaghi, Mohammad Ali Amirabadi",
+      "institutions": [],
+      "journal": "Engineering Applications of Artificial Intelligence",
+      "doi": "10.1016/j.engappai.2026.117013",
+      "url": "https://doi.org/10.1016/j.engappai.2026.117013",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Optical Communication"
+      ],
+      "glyph": "skyrmion",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1515-joc-2026-0476-e2cf83",
+      "date": "2026-12-24",
+      "title": "Joint multichannel autoencoders for interchannel four-wave-mixing compensation in WDM optical links",
+      "authors": "Mohammed Tareq Abduljabbar, Ahmed Al Asadi, Omar Hussein Alnaseri",
+      "institutions": [
+        "College of Communications Engineering",
+        "DHBW Ravensburg University"
+      ],
+      "journal": "Journal of Optical Communications",
+      "doi": "10.1515/joc-2026-0476",
+      "url": "https://doi.org/10.1515/joc-2026-0476",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Nonlinear & Quantum Structured Light",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "skyrmion",
+      "summary": "Interchannel four-wave mixing (FWM) limits wavelength-division multiplexing (WDM) transmission at elevated launch powers because mixing products carry neighboring-channel data. This study examines end-to-end learned transceivers using a multichannel FWM model derived from first-order regular perturbation of the nonlinear Schrödinger equation, retaining phase matching, degeneracy weighting, and cubic power scaling. Exact single-channel maximum likelihood (ML) detection outperforms quadrature phase-shift keying (QPSK) slicing by only 1.0–1.7×, while a conditioned single-channel autoencoder (AE) converges to QPSK without surpassing it. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-55766-sujst14105-8968d3",
       "date": "2026-12-23",
       "title": "OPTIMIZATION OF DIGITAL HOLOGRAPHY WITH DEEP LEARNING FOR NON-DESTRUCTIVE DEFECT DETECTION IN PHOTOVOLTAIC CELLS",
@@ -78,6 +129,169 @@
         "kind": "cover",
         "credit": "Journal cover · Suranaree Journal of Science and Technology"
       },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1017-hpl-2026-10218-a13970",
+      "date": "2026-12-23",
+      "title": "Generation of a 12-mJ 1536-nm vortex beam at 1 kHz via a KTA OPO-OPA",
+      "authors": "Zhuang Jin, Kailin Shang, Disheng Wei, Jun Meng, Gaoyou Liu, Zhenhua Cong, Zhaojun Liu",
+      "institutions": [
+        "Shandong University"
+      ],
+      "journal": "High Power Laser Science and Engineering",
+      "doi": "10.1017/hpl.2026.10218",
+      "url": "https://doi.org/10.1017/hpl.2026.10218",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Nonlinear & Quantum Structured Light",
+        "Characterization & Metrology"
+      ],
+      "glyph": "vortex",
+      "summary": "We demonstrate a high-energy nanosecond vortex pulse generation system based on a KTiOAsO 4 (KTA) optical parametric oscillator and optical parametric amplifier (OPO-OPA) architecture pumped by a diode-side-pumped vortex neodymium-doped yttrium aluminum garnet (Nd:YAG) laser. A 1064 nm first-order vortex beam generated from an electro-optically Q -switched Nd:YAG oscillator was amplified to 69.9 mJ at a repetition rate of 1 kHz through a two-stage Nd:YAG master oscillator power amplifier system. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/high-power-laser-science-and-engineering.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · High Power Laser Science and Engineering"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-2040-8986-aed2ce-dfafe1",
+      "date": "2026-12-23",
+      "title": "Topological switches of 3D spin density singularities via beams carrying an off-axis vortex in a parabolic mirror focusing system",
+      "authors": "Xinying Zhao, Yan Wang, Ruicong Hu, Huijian Liang, Xiaoyan Pang",
+      "institutions": [
+        "Shaanxi Normal University",
+        "China Academy of Space Technology-Xi'an",
+        "Northwestern Polytechnical University"
+      ],
+      "journal": "Journal of Optics",
+      "doi": "10.1088/2040-8986/aed2ce",
+      "url": "https://doi.org/10.1088/2040-8986/aed2ce",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "We explore the topological switching of three-dimensional (3D) spin-density singularities in a high-numerical-aperture parabolic mirror focusing system, driven by an incident beam carrying an off-axis vortex. The broken spatial symmetry induced by this off-axis geometry gives rise to a photonic wheel state exhibiting purely transverse spin angular momentum along the optical axis. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-optics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Optics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-prj-620401-660568",
+      "date": "2026-12-23",
+      "title": "Generalized-Lattice Metasurfaces for Single-Shot Full-Stokes Polarization and Edge-Enhanced Imaging",
+      "authors": "yiyuan xu, Lili Gui, Xinran Qian, Hao Chen, Kun Xu",
+      "institutions": [],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.620401",
+      "url": "https://doi.org/10.1364/prj.620401",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1017-hpl-2026-10236-08009a",
+      "date": "2026-12-23",
+      "title": "Generation of X-ray spatiotemporal vortices via nonlinear Thomson scattering – Corrigendum",
+      "authors": "Honggeng Wang, Fan Li, Kai-Hong Zhuang, Hao Peng, Baifei Shen, Yue-Yue Chen",
+      "institutions": [],
+      "journal": "High Power Laser Science and Engineering",
+      "doi": "10.1017/hpl.2026.10236",
+      "url": "https://doi.org/10.1017/hpl.2026.10236",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Spatiotemporal Optical Vortices"
+      ],
+      "glyph": "stov",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/high-power-laser-science-and-engineering.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · High Power Laser Science and Engineering"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-prj-619455-501696",
+      "date": "2026-12-23",
+      "title": "Mathieu Space-Time Wave Packets",
+      "authors": "Miguel Bandres, Vinzenz Zimmermann",
+      "institutions": [],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.619455",
+      "url": "https://doi.org/10.1364/prj.619455",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Space-Time Wave Packets",
+        "Light Bullets & X-Waves",
+        "Non-Diffracting & Accelerating Beams"
+      ],
+      "glyph": "stwp",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adfm-80423-9d81e7",
+      "date": "2026-12-23",
+      "title": "Spin Thermal Emission of Metal Metasurface: From Rashba‐Like Spin Splitting to Tailored Broadband Spin Selection",
+      "authors": "Hao Luo, Hui Xia, Xiangyu Gao, Wenming Liu, Jianjun Lai, Changhong Chen",
+      "institutions": [],
+      "journal": "Advanced Functional Materials",
+      "doi": "10.1002/adfm.80423",
+      "url": "https://doi.org/10.1002/adfm.80423",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation"
+      ],
+      "glyph": "vector",
+      "summary": "Similar to the stimulated emission of radiation, the thermal emission polarization state can also be manipulated using an arrayed metasurface; however, to generate spin thermal emission still faces challenges for the complex mechanisms, narrow bandwidth, and theoretical calculation difficulty in predicting the working wavelength. Here, upon the prediction of Rashba‐like spin‐splitting emission of arrayed rotating half‐wave plates, we further demonstrate a phase‐driven design strategy for metal metasurface of the coplanar achiral elements to realize broadband spin‐selective thermal emission. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
       "source": "crossref"
     },
     {
@@ -233,6 +447,79 @@
         "credit": "Journal cover · Journal of Optics"
       },
       "source": "crossref"
+    },
+    {
+      "id": "10-1103-gvtc-q4f3-11e0f5",
+      "date": "2026-12-22",
+      "title": "Paraexciton excitation in Cu 2 O under Laguerre-Gaussian illumination",
+      "authors": "Nguyen Que Huong, David W. Facemyer",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/gvtc-q4f3",
+      "url": "https://doi.org/10.1103/gvtc-q4f3",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Characterization & Metrology",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "In Cu2O the lowest yellow exciton, the Γ2+ paraexciton, is optically inaccessible in conventional spectroscopy because transitions to this state are forbidden in both electric-dipole and electric-quadrupole approximations. We investigate whether optical fields carrying orbital angular momentum (OAM) can overcome this restriction. A microscopic symmetry analysis identifies the gradient-assisted l=5 and direct l=6 OAM channels as the leading contributions that couple to the paraexciton, independent of the detailed radial profile of the optical field. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-37470-2ffdb9",
+      "date": "2026-12-22",
+      "title": "The decoherence cost of optical forces",
+      "authors": "Jakob Hüpfl, Stefan Rotter, Benjamin A. Stickler",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.37470",
+      "url": "https://arxiv.org/abs/2612.37470",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Wavefront Shaping & Scattering",
+        "Optical Trapping & Manipulation",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "speckle",
+      "summary": "Light scattered from mechanical objects carries away momentum as well as information about their configuration. Both of these flows are encoded in the classical scattering matrix and its configuration derivatives: the momentum flow gives rise to the optical forces described by Maxwell's stress tensor, and the information flow limits how precisely the configuration can be measured. Here we show that the same scattering matrix also fully determines the Markovian quantum dynamics of lossless particles of arbitrary size and shape under coherent illumination. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-37034-6aeb0a",
+      "date": "2026-12-22",
+      "title": "Topological Reversals in Poynting-Vector Skyrmions Driven by Spin-Orbit Interaction",
+      "authors": "Shen Xiao-Yi, Li Zhen-Ze, Chen Kun-Peng, Qin Zhan-Qi, Gong Wei, Liu Yuan, Wu Pei-jin, Feng Peng-Yi, Lin Shu-Lang, Wang Lei, Sun Hong-Bo",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.37034",
+      "url": "https://arxiv.org/abs/2612.37034",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Optical energy flow can form a rich variety of topological textures, yet switching their topological charge at will as the field evolves remains an open problem. Here we use spin-orbit interaction in a uniaxial crystal to drive complementary changes in the profiles of two counterpropagating, circularly polarized vortex Bessel beams. As a result, the Poynting-vector skyrmion number oscillates periodically between +1 and -1. Saddle-focus singularities of the energy flow connect skyrmions in distinct topological states. Between transverse planes through successive singularities, Poynting streamlines wind into torus knots whose handedness alternates with the skyrmion number. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1186-s43593-026-00152-x-eece42",
@@ -538,6 +825,85 @@
       "source": "crossref"
     },
     {
+      "id": "10-1002-lpor-72372-4c64e3",
+      "date": "2026-12-21",
+      "title": "Ellipticity‐Encrypted High‐Speed Mode‐Division Multiplexing",
+      "authors": "Zhenyu Wan, Min Yang, Bing Han, guofeng Yan, Jian Wang",
+      "institutions": [
+        "Wuhan National Laboratory for Optoelectronics",
+        "Optics Valley Laboratory",
+        "Huazhong University of Science and Technology"
+      ],
+      "journal": "Laser & Photonics Review",
+      "doi": "10.1002/lpor.72372",
+      "url": "https://doi.org/10.1002/lpor.72372",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Topological Light (Skyrmions & Knots)",
+        "Optical Communication"
+      ],
+      "glyph": "skyrmion",
+      "summary": "Mode‐division multiplexing (MDM) exploits spatial modes to increase the capacity of optical links. Most free‐space implementations, however, rely on circularly‐symmetric modes, e.g. optical vortex modes carrying orbital angular momentum (OAM), leaving other controllable geometric features of optical field underused. Introducing ellipticity can expand the available mode space, but elliptical vortex beams are not propagation‐invariant eigenmodes of free space. Their profile deformation produces a mismatch between the propagated field and a source‐plane demodulating hologram, which has impeded their use in high‐speed coherent MDM. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1103-y1mp-6gff-7081e2",
+      "date": "2026-12-21",
+      "title": "Coherent geometric phase in anomalous scattering from a single topological meta-cylinder",
+      "authors": "MengRu Jiang, Cong Wang, Yanyan Cao, Yu Chen, Yangyang Fu, Lei Gao, Yadong Xu",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/y1mp-6gff",
+      "url": "https://doi.org/10.1103/y1mp-6gff",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "In this work, we investigate the geometric phase properties in light scattering from a meta-cylinder architecture that synergistically integrates metallic cylindrical elements with metasurface-based phase modulation, thus acquiring an intrinsic topological charge that enables efficient orbital angular momentum (OAM) mode conversion under illumination of transverse magnetic polarization. Theoretical analysis and numerical simulations demonstrate that the system enables efficient anomalous scattering while inducing a continuously tunable coherent geometric phase across the 0–2π range in the scattered field that varies linearly with the rotational displacement of the structure. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-34145-feb454",
+      "date": "2026-12-21",
+      "title": "Quasi-bound rings in the continuum with photonic time crystals",
+      "authors": "Haoyu Qin, Weixuan Zhang, Lei Huang, Xiangdong Zhang",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.34145",
+      "url": "https://arxiv.org/abs/2612.34145",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Time-Varying Media & Temporal Interfaces",
+        "Vector & Polarization Fields",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "timevary",
+      "summary": "Trapping electromagnetic waves in open systems plays an important role in photonic science and applications. Bound states in the continuum (BICs) provide a powerful route towards this goal. To date,optical implementations have largely relied on elaborately engineered spatial structures, such as photonic crystals (PCs), where isolated nonradiative points in frequency bands support ultrahigh-Q resonances and polarization vortices. Recently, photonic time crystals (PTCs), whose parameters are periodically modulated in time while remaining spatially uniform, have attracted widespread attention. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
       "id": "10-1002-lpor-72360-61a340",
       "date": "2026-12-20",
       "title": "Broad‐Spectrum Spatiotemporal Optical Vortex",
@@ -672,6 +1038,67 @@
       "source": "openalex"
     },
     {
+      "id": "10-70401-lma-2026-0024-225d74",
+      "date": "2026-12-14",
+      "title": "Programmable spatiotemporal shaping for partially coherent structured wave packets",
+      "authors": "Zhao Zhang, Haihao Fan, Yaning Zhou, Weiran Li, Chaoliang Ding, Qiwen Zhan, Yangjian Cai, Xin Liu",
+      "institutions": [
+        "Collaborative Innovation Center of Light Manipulations and Applications",
+        "School of Optical-Electrical and Computer Engineering",
+        "Tianjin Key Laboratory of Quantum Optics and Intelligent Photonics"
+      ],
+      "journal": "Light Manipulation and Applications",
+      "doi": "10.70401/lma.2026.0024",
+      "url": "https://doi.org/10.70401/lma.2026.0024",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Space-Time Wave Packets",
+        "Toroidal & Topological Pulses",
+        "Wavefront Shaping & Scattering",
+        "Optical Trapping & Manipulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "toroid",
+      "summary": "Providing more coherent light with space-time coupling offers unprecedented opportunities across diverse scientific disciplines and areas of technology. However, in many applications, tailored laser beams with partial coherence in space and time are desired. Here, we demonstrate a programmable approach for simultaneously shaping the intensity and coherence distributions of spatiotemporally coupled partially coherent wave packets. By jointly engineering the fractal speckle of a dynamic scatterer and applying tailored modulation of the illumination function, we experimentally generate partially coherent laser beams with arbitrarily designed intensity and nontrivial coherence distributions. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-opticaopen-35289433-v1-5b6a90",
+      "date": "2026-12-12",
+      "title": "Dual-dimensional Multiplexing Optical Communication through Scattering Media with Generalized Perfect Optical Vortex",
+      "authors": "Jiaju Wu, Yuru Huang, Wenkai Wang, Rushi Yang, Yuhan Liu, Shengqiang Zhong, Chunyan Tao, Han Zhang, Xiantao Jiang",
+      "institutions": [],
+      "journal": "",
+      "doi": "10.1364/opticaopen.35289433.v1",
+      "url": "https://doi.org/10.1364/opticaopen.35289433.v1",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Wavefront Shaping & Scattering",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Optical vortex beams carrying orbital angular momentum (OAM) enable high-capacity optical communications via spatial mode multiplexing. To expand the spatial degrees of freedom beyond conventional OAM, we introduce a dual-dimensional multiplexing framework that establishes the engineered geometric contours of generalized perfect optical vortices (GPOVs) as an independent encoding dimension alongside topological charges. Nevertheless, propagation through strongly scattering media severely scrambles GPOV fields into random speckle patterns, making the retrieval of high-dimensional spatial information notoriously challenging. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · "
+      },
+      "source": "openalex"
+    },
+    {
       "id": "10-1103-mfzh-6ssx-d3d484",
       "date": "2026-12-01",
       "title": "Three-Dimensional Optical Knots from Intensity Caustics",
@@ -725,5 +1152,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
