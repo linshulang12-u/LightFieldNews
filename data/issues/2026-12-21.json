@@ -4,7 +4,7 @@
   "date": "2026-12-21",
   "window": [
     "2026-12-21",
-    "2026-12-24"
+    "2026-12-25"
   ],
   "articles": [
     {
@@ -76,6 +76,34 @@
       "source": "crossref"
     },
     {
+      "id": "10-1039-d6tc03022j-1fef44",
+      "date": "2027-01-01",
+      "title": "Size-Dependent Anisotropy and Dispersive Effects in Arsenic and Antimony Nanotubes: Theoretical Insights and Vortex Laser Applications",
+      "authors": "Quan Lei, Xingyuan Wang, Xiaohong Shao, Ziyu Hu",
+      "institutions": [],
+      "journal": "Journal of Materials Chemistry C",
+      "doi": "10.1039/d6tc03022j",
+      "url": "https://doi.org/10.1039/d6tc03022j",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Structured Lasers & Sources",
+        "Theory & Simulation"
+      ],
+      "glyph": "vortex",
+      "summary": "Monolayer arsenene and antimonene have attracted interest for nanoelectronic and optoelectronic applications because of their electronic and optical properties. The electronic and optical responses of arsenic and antimony nanotubes depend...",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-materials-chemistry-c.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Materials Chemistry C"
+      },
+      "source": "crossref"
+    },
+    {
       "id": "10-1515-joc-2026-0476-e2cf83",
       "date": "2026-12-24",
       "title": "Joint multichannel autoencoders for interchannel four-wave-mixing compensation in WDM optical links",
@@ -97,6 +125,114 @@
       ],
       "glyph": "skyrmion",
       "summary": "Interchannel four-wave mixing (FWM) limits wavelength-division multiplexing (WDM) transmission at elevated launch powers because mixing products carry neighboring-channel data. This study examines end-to-end learned transceivers using a multichannel FWM model derived from first-order regular perturbation of the nonlinear Schrödinger equation, retaining phase matching, degeneracy weighting, and cubic power scaling. Exact single-channel maximum likelihood (ML) detection outperforms quadrature phase-shift keying (QPSK) slicing by only 1.0–1.7×, while a conditioned single-channel autoencoder (AE) converges to QPSK without surpassing it. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-app0004766411-1f440b",
+      "date": "2026-12-24",
+      "title": "Mode-Selective Soliton Fission and Spectral Broadening in a Gas-Filled Anti-Resonant Hollow-Core Fiber via Gaussian and Bessel-Vortex Excitations",
+      "authors": "Luca Leggio, Omar de Varona",
+      "institutions": [
+        "CLPU (Spanish Center for Pulsed Lasers)",
+        "University of La Laguna",
+        "Institute for Advanced Studies in Atomic"
+      ],
+      "journal": "Applied Sciences",
+      "doi": "10.3390/app0004766411",
+      "url": "https://doi.org/10.3390/app0004766411",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "Nonlinear & Quantum Structured Light",
+        "Theory & Simulation"
+      ],
+      "glyph": "bessel",
+      "summary": "We show numerically that the spatial mode excited at the input of a gas-filled anti-resonant hollow-core fiber selects between two distinct nonlinear propagation regimes. In a seven-tube single-ring anti-resonant hollow-core fiber with a 26 µm core filled with xenon at 30 bar and pumped at 1030 nm, the balance between the anomalous waveguide dispersion and the normal gas dispersion places the pump in the normal-dispersion region of the fundamental LP01 mode (β2 ≈ +0.53 ps2/km) but in the anomalous region of the LP11 mode group (β2 ≈ −1.94 ps2/km). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-jot-93-000273-4d7146",
+      "date": "2026-12-24",
+      "title": "Synthesis of binary-phase computer-generated holograms without substrate etching for optical testing and micromachining applications",
+      "authors": "Victor P. Korolkov, Viktoriya E. Zaitseva, Dmitrij A. Belousov, Anatoly I. Malyshev, Sergei K. Golubtsov, Vladimir N. Bel’tyugov, Andrey G. Sedukhin",
+      "institutions": [
+        "Siberian Branch of the Russian Academy of Sciences",
+        "Novosibirsk State Technical University"
+      ],
+      "journal": "Journal of Optical Technology",
+      "doi": "10.1364/jot.93.000273",
+      "url": "https://doi.org/10.1364/jot.93.000273",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Theory & Simulation",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "slm",
+      "summary": "Subject of study. Binary-phase computer-generated holograms (CGHs) for optical testing and micromachining applications are studied. Aim of study. The aim of this study is to theoretically and experimentally investigate an approach for fabricating transmissive binary-phase CGHs using multilayer coatings (MLCs). Method . Electron-beam deposition of dielectric MLCs, magnetron sputtering of chromium films, thermochemical scanning laser writing, and reactive ion etching were sequentially applied to form binary-phase hologram microreliefs. Main results. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-lpor-72374-9026e5",
+      "date": "2026-12-24",
+      "title": "Triple‐Key Synergized Hierarchical Optical Anti‐Counterfeiting",
+      "authors": "Guangyao Wang, Dianrui Xu, Ke Gu, Ran Xu, Geng Chen, Hefeng Chang, Yanqing Lu, Wei Hu",
+      "institutions": [
+        "China Banknote Security Printing Technology Research Institute Co. Ltd Beijing China",
+        "Wujin‐NJU Institute of Future Technology Changzhou China"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72374",
+      "url": "https://doi.org/10.1002/lpor.72374",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Characterization & Metrology",
+        "Optical Communication"
+      ],
+      "glyph": "slm",
+      "summary": "Optical anti‐counterfeiting plays a vital role in economic order and public safeguarding, and its key lies in constructing a multidimensional protective network to realize a recognizable yet physically unclonable medium. Advanced intelligent techniques have been continuously introduced to layout light–matter interactions in order to enhance anti‐counterfeiting capabilities. Here, we propose a hierarchical optical anti‐counterfeiting strategy based on digitally programming alignment of liquid crystal polymer and physically cascading of separately photopatterned films. Distinct binary images are encoded into polarization‐dependent near‐field displays according to Malus's law. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1364-jot-93-000317-d19ddf",
+      "date": "2026-12-24",
+      "title": "Phase-based input of information into a 4F system implementing a diffractive neural network",
+      "authors": "Roman V. Skidanov, Yuriĭ V. Khanenko, Alexander E. Morozov, Alexeĭ S. Pronin, Daniil M. Sorokin, Leonid L. Doskolovich",
+      "institutions": [
+        "Samara National Research University"
+      ],
+      "journal": "Journal of Optical Technology",
+      "doi": "10.1364/jot.93.000317",
+      "url": "https://doi.org/10.1364/jot.93.000317",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Inverse Design & AI",
+        "Optical Computing"
+      ],
+      "glyph": "ai",
+      "summary": "Subject of study. The entry of an object image into a 4F system for subsequent classification using a diffractive neural network is studied. Aim of study . The aim of this study is to confirm the possibility of effectively entering information into a 4F system using electromagnetic-wave phase modulation. Method . The optical scheme and energy efficiency of the employed 4F analog photonic computing device were analyzed. The 4F system was mathematically modeled, then assembled as a compact device that was evaluated in a full-scale experiment. Main results . …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -293,6 +429,81 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1093-iti-liag022-5a82a0",
+      "date": "2026-12-23",
+      "title": "Non-Contact Multi-Parameter Measurement Method for Railway Turnouts Based on Line Structured Light and Inertial Fusion",
+      "authors": "Yixuan Shi, Qingzhou Mao, Yao Qian, Yongbo Dai, Donghua Kou, Zongming Zhang, Guangqi Wang, Cuijun Dong",
+      "institutions": [
+        "Wuhan University",
+        "Southwest Jiaotong University"
+      ],
+      "journal": "Intelligent Transportation Infrastructure",
+      "doi": "10.1093/iti/liag022",
+      "url": "https://doi.org/10.1093/iti/liag022",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Theory & Simulation",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "theory",
+      "summary": "To address the challenges of severe cross-sectional geometric variation, complex structural parameter types, low efficiency of conventional contact-based inspection, and the difficulty of continuous multi-parameter measurement in railway turnout zones, this study proposes a non-contact comprehensive turnout inspection method based on the fusion of line-structured light, an inertial measurement unit (IMU), an odometer, and machine vision. A portable non-contact turnout inspection system was developed, integrating multi-sensor collaborative perception and spatiotemporal fusion for continuous measurement of turnout geometry, structural parameters, and rail profile conditions. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-39902-475a61",
+      "date": "2026-12-23",
+      "title": "High-Efficiency Beam Arrays with Simultaneous Phase and Amplitude Control for Qubit Manipulation",
+      "authors": "Midhuna Duraisamy Suganthi, George Tomaras, Abhishek Menon, April Sheffield, Rayan Wehbe, Visal So, Roman Zhuravel, Guido Pagano",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.39902",
+      "url": "https://arxiv.org/abs/2612.39902",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Nonlinear & Quantum Structured Light",
+        "Quantum Information"
+      ],
+      "glyph": "slm",
+      "summary": "Site-selective manipulation of trapped-ion and neutral-atom arrays often requires independent control of the amplitude and phase of the optical driving field at each qubit. Existing methods for generating such complex beam arrays generally sacrifice optical efficiency or spatial resolution, impose constraints on array geometry, or require multiple optoelectronic devices. Here, we experimentally demonstrate a high-efficiency, reconfigurable optical system operating at UV wavelengths that uses a single phase-only spatial light modulator (SLM) to generate one- and two-dimensional arrays with over a thousand focused beams, each with independently programmable amplitude and phase. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-38853-084ad2",
+      "date": "2026-12-23",
+      "title": "Topology of optical skyrmion in a resonant atomic medium subject to a magnetic field",
+      "authors": "S. Ramakrishna, S. Fritzsche",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.38853",
+      "url": "https://arxiv.org/abs/2612.38853",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Topological Light (Skyrmions & Knots)",
+        "Optical Communication"
+      ],
+      "glyph": "skyrmion",
+      "summary": "Structured light fields with non-uniform polarization texture which wrap the Poincaré sphere an integer number of times are known as optical skyrmions. Their topological invariant, the skyrmion number, is shown to be robust against perturbations as it propagates through complex media. In this letter, we explore this idea in the context of a resonant atomic medium in the presence of a magnetic field. Our results indicate that the magnetic field inclination angle controls whether skyrmion topology survives. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1364-josaa-613690-c4f689",
@@ -520,6 +731,30 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-1103-b51z-2nyf-7efd8a",
+      "date": "2026-12-22",
+      "title": "Optical edge dislocation eliminated via phase correction",
+      "authors": "M. Vasnetsov, Yu. Nastishin, O. Kurochkin, P. Zelenov, Ivan I. Yakovkin, M. Ledney, V. Nazarenko",
+      "institutions": [],
+      "journal": "Physical Review A",
+      "doi": "10.1103/b51z-2nyf",
+      "url": "https://doi.org/10.1103/b51z-2nyf",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "SLM, DMD & Holography",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Formation of optical singularities and their transformation under phase correction are investigated in a laser beam transmitted through a nematic liquid crystal θ-cell. Due to the competing circular and unidirectional surface alignments at the opposite substrates, the θ-cell hosts two types of topological defects in the nematic director field: a boojum in the center of circular rubbing and superimposed on it a line disclination resulting from the coexistence of the director twists of opposite handedness. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1186-s43593-026-00152-x-eece42",
@@ -1149,8 +1384,142 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-jqsrt-2026-110256-b07e9c",
+      "date": "2026-12-01",
+      "title": "Finite series expressions of the beam shape coefficients for off-axis located Laguerre-Gaussian beam",
+      "authors": "Yuqing Huang, YangYang, Jianqi Shen",
+      "institutions": [],
+      "journal": "Journal of Quantitative Spectroscopy and Radiative Transfer",
+      "doi": "10.1016/j.jqsrt.2026.110256",
+      "url": "https://doi.org/10.1016/j.jqsrt.2026.110256",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-physleta-2026-132491-ef021a",
+      "date": "2026-12-01",
+      "title": "Twist-controlled spatial restructuring of circular Airy beams in non-Hermitian Moiré lattices",
+      "authors": "Kexuan Shen, Xinyu He, Xiaofei Han, Yubin Mao, Zhongsheng Man, Chidao Chen, Liping Zhang",
+      "institutions": [],
+      "journal": "Physics Letters A",
+      "doi": "10.1016/j.physleta.2026.132491",
+      "url": "https://doi.org/10.1016/j.physleta.2026.132491",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams"
+      ],
+      "glyph": "bessel",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1109-embc60369-2026-11837568-669559",
+      "date": "2026-07-01",
+      "title": "A Feasibility Study of Non-Contact Forced Vital Capacity Testing based on Structured Light Imaging",
+      "authors": "Liu Z, Huang D, Xia M, Liao G, Wang W",
+      "institutions": [],
+      "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+      "doi": "10.1109/embc60369.2026.11837568",
+      "url": "https://doi.org/10.1109/embc60369.2026.11837568",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Wavefront Shaping & Scattering",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "speckle",
+      "summary": "Regular pulmonary function testing is crucial for the early screening and diagnosis of chronic lung diseases. However, traditional spirometers are bulky and costly, precluding ubiquitous application and driving the need for novel portable non-contact pulmonary function testing devices. Structured light imaging outperforms conventional optical cameras with two key advantages: binocular vision-based depth acquisition and active speckle projection for enhanced motion analysis and texture representation. This study investigates the feasibility of using structured light imaging for non-contact forced vital capacity (FVC) testing. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1109-embc60369-2026-11837670-0ac473",
+      "date": "2026-07-01",
+      "title": "Structured-Light Perfusion Imaging-Based Liveness Detection for Elderly Care",
+      "authors": "Wang X, Wang Q, Li X, Wang Y, Zhang H, Ge Y, Shan C, Wang W",
+      "institutions": [],
+      "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+      "doi": "10.1109/embc60369.2026.11837670",
+      "url": "https://doi.org/10.1109/embc60369.2026.11837670",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Microscopy & Imaging"
+      ],
+      "glyph": "beam",
+      "summary": "Contactless monitoring in nursing homes requires stable living-skin region of interest (ROI) detection for continuous physiological measurement. To support privacy-aware deployment, structured-light imaging is an attractive option because it provides perfusion-related signals while suppressing identity-revealing facial semantics. However, the reduced facial semantics in structured-light images make it difficult to maintain stable living-skin ROI localization over time. To address this challenge, we propose a depth-constrained structured-light perfusion framework that fuses depth and perfusion cues for continuous living-skin localization. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1109-embc60369-2026-11836665-9e0626",
+      "date": "2026-07-01",
+      "title": "Structured-Light Seismocardiography for Aortic Valve Opening Detection",
+      "authors": "Liu L, Mo H, Zhang X, Shan C, Wang W",
+      "institutions": [],
+      "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+      "doi": "10.1109/embc60369.2026.11836665",
+      "url": "https://doi.org/10.1109/embc60369.2026.11836665",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Wavefront Shaping & Scattering",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "speckle",
+      "summary": "Accurate monitoring of cardiac mechanical events is critical for magnetic resonance imaging (MRI) gating and triggering. Recently, non-contact laser seismocardiography (Laser-SCG) based on defocused speckle imaging has emerged, but its signal quality extracted from laser speckles heavily depends on the manual selection of laser target points, limiting its automation. In contrast, spatially-redundant speckle dots projected by the structured-light offer the potential for automatic spatial registration of the SCG signal. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1109-embc60369-2026-11836765-f3709d",
+      "date": "2026-07-01",
+      "title": "Structured Light Imaging-Based Hand Perfusion Index Measurement",
+      "authors": "Li Y, Liao C, Liao G, Liu L, Wang W",
+      "institutions": [],
+      "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+      "doi": "10.1109/embc60369.2026.11836765",
+      "url": "https://doi.org/10.1109/embc60369.2026.11836765",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Microscopy & Imaging"
+      ],
+      "glyph": "beam",
+      "summary": "Peripheral blood perfusion is a critical physiological indicator for evaluating tissue oxygenation and systemic circulatory function. Remote photoplethysmography (rPPG) has emerged as a promising alternative to conventional contactbased PPG, which can induce discomfort and skin irritation during long-term monitoring. This study proposes an innovative non-contact and quantitative perfusion index (PI) monitoring approach based on near-infrared structured light (SL) imaging. Unlike traditional RGB imaging, SL technology captures subtle physiological fluctuations from sub-surface tissue scattering and absorption via actively projected laser dot matrices. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
     }
   ],
   "removed": [],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }
