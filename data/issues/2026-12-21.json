@@ -4,9 +4,31 @@
   "date": "2026-12-21",
   "window": [
     "2026-12-21",
-    "2026-12-25"
+    "2026-12-26"
   ],
   "articles": [
+    {
+      "id": "10-1016-j-optlastec-2026-117563-9ae618",
+      "date": "2027-06-01",
+      "title": "Metasurface-integrated GaN PCSEL architecture for blue vortex-beam generation",
+      "authors": "Taixiang Huang, Jiahao Si, Dongxu Xin, Wei Su, Zijia Li, Jingxuan Chen, Mingjin Wang, Wanhua Zheng",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117563",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117563",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics"
+      ],
+      "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
     {
       "id": "10-1016-j-chbr-2026-101557-4aebea",
       "date": "2027-03-01",
@@ -238,6 +260,31 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-40357-9c6c69",
+      "date": "2026-12-24",
+      "title": "Quantum squeezing skyrmions",
+      "authors": "Zijian Lyu, Jingze Li, Yunquan Liu",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.40357",
+      "url": "https://arxiv.org/abs/2612.40357",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Topological Light (Skyrmions & Knots)",
+        "Optical Communication"
+      ],
+      "glyph": "skyrmion",
+      "summary": "Skyrmions encode the spatial winding of a vector field into an integer topological charge. Optical skyrmions have been realized predominantly in classical field observables and, more recently, in discrete-variable quantum photonic states. Embedding topology in quantum states offers a route to global quantum observables resilient to local perturbations. Extending this concept to continuous-variable quantum fields would bring topological encoding to bright multimode quantum light, a versatile resource for quantum sensing, imaging and communication. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-55766-sujst14105-8968d3",
@@ -504,6 +551,114 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-38747-95a762",
+      "date": "2026-12-23",
+      "title": "Quantum Printing and Erasure: Structured-Light Manipulation of Skyrmions",
+      "authors": "Xiang Li, Avinash Pathapati, Yuefei Liu, Alexander V. Balatsky",
+      "institutions": [
+        "Nordic Institute for Theoretical Physics",
+        "University of Connecticut",
+        "Stockholm University"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.38747",
+      "url": "https://doi.org/10.48550/arxiv.2612.38747",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Topological Light (Skyrmions & Knots)",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "skyrmion",
+      "summary": "Light-matter interaction imprints optical spin (SAM) and orbital angular momentum (OAM) onto the magnetic order, nucleating skyrmions even in the absence of chiral interactions. This process exemplifies quantum printing, a general framework in which coherent optical information is imprinted into matter. We show that this process is fully reversible. Reversing the optical SAM completely erases the imprinted textures and restores the initial ordered state, a mechanism we term quantum erasure. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-prj-612232-6d7a25",
+      "date": "2026-12-23",
+      "title": "Single-shot identification and localization of standard, higher-order, and hybrid-order Poincaré-sphere beam states",
+      "authors": "Jun Xie, Zhengyu Li, Yi Yang, Jinyu Wang, 袁欣怡, Shujun Zheng, Shenghui Ke, Xuelin Wang, 谭小地",
+      "institutions": [
+        "Fujian Normal University"
+      ],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.612232",
+      "url": "https://doi.org/10.1364/prj.612232",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Characterization & Metrology",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Polarization states of spatially homogeneous beams can be represented on the standard Poincaré sphere, whereas vector vortex beams are described by higher-order or hybrid-order Poincaré spheres. Complete characterization of these states requires determination of the spherical coordinates and, for vector vortex beams, the orbital angular momentum (OAM) orders carried by the two circular polarization components. Existing schemes often require separate polarization and mode analyses, making single-shot measurement across different Poincaré-sphere classes difficult. Here, we propose a single-shot Poincaré-sphere beam-state holographic detector (SS-PBHD) based on polarization holography. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1364-prj-613154-efb4a7",
+      "date": "2026-12-23",
+      "title": "Differentiable inverse design of Bessel-like beams with tunable focal depth and uniform on-axis intensity",
+      "authors": "Zhai Zhongsheng, Yunsong Zhang, Luo Zhang, Zhi Xiong, Qinghua Lv",
+      "institutions": [
+        "Hubei University of Technology"
+      ],
+      "journal": "Photonics Research",
+      "doi": "10.1364/prj.613154",
+      "url": "https://doi.org/10.1364/prj.613154",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "Inverse Design & AI"
+      ],
+      "glyph": "bessel",
+      "summary": "Bessel-like beams with tunable focal depth and uniform on-axis intensity are important for precision laser processing, where workpieces of different thicknesses require consistent energy deposition throughout their processing depths. We formulate finite-range axial shaping as a differentiable inverse-design problem and develop reference-phase-guided B-spline inverse design (RPG-BID). An axicon reference sets the range, B-splines redistribute intensity, and a Hankel-form Fresnel model provides analytic gradients for the limited-memory Broyden–Fletcher–Goldfarb–Shanno algorithm with bound constraints (L-BFGS-B). Measured axial deviations update the target for warm-start re-optimization. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1080-10826084-2026-2783284-b4e4a9",
+      "date": "2026-12-23",
+      "title": "Cultural Stress and Trajectories of Alcohol Misuse Among Adults Displaced by Hurricane Maria: A Six-Wave Longitudinal Study",
+      "authors": "Priscilla Koomson, Christopher P. Salas-Wright, Mildred M. Maldonado-Molina, Melissa M. Bates, Pablo Montero-Zamora, Maria Pineros-Leano, José Rodríguez, Seth J. Schwartz",
+      "institutions": [
+        "University of Texas at Austin",
+        "Boston College",
+        "University of Florida"
+      ],
+      "journal": "Substance Use &amp; Misuse",
+      "doi": "10.1080/10826084.2026.2783284",
+      "url": "https://doi.org/10.1080/10826084.2026.2783284",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Light Bullets & X-Waves"
+      ],
+      "glyph": "bullet",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     },
     {
       "id": "10-1364-josaa-613690-c4f689",
@@ -1430,6 +1585,33 @@
       "source": "crossref"
     },
     {
+      "id": "10-1364-ol-619271-ce8a6a",
+      "date": "2026-11-30",
+      "title": "Nanoscale plasma mapping via laser wave turning measurement",
+      "authors": "Hassan M, Giust R, Meyer R, Courvoisier F",
+      "institutions": [
+        "Université Marie et Louis Pasteur"
+      ],
+      "journal": "Optics letters",
+      "doi": "10.1364/ol.619271",
+      "url": "https://doi.org/10.1364/ol.619271",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "bessel",
+      "summary": "In ultrafast laser processing of dielectrics, plasma formation governs how laser energy is deposited within the material. However, accurately quantifying plasma density distribution remains challenging, particularly in the case of the narrow filaments formed by Bessel beams, which often have diameters close to or below the wavelength. Here, we develop an efficient approach to map the laser-induced plasma contour by imaging Bessel beam lobes. By numerically solving Maxwell's equations, we show that the plasma contour at the wave turning density corresponds to the lobe shift. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
       "id": "10-1109-embc60369-2026-11837568-669559",
       "date": "2026-07-01",
       "title": "A Feasibility Study of Non-Contact Forced Vital Capacity Testing based on Structured Light Imaging",
@@ -1521,5 +1703,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
