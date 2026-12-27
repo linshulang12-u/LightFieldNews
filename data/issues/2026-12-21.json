@@ -4,7 +4,7 @@
   "date": "2026-12-21",
   "window": [
     "2026-12-21",
-    "2026-12-26"
+    "2026-12-27"
   ],
   "articles": [
     {
@@ -22,6 +22,29 @@
         "Metasurfaces & Flat Optics"
       ],
       "glyph": "meta",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117614-800f5f",
+      "date": "2027-06-01",
+      "title": "Direct generation of 639 nm continuous-wave and passively Q-switched vortex lasers using a spot-defect mirror",
+      "authors": "Lei Zhang, Yuqian Zu, Chun Li, Zhaoqi He, Fanhua Chen, Rui Sun, Yongjing Wu, Minzhe Liu, Ruizhan Zhai, Zhongqing Jia, Ze Zhang, Qi Yang",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117614",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117614",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Structured Lasers & Sources"
+      ],
+      "glyph": "vortex",
       "summary": "",
       "why": "",
       "pick": false,
@@ -123,6 +146,88 @@
         "kind": "cover",
         "credit": "Journal cover · Journal of Materials Chemistry C"
       },
+      "source": "crossref"
+    },
+    {
+      "id": "10-1021-acsphyschemau-6c00177-200074",
+      "date": "2026-12-26",
+      "title": "Optical Spin Modulation in Photocharged Perovskite Quantum Dots: Population Depletion Versus Transient Optical Perturbation",
+      "authors": "Lin Cheng, Xiaoyang Li, Rongrong Hu, Tianqing Jia, Zhenrong Sun, Donghai Feng",
+      "institutions": [
+        "Wuhan Textile University",
+        "East China Normal University",
+        "Shanghai Institute of Technology"
+      ],
+      "journal": "ACS Physical Chemistry Au",
+      "doi": "10.1021/acsphyschemau.6c00177",
+      "url": "https://doi.org/10.1021/acsphyschemau.6c00177",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Strong-Field & Ultrafast"
+      ],
+      "glyph": "beam",
+      "summary": "All-inorganic perovskite quantum dots (QDs) provide a promising platform for studying and manipulating spin dynamics, owing to their strong spin−orbit coupling and pronounced photoinduced charge-state effects. However, the mechanisms underlying optical modulation of spin coherence under different excitation conditions remain insufficiently understood. Here, we investigate the all-optical modulation of hole spin coherence in photocharged CsPbCl3 and CsPb(Cl,Br)3 QDs at room temperature by introducing an additional control pulse between the pump and probe pulses. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-63313-ajet-9087-3aac07",
+      "date": "2026-12-25",
+      "title": "Active Intensity Control of Terahertz Plasmonic Vortices Using Graphene-Integrated Metasurfaces",
+      "authors": "Yifan Tang, Quan Li",
+      "institutions": [
+        "Tianjin University of Technology and Education"
+      ],
+      "journal": "Academic Journal of Emerging Technologies",
+      "doi": "10.63313/ajet.9087",
+      "url": "https://doi.org/10.63313/ajet.9087",
+      "oa": true,
+      "license": "CC BY-SA",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Surface plasmon (SP) vortices, characterized by helical phase distributions and carrying orbital angular momentum, have attracted considerable attention owing to their potential applications in on-chip information processing, optical multiplexing, and particle manipulation. In this work, we propose a graphene-integrated metasurface comprising a circular array of equally spaced pairs of coupled bar-shaped and split-ring slits. The split-ring slits are positioned on the inner side of the annular array, with graphene patches bridging their base slits. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1002-smtd-71317-b8d50f",
+      "date": "2026-12-25",
+      "title": "An Imaging‐Based Metasurface Test Strip With Gradient Nanostructures for Label‐Free Biosensing",
+      "authors": "Hongtao Feng, Zhuofei Gan, Siyi Min, Zhao Sun, Chuying Sun, Shunchang Gao, Yan Chen, Wen‐Di Li",
+      "institutions": [
+        "Department of Mechanical Engineering The University of Hong Kong Pokfulam Hong Kong China",
+        "Shenzhen Institutes of Advanced Technology Chinese Academy of Sciences Shenzhen China"
+      ],
+      "journal": "Small Methods",
+      "doi": "10.1002/smtd.71317",
+      "url": "https://doi.org/10.1002/smtd.71317",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "meta",
+      "summary": "Plasmonic metasurfaces have emerged as powerful tools for label‐free biosensing, yet improving their accessibility requires eliminating bulky spectral interrogation systems while maintaining high sensitivity. In this work, we present an imaging‐based metasurface test strip (IMTS) with a linear nanostructure gradient capable of converting minute spectral shifts into macroscopic spatial variations. We combine double‐exposure interference lithography to define the nanopillar diameter gradient with nanoimprint lithography for high‐throughput pattern replication. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
       "source": "crossref"
     },
     {
@@ -285,6 +390,34 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-1364-oe-623877-2a3da2",
+      "date": "2026-12-24",
+      "title": "Twist phase-induced suppression of small-scale self-focusing",
+      "authors": "Wenhao Liu, Leixin Liu, Changsheng Wang, Lin Liu, Haiyun Wang, Yangjian Cai, Xiaofeng Peng",
+      "institutions": [
+        "Shandong Normal University",
+        "Soochow University",
+        "Suzhou University of Science and Technology"
+      ],
+      "journal": "Optics Express",
+      "doi": "10.1364/oe.623877",
+      "url": "https://doi.org/10.1364/oe.623877",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Coherence & Partially Coherent Fields",
+        "Theory & Simulation"
+      ],
+      "glyph": "vector",
+      "summary": "Small-scale self-focusing can degrade beam quality and limit the performance of high-power laser systems. Here, we numerically investigate the suppression of small-scale self-focusing by the twist phase in partially coherent beams propagating through Kerr media. The random complex screen method is combined with the split-step Fourier method to simulate beam propagation in Kerr media. The results show that introducing the twist phase can further suppress small-scale self-focusing compared with untwisted Gaussian Schell-model beams at the same spatial coherence width. The influence of spatial coherence and twist strength on this suppression is also examined. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-55766-sujst14105-8968d3",
@@ -1703,5 +1836,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }
