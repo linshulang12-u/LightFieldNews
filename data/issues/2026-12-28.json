@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-28",
+  "number": 9,
+  "date": "2026-12-28",
+  "window": [
+    "2026-12-28",
+    "2026-12-28"
+  ],
+  "articles": [
+    {
+      "id": "10-1016-j-optlaseng-2026-110347-cc24bf",
+      "date": "2027-04-01",
+      "title": "Differential detection and shared-rearrangeable multi-task diffractive neural network",
+      "authors": "Cheng Zhang, Yuji Hu, Tianyu Zhang, Shirui Zhao, Chuan Shen, Sui Wei",
+      "institutions": [],
+      "journal": "Optics and Lasers in Engineering",
+      "doi": "10.1016/j.optlaseng.2026.110347",
+      "url": "https://doi.org/10.1016/j.optlaseng.2026.110347",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Inverse Design & AI"
+      ],
+      "glyph": "ai",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-22214-ijraset-2026-86370-1f1df8",
+      "date": "2026-12-31",
+      "title": "Double Slit Interferometry Optical Principles Phase Analysis Experimental Techniques and Precision Measurement Applications",
+      "authors": "Muhammad Arif Bin Jalil, Abubakar Sahabi",
+      "institutions": [],
+      "journal": "International Journal for Research in Applied Science and Engineering Technology",
+      "doi": "10.22214/ijraset.2026.86370",
+      "url": "https://doi.org/10.22214/ijraset.2026.86370",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Adaptive Optics & Aberrations",
+        "Characterization & Metrology",
+        "Sensing & Metrology"
+      ],
+      "glyph": "slm",
+      "summary": "The double-slit interferometer is one of the fundamental configurations in optical science, providing a practical method for investigating the wave properties of light and performing phase-sensitive measurements. Its operation involves the division of an incident optical wavefront into two spatially separated components, followed by their propagation and recombination to produce an interference pattern. The resulting fringe distribution contains information about the coherence, phase difference, optical path variation and spatial characteristics of the incident radiation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-oe-65-12-128106-2dc463",
+      "date": "2026-12-27",
+      "title": "Deep-learning-based reconstruction coupled with reinforcement learning for adaptive optics in LEO optical links",
+      "authors": "Jonathan Dray, Morgan Gray, Baptiste Sinquin, Jalo Nousiainen, Benoît Neichel",
+      "institutions": [],
+      "journal": "Optical Engineering",
+      "doi": "10.1117/1.oe.65.12.128106",
+      "url": "https://doi.org/10.1117/1.oe.65.12.128106",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Adaptive Optics & Aberrations",
+        "Inverse Design & AI",
+        "Optical Computing"
+      ],
+      "glyph": "skyrmion",
+      "summary": "Optical links between ground stations and low-earth-orbit (LEO) satellites at low elevation combine strong scintillation with fast turbulence dynamics induced by satellite tracking. These effects degrade the measurements of the Shack–Hartmann wavefront sensor (SHWFS) and limit conventional adaptive-optics (AO) control. This work addresses the problem by jointly using learned spatial reconstruction and learned temporal prediction. A convolutional neural network (CNN) estimates the wavefront from the raw SHWFS image and provides a denoised state to policy optimization for adaptive optics (PO4AO), a predictive controller trained by model-based reinforcement learning. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-jnp-20-046004-5de117",
+      "date": "2026-12-27",
+      "title": "Optical logic gates with ultrahigh contrast ratios enabled by actively addressed exceptional points in Dirac semimetal metasurfaces",
+      "authors": "Yong Tuo, Yuegang Chen",
+      "institutions": [
+        "Guizhou University"
+      ],
+      "journal": "Journal of Nanophotonics",
+      "doi": "10.1117/1.jnp.20.046004",
+      "url": "https://doi.org/10.1117/1.jnp.20.046004",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Characterization & Metrology",
+        "Optical Computing"
+      ],
+      "glyph": "vector",
+      "summary": "Exceptional Points (EPs) are spectral singularities where both eigenvalues and eigenvectors are degenerate in non-Hermitian systems. In metasurfaces, the realization of EPs generally relies on careful control of structural parameters to balance modal coupling and losses. Here, we propose an actively addressable EP metasurface based on the tunable terahertz permittivity of Dirac semimetals (DS). The metasurface consists of periodically arranged Dirac semimetal and gold (Au) strips, in which two orthogonal resonant modes are coupled through near-field interaction. In the designed structure, active addressing of the EP was achieved by dynamically adjusting the Fermi level of the DS. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-ap-9-2-026005-d91de9",
+      "date": "2026-12-27",
+      "title": "Dispersion-engineered vectorial meta-holography via full-Stokes optimization",
+      "authors": "Kai Pan, Sheng Liu, Dandan Wen",
+      "institutions": [
+        "Northwestern Polytechnical University"
+      ],
+      "journal": "Advanced Photonics",
+      "doi": "10.1117/1.ap.9.2.026005",
+      "url": "https://doi.org/10.1117/1.ap.9.2.026005",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Metasurfaces & Flat Optics",
+        "Inverse Design & AI",
+        "Optical Communication"
+      ],
+      "glyph": "vector",
+      "summary": "Incorporating spatially programmable polarization into wavelength-multiplexed meta-holography is essential for extending optical information encoding from scalar image reconstruction to vectorial light-field control. However, existing wavelength–polarization multiplexed inverse-design approaches predominantly optimize reconstructed intensity distributions, allowing different channels to address distinct images while providing no direct constraint on the local polarization states. We develop a dispersion-engineered metasurface platform for multiwavelength full-polarization vectorial holography based on differentiable full-Stokes optimization. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117528-2ac73b",
+      "date": "2026-12-26",
+      "title": "Talbot self-imaging in azimuthal periodic systems generated by Zernike polynomials",
+      "authors": "A. García-Ortiz, Alfonso Padilla Vivanco, Ulises Ruíz, Carina Toxqui‐Quitl, Francisco Misael Muñoz Pérez, Juan Antonio Monsoriu",
+      "institutions": [
+        "Universidad Politécnica de Tulancingo",
+        "National Institute of Astrophysics, Optics and Electronics",
+        "Universitat Politècnica de València"
+      ],
+      "journal": "Optics & Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117528",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117528",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Non-Diffracting & Accelerating Beams",
+        "SLM, DMD & Holography",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "bessel",
+      "summary": "This work presents a theoretical, numerical, and experimental study of the Talbot self-imaging effect in fields with azimuthal periodicity generated by Zernike modes. Although Zernike polynomials are commonly used to represent and correct optical aberrations primarily employing low-order modes this work exploits their mathematical structure for a different application: designing a broad family of periodic structures for the Talbot effect. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1093-tse-tdag092-79ce7d",
+      "date": "2026-12-24",
+      "title": "Continuous rail geometry reconstruction and wheel-rail contact evaluation based on mobile point cloud measurement",
+      "authors": "Yixuan Shi, Qingzhou Mao, Qunsheng Wang, Wei Hu, Zongming Zhang, Cuijun Dong",
+      "institutions": [
+        "Wuhan University",
+        "Southwest Jiaotong University"
+      ],
+      "journal": "Transportation Safety and Environment",
+      "doi": "10.1093/tse/tdag092",
+      "url": "https://doi.org/10.1093/tse/tdag092",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Theory & Simulation",
+        "Sensing & Metrology"
+      ],
+      "glyph": "theory",
+      "summary": "Accurate rail profile geometry is essential for evaluating track condition and wheel-rail interaction, yet conventional methods based on contact or discrete measurements cannot efficiently characterize continuous in-service rail geometry. This study proposes a mobile structured-light point-cloud based framework that integrates continuous rail geometry reconstruction with measured-profile driven wheel-rail contact evaluation. A mobile measurement system combining line-structured light sensors, GNSS, an IMU, and an odometer encoder was developed to acquire high-density rail point clouds. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    },
+    {
+      "id": "10-1016-j-rineng-2026-114980-500bfa",
+      "date": "2026-12-01",
+      "title": "Lattice Boltzmann Method Study About Shear-Layer Reattachment, Mediated Shedding and Hybrid Vortex Modes behind Tandem Square Cylinders in Pulsating Flow",
+      "authors": "Muhammad Ghayoor, Waqas Sarwar Abbasi, Muhammad Bilal Riaz, S. Bilal",
+      "institutions": [],
+      "journal": "Results in Engineering",
+      "doi": "10.1016/j.rineng.2026.114980",
+      "url": "https://doi.org/10.1016/j.rineng.2026.114980",
+      "oa": true,
+      "license": "CC BY-NC-ND 4.0",
+      "categories": [
+        "Vortex & OAM Beams"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-compositesa-2026-110571-abcfe5",
+      "date": "2026-12-01",
+      "title": "Cold cracking suppression in laser powder bed fusion of brittle titanium matrix composites via ring-spot beam shaping",
+      "authors": "Bochao Li, Haiyang Fan, Jianhang Yao, Zhe Xin, Shuai Li, Shoufeng Yang",
+      "institutions": [],
+      "journal": "Composites Part A: Applied Science and Manufacturing",
+      "doi": "10.1016/j.compositesa.2026.110571",
+      "url": "https://doi.org/10.1016/j.compositesa.2026.110571",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0354623-731783",
+      "date": "2026-11-30",
+      "title": "High-power and high-order 2D Hermite–Gaussian laser mode generation: Mechanism and suppression of thermal mode degradation",
+      "authors": "Da Chen, Chunxiang Zhang, George Y. Chen, Rui Ma, Zhijia Hu, Dianyuan Fan, Shixiang Xu, Jun Liu",
+      "institutions": [
+        "Shenzhen University",
+        "Shenzhen Technology University",
+        "Anhui University"
+      ],
+      "journal": "Applied Physics Letters",
+      "doi": "10.1063/5.0354623",
+      "url": "https://doi.org/10.1063/5.0354623",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Structured Lasers & Sources",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "laser",
+      "summary": "High-power, high-order, two-dimensional (2D) Hermite–Gaussian (HG) modes are of interest for structured-light applications such as multidimensional spatial optical communication and high-dimensional optical information encoding. However, their high-quality intracavity generation, in terms of output power and mode order, remains severely constrained by thermally induced mode degradation, in which thermal loading inside the gain medium can trigger the intensity-morphology transition termed dimensional collapse. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
+    }
+  ],
+  "removed": [],
+  "updated": "2026-12-28"
+}
