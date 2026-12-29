@@ -4,7 +4,7 @@
   "date": "2026-12-28",
   "window": [
     "2026-12-28",
-    "2026-12-28"
+    "2026-12-29"
   ],
   "articles": [
     {
@@ -30,6 +30,31 @@
       "source": "crossref"
     },
     {
+      "id": "10-12989-eas-2027-32-1-03-e4e58b",
+      "date": "2027-01-25",
+      "title": "Identification method for near-fault pulse-like ground motions based on adaptive variational mode decomposition",
+      "authors": "Zhen Liu",
+      "institutions": [
+        "School of Management Science and Engineering"
+      ],
+      "journal": "Earthquakes and Structures",
+      "doi": "10.12989/eas.2027.32.1.03",
+      "url": "https://doi.org/10.12989/eas.2027.32.1.03",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Mode Multiplexing & Fibers",
+        "Theory & Simulation"
+      ],
+      "glyph": "modes",
+      "summary": "Near-fault pulse-like ground motions, characterized by strong velocity pulses, long-period components, and pronounced directivity effects, can significantly amplify the nonlinear response of long-period structures. The classical Baker method extracts velocity pulses using wavelet decomposition; however, its identification results are sensitive to the selection of the mother wavelet and scale parameters. To improve identification stability, this study introduces an Adaptive Variational Mode Decomposition (AVMD) approach, which enables stable extraction of dominant low-frequency pulse components without requiring predefined wavelet bases. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-22214-ijraset-2026-86370-1f1df8",
       "date": "2026-12-31",
       "title": "Double Slit Interferometry Optical Principles Phase Analysis Experimental Techniques and Precision Measurement Applications",
@@ -48,6 +73,31 @@
       ],
       "glyph": "slm",
       "summary": "The double-slit interferometer is one of the fundamental configurations in optical science, providing a practical method for investigating the wave properties of light and performing phase-sensitive measurements. Its operation involves the division of an incident optical wavefront into two spatially separated components, followed by their propagation and recombination to produce an interference pattern. The resulting fringe distribution contains information about the coherence, phase difference, optical path variation and spatial characteristics of the incident radiation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-adpr-70327-9c547b",
+      "date": "2026-12-28",
+      "title": "Reconfigurable Lateral Phase Coexistence of GST by Selective Ion Beam Doping for Active Optical Devices",
+      "authors": "Martin Hafermann, Robin Schock, Jacob Grandmontagne, Carsten Ronning",
+      "institutions": [
+        "Institute of Solid State Physics Friedrich Schiller University Jena Jena Germany"
+      ],
+      "journal": "Advanced Photonics Research",
+      "doi": "10.1002/adpr.70327",
+      "url": "https://doi.org/10.1002/adpr.70327",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "meta",
+      "summary": "Phase‐change materials offer unique opportunities for reconfigurable photonic devices due to their pronounced optical contrast between amorphous and crystalline phases. Here, we demonstrate spatially selective ion‐beam doping as a versatile approach to locally control the crystallization of Ge 2 Sb 2 Te 5 (GST) thin films. Group V implantation reveals competing effects of ion‐induced lattice damage, which promotes crystallization at low concentrations, and impurity incorporation, which stabilizes the amorphous phase at higher concentrations. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -136,6 +186,35 @@
       "source": "crossref"
     },
     {
+      "id": "10-1002-nap2-70427-3077f7",
+      "date": "2026-12-27",
+      "title": "Multifunctional Photonic Crystal Slabs via Momentum-Domain Polarization and Dispersion Engineering",
+      "authors": "Hu D, Zhu W, Huang Z, Li Z, Xia L, Zheng G",
+      "institutions": [
+        "Electronic Information School Wuhan University Wuhan China",
+        "Yangtze Normal University Chongqing China",
+        "Peng Cheng Laboratory Shenzhen China"
+      ],
+      "journal": "Nanophotonics (Berlin, Germany)",
+      "doi": "10.1002/nap2.70427",
+      "url": "https://doi.org/10.1002/nap2.70427",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Vector & Polarization Fields",
+        "Theory & Simulation",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "vortex",
+      "summary": "Photonic crystal (PhC) slabs supporting bound states in the continuum (BICs) exhibit non-trivial momentum-domain responses, enabling diverse optical functionalities such as optical vortex generation, spin-locked lasing, space compression, and optical analog computing. However, previous studies have mainly focused on engineering a single momentum-domain degree of freedom, thereby underutilizing the multidimensional manipulation capability of PhC slabs. Here, we propose that different dimensions in the momentum domain of PhC slabs can be independently exploited to realize distinct functionalities with a single device. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
       "id": "10-1016-j-optlastec-2026-117528-2ac73b",
       "date": "2026-12-26",
       "title": "Talbot self-imaging in azimuthal periodic systems generated by Zernike polynomials",
@@ -163,6 +242,32 @@
       "feature": false,
       "fig": null,
       "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-42544-422a8d",
+      "date": "2026-12-26",
+      "title": "Dual curvilinear optical vortex beams with customized phase profiles",
+      "authors": "Wang Ruijin, Zhou Peng, Cheng Danping, Song Yida, Tang Xionggui",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.42544",
+      "url": "https://arxiv.org/abs/2612.42544",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "SLM, DMD & Holography",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Conventional optical vortex beams are primarily suited to the manipulation of high-refractive-index particles, since their gradient force drives particles toward intensity maxima. For low-refractive-index (LRI) particles, however, this force is reversed, and the bright ring becomes a repulsive barrier rather than a trapping potential. Here, we propose and experimentally demonstrate dual curvilinear optical vortex beams with customized phase profiles for LRI particle manipulation. Two bright curves with tunable separation enclose an arbitrarily shaped dark channel, while the phase along each orbit is independently engineered. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1093-tse-tdag092-79ce7d",
@@ -261,8 +366,35 @@
       "feature": false,
       "fig": null,
       "source": "openalex"
+    },
+    {
+      "id": "10-12989-sss-2026-38-3-03-60f08c",
+      "date": "2026-09-01",
+      "title": "Accurate structural time-varying frequency estimation by employing data-driven adaptive variational nonlinear chirp mode decomposition approach",
+      "authors": "Ping-Ping Yuan, Chen Yang, Zhou-Jie Zhao, Guo-Bao Zhou, Wei-Xin Ren, Ning Xu",
+      "institutions": [
+        "School of Civil Engineering and Architecture",
+        "College of Civil and Transportation Engineering",
+        "China MCC20 Group Corp. Ltd"
+      ],
+      "journal": "Smart Structures and Systems",
+      "doi": "10.12989/sss.2026.38.3.03",
+      "url": "https://doi.org/10.12989/sss.2026.38.3.03",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Mode Multiplexing & Fibers",
+        "Theory & Simulation"
+      ],
+      "glyph": "modes",
+      "summary": "To address the inherent limitations of variational nonlinear chirp mode decomposition (VNCMD), specifically its dependency on preset modal numbers and initial instantaneous frequencies (IFs) as well as its sensitivity to noise, this paper proposes a novel data-driven adaptive variational nonlinear chirp mode decomposition (DDAVNCMD) method. Unlike existing approaches that require manual parameter specification, the DDAVNCMD introduces three key innovations: (i) an autonomous modal number determination strategy based on the modal energy proportion, which eliminates the need for presetting the number of components; (ii) a derivative normalization-based algorithm for automatic initial IF …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     }
   ],
   "removed": [],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }
