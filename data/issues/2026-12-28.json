@@ -4,9 +4,55 @@
   "date": "2026-12-28",
   "window": [
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-30"
   ],
   "articles": [
+    {
+      "id": "10-1016-j-optlastec-2026-117547-9c8c12",
+      "date": "2027-06-01",
+      "title": "High-speed real-time recognition of vector beam modes in turbulent environments",
+      "authors": "Zhen Cheng, Botao Hu, Huaijian Chen, Xiao Wang, Guangdong Ma, Ruifeng Liu, Aiping Fang, Pei Zhang, Fuli Li",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117547",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117547",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Turbulence & Free-Space Links"
+      ],
+      "glyph": "vector",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlastec-2026-117516-57c55f",
+      "date": "2027-06-01",
+      "title": "EASI-PT-CGH: Efficient angular spectrum interleaving for full-parallax realistic path-tracing computer-generated holography",
+      "authors": "Jaehong Lee, Junyeong Goo, Jae-Hyeung Park",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117516",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117516",
+      "oa": true,
+      "license": "CC BY-NC 4.0",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Theory & Simulation"
+      ],
+      "glyph": "slm",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
     {
       "id": "10-1016-j-optlaseng-2026-110347-cc24bf",
       "date": "2027-04-01",
@@ -73,6 +119,86 @@
       ],
       "glyph": "slm",
       "summary": "The double-slit interferometer is one of the fundamental configurations in optical science, providing a practical method for investigating the wave properties of light and performing phase-sensitive measurements. Its operation involves the division of an incident optical wavefront into two spatially separated components, followed by their propagation and recombination to produce an interference pattern. The resulting fringe distribution contains information about the coherence, phase difference, optical path variation and spatial characteristics of the incident radiation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-qute-70590-88935c",
+      "date": "2026-12-29",
+      "title": "Tunable Electromagnetically Induced Transparency and Light Propagation in a Laguerre–Gaussian Beam Driven Quantum–Dot Molecule System",
+      "authors": "Muhammad Idrees, Xiaosen Yang, Yuee Xie, Yuanping Chen",
+      "institutions": [
+        "Department of Physics Jiangsu University Zhenjiang China"
+      ],
+      "journal": "Advanced Quantum Technologies",
+      "doi": "10.1002/qute.70590",
+      "url": "https://doi.org/10.1002/qute.70590",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Space-Time Wave Packets",
+        "Nonlinear & Quantum Structured Light",
+        "Theory & Simulation"
+      ],
+      "glyph": "stwp",
+      "summary": "We theoretically investigate tunable electromagnetically induced transparency (EIT) and light propagation in a semiconductor four‐level quantum–dot molecule system (QDMS) driven by a structured Laguerre–Gaussian (LG) beam, coherent control fields, and inter–dot tunneling. Using the density‐matrix formalism and weak‐probe approximation, we derive analytical expressions for the probe coherence and optical susceptibility, establishing the connection between tunneling‐induced electronic coupling and the optical response of the QDMS. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1063-5-0370185-36c744",
+      "date": "2026-12-29",
+      "title": "General synthesis of vortex preserving partially coherent beams",
+      "authors": "Haoran Li, Qian Chen, Xin Liu, Jingsong Liu, Chunhao Liang, Yangjian Cai, Pujuan Ma",
+      "institutions": [],
+      "journal": "Applied Physics Letters",
+      "doi": "10.1063/5.0370185",
+      "url": "https://doi.org/10.1063/5.0370185",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "SLM, DMD & Holography",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Reducing spatial coherence can mitigate turbulence-induced intensity fluctuations. In conventional partially coherent vortex beams, however, it can also obscure the helical phase and fill the central dark core during propagation. We advance a general method for synthesizing vortex preserving partially coherent beams using a radial random complex screen. Here, the term refers to beams that retain their helical phase and central dark core during propagation while allowing the optical coherence to be tuned independently. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1402-4896-aed3ac-444371",
+      "date": "2026-12-29",
+      "title": "Propagation of spatiotemporal circular Airy optical vortices in dispersive medium",
+      "authors": "yunfang zhao, Haibo Niu, Xingxing Han, yuming lei, yuetian wang, zhaomei liu",
+      "institutions": [
+        "Xi'an Jiaotong University City College",
+        "Xi’an Jiaotong University City College"
+      ],
+      "journal": "Physica Scripta",
+      "doi": "10.1088/1402-4896/aed3ac",
+      "url": "https://doi.org/10.1088/1402-4896/aed3ac",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Space-Time Wave Packets",
+        "Spatiotemporal Optical Vortices",
+        "Vortex & OAM Beams",
+        "Non-Diffracting & Accelerating Beams",
+        "Theory & Simulation"
+      ],
+      "glyph": "stov",
+      "summary": "To overcome the dispersion-induced topological degradation of ultrafast pulses, we establish a spatial-frequency evolution model to theoretically investigate the propagation dynamics of spatiotemporal circular Airy optical vortices (STCAOVs) in dispersive media. It is found that, compared to conventional spatiotemporal optical vortices (STOVs), STCAOVs exhibit significant robustness against second-order group velocity dispersion. This arises from the cubic radial Airy phase that generates a converging propagation that compensates for dispersion-induced broadening and diffraction. …",
       "why": "",
       "pick": false,
       "feature": false,
@@ -215,6 +341,29 @@
       "source": "europepmc"
     },
     {
+      "id": "10-48550-arxiv-2612-43704-894436",
+      "date": "2026-12-27",
+      "title": "Vector-Correction-Induced Conical Singularity in an Optical Fiber",
+      "authors": "S. I. Pavlik",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.43704",
+      "url": "https://arxiv.org/abs/2612.43704",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vector & Polarization Fields",
+        "Theory & Simulation"
+      ],
+      "glyph": "vector",
+      "summary": "Curved-space effects in optics are usually created by bending waveguides or shaping their cross sections. Here we show that an effective conical singularity can be generated in a straight cylindrical fiber with a flat cross section. It originates from the vector term in Maxwell's equations. We consider the weakly guiding regime for a radial refractive-index profile with a small logarithmic correction truncated near the axis. The gradient term then takes a scaling form identical to the centrifugal term of the Laplace operator on a cone. This effective geometry is polarization selective. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
       "id": "10-1016-j-optlastec-2026-117528-2ac73b",
       "date": "2026-12-26",
       "title": "Talbot self-imaging in azimuthal periodic systems generated by Zernike polynomials",
@@ -268,6 +417,32 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-3390-photonics0004576317-723273",
+      "date": "2026-12-26",
+      "title": "Evolutionary Algorithms in Biomedical Optical Imaging: Methods, Applications, and Emerging Directions",
+      "authors": "Ami Hauptman",
+      "institutions": [
+        "School of Software Engineering"
+      ],
+      "journal": "Photonics",
+      "doi": "10.3390/photonics0004576317",
+      "url": "https://doi.org/10.3390/photonics0004576317",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Wavefront Shaping & Scattering",
+        "Characterization & Metrology",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "speckle",
+      "summary": "Biomedical optical imaging poses difficult optimization problems arising from scattering, noisy measurements, ill-posed reconstruction, and uncertain system parameters. Evolutionary algorithms let both the solution representation and its quality measure be chosen freely, suiting measured or non-differentiable objectives and discrete or symbolic solutions. This review examines 44 peer-reviewed studies published from 2022 to 2026, identified through fully specified searches, in three areas: wavefront shaping through scattering media (21 studies), diffuse optics (7), and computational microscopy and imaging-system design (16). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
     },
     {
       "id": "10-1093-tse-tdag092-79ce7d",
@@ -396,5 +571,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }
