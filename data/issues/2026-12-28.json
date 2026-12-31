@@ -4,7 +4,7 @@
   "date": "2026-12-28",
   "window": [
     "2026-12-28",
-    "2026-12-30"
+    "2026-12-31"
   ],
   "articles": [
     {
@@ -126,6 +126,88 @@
       "source": "crossref"
     },
     {
+      "id": "10-3390-photonics0004776938-e98a69",
+      "date": "2026-12-30",
+      "title": "Sea-Surface-Induced Beam Displacement and Active Stabilization Delay Budget in Air–Sea Optical Links",
+      "authors": "Shicheng Zhao, Wenyuan Du, Manman Ding, Xianwei Chu",
+      "institutions": [
+        "School of Physics and New Energy"
+      ],
+      "journal": "Photonics",
+      "doi": "10.3390/photonics0004776938",
+      "url": "https://doi.org/10.3390/photonics0004776938",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Topological Light (Skyrmions & Knots)",
+        "Theory & Simulation",
+        "Sensing & Metrology"
+      ],
+      "glyph": "skyrmion",
+      "summary": "Air–sea optical links cross atmospheric turbulence, a dynamic sea surface, and oceanic turbulence, and the tilted interface can displace the beam far beyond the receiver aperture. We combine a Yao H4 ocean-turbulence spectrum, vector Snell refraction at the tilted surface, exact circular-aperture integration for a Gaussian beam, a first-order tracking loop with fractional control delay, and a semi-analytic BER quadrature validated at 10−9 against importance-sampling Monte Carlo. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1088-1361-6463-aed3ec-e1ff9a",
+      "date": "2026-12-30",
+      "title": "Tunable dielectric metasurface for dual function of optical edge detection and bright-field imaging",
+      "authors": "Xiaona Huang, Huamao Huang",
+      "institutions": [
+        "South China University of Technology"
+      ],
+      "journal": "Journal of Physics D: Applied Physics",
+      "doi": "10.1088/1361-6463/aed3ec",
+      "url": "https://doi.org/10.1088/1361-6463/aed3ec",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Integrated & On-Chip",
+        "Microscopy & Imaging"
+      ],
+      "glyph": "meta",
+      "summary": "Optical metasurfaces have shown significant promise for high-speed image processing and on-chip integrated optics, owing to their subwavelength field-modulation capability. However, most existing metasurface devices are limited to single functionalities and static operation, which hinders their applicability to multimodal imaging in complex environments. Herein, we propose a tunable bifunctional metasurface based on the moiré effect that simultaneously enables dynamic edge detection and bright-field imaging within the same field of view. This tunability is achieved by distributing the overall phase profile between the two constituent metasurfaces via the moiré effect. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal-of-physics-d-applied-physics.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Journal of Physics D: Applied Physics"
+      },
+      "source": "crossref"
+    },
+    {
+      "id": "10-3390-s0004761320-9d97d1",
+      "date": "2026-12-30",
+      "title": "Tool Center Point Calibration Based on Spatial Point Position Constraints",
+      "authors": "Min Wang, Jiatian Li, Jiayin Liu, Chengcheng Mao, Zhenxiong Wang",
+      "institutions": [
+        "Kunming University of Science and Technology"
+      ],
+      "journal": "Sensors",
+      "doi": "10.3390/s0004761320",
+      "url": "https://doi.org/10.3390/s0004761320",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Other Light-Field Topics"
+      ],
+      "glyph": "beam",
+      "summary": "Accurate positioning of robotic arm end-effectors relies on tool center point (TCP) calibration. However, conventional multi-pose methods require repeated alignment with a reference point and may introduce manual teaching errors. We propose a TCP calibration method based on spatial point position constraints, replacing repeated multi-pose alignment with a coordinate transformation following a single alignment. First, the Tsai–Lenz algorithm is employed to estimate the hand–eye transformation between an eye-in-hand line-structured light camera and the robotic arm flange. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1002-qute-70590-88935c",
       "date": "2026-12-29",
       "title": "Tunable Electromagnetically Induced Transparency and Light Propagation in a Laguerre–Gaussian Beam Driven Quantum–Dot Molecule System",
@@ -206,6 +288,53 @@
       "source": "crossref"
     },
     {
+      "id": "10-48550-arxiv-2612-47132-017a19",
+      "date": "2026-12-29",
+      "title": "Doping-Controlled Ultrafast Nonlinear Dynamics in Organic Conductive Polymers",
+      "authors": "W. Jaffray, S. Stengel, D. de Ceglia, P. Franceschini, V. M. Demartis, M. Gherardi, M. Bollani, Z. M. Kovacs-Vajna, A. Tognazzi, L. Carletti, M. Scalora, C. De Angelis, F. Torricelli, M. Ferrera, M. A. Vincenti",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.47132",
+      "url": "https://arxiv.org/abs/2612.47132",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Time-Varying Media & Temporal Interfaces",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "timevary",
+      "summary": "Ultrafast control of refractive index is a key requirement for time-varying photonics, optical switching, and high-speed modulation. Epsilon-near-zero materials offer a powerful route to enhance light-matter interactions, but their nonlinear dynamics have been explored primarily in inorganic transparent conducting oxides, where control over the material response after fabrication remains limited. Organic conducting polymers provide a distinct opportunity: their carrier density, conductivity, and dielectric function can be chemically reconfigured. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-46800-9fc7f8",
+      "date": "2026-12-29",
+      "title": "Intelligent Visual Information Processing by Diffractive Wavelet Transforms",
+      "authors": "Yichuan Wang, Yuxiang Sun, Xuan Yu, Shengjie He, Xingzhe Cui, Tao Chen, Kaiyang Wang, Yubin Fan, Geyang Qu, Chunlin Ji, Ruopeng Liu, Jingtian Hu",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.46800",
+      "url": "https://arxiv.org/abs/2612.46800",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Optical Communication"
+      ],
+      "glyph": "slm",
+      "summary": "Diffractive networks have received considerable attention as fast, pre-sensor processors for free-space visual information. Their applications, however, have been restricted to relatively simple tasks due to the limited learning capabilities of these optical models. This paper reports fast, versatile visual information processing by free-space diffractive computing that leverages wavelet transforms, which can capture multiscale features from visual data. By decomposing signed wavelet transform matrix into two non-negative operators, we realized the physical implementation of any wavelets (e.g. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
       "id": "10-1002-adpr-70327-9c547b",
       "date": "2026-12-28",
       "title": "Reconfigurable Lateral Phase Coexistence of GST by Selective Ion Beam Doping for Active Optical Devices",
@@ -229,6 +358,31 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-48550-arxiv-2612-44325-85a8d9",
+      "date": "2026-12-28",
+      "title": "Deep neural network and perturbational-PSO for fast and rigorous training of an on-chip diffractive XOR logic gate",
+      "authors": "Sanaz Zarei",
+      "institutions": [
+        "Sharif University of Technology"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.44325",
+      "url": "https://doi.org/10.48550/arxiv.2612.44325",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Inverse Design & AI",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "ai",
+      "summary": "Diffractive deep neural networks (D2NNs) perform information processing wholly through the diffraction and interference of light. They have been emerged as analog artificial intelligence accelerators due to their passive low-power consumption, intrinsic parallelism and ultrafast processing. Recent efforts have been dedicated to enable more flexible and sophisticated optical computing functions by realizing reconfigurable control strategies within D2NNs. Also, optical logic gate computing has been studied as an alternative to their analogue optical computing capability. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1117-1-oe-65-12-128106-2dc463",
@@ -362,6 +516,35 @@
       "feature": false,
       "fig": null,
       "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-43253-df58cb",
+      "date": "2026-12-27",
+      "title": "Optical field prediction via physics-guided intensity-only atmospheric turbulence channel estimation",
+      "authors": "Maoke Miao, Jingnan Cao, Keyu Huang, Xinyu Zhang, Xiaoyu Chen",
+      "institutions": [
+        "Hangzhou City University",
+        "Shenzhen Polytechnic University",
+        "Aalto University"
+      ],
+      "journal": "arXiv",
+      "doi": "10.48550/arxiv.2612.43253",
+      "url": "https://doi.org/10.48550/arxiv.2612.43253",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Theory & Simulation",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Atmospheric turbulence distorts optical fields, limiting the performance of classical and quantum free-space optical communication, as well as optical imaging and sensing. We present a physics-guided framework for estimating the propagation operator of a distributed atmospheric turbulence channel from intensity-only measurements. By exploiting the spatial covariance of turbulence phase screens, we reduce the dimensionality of channel estimation and combine complementary transmitter-side coherent probing and receiver-side phase diversity with probabilistic multi-start optimization. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "openalex"
     },
     {
       "id": "10-1016-j-optlastec-2026-117528-2ac73b",
@@ -515,6 +698,29 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-optcom-2026-134162-fb1dc4",
+      "date": "2026-12-01",
+      "title": "Misalignment-resilient mode sorting for helico-conical beams based on diffractive neural network in the Fourier domain",
+      "authors": "Dongye Xu, Zehui Lu, Yifan Wang, Wei Lin, Hao Zhang, Bo Liu",
+      "institutions": [],
+      "journal": "Optics Communications",
+      "doi": "10.1016/j.optcom.2026.134162",
+      "url": "https://doi.org/10.1016/j.optcom.2026.134162",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Mode Multiplexing & Fibers",
+        "Inverse Design & AI"
+      ],
+      "glyph": "modes",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1063-5-0354623-731783",
       "date": "2026-11-30",
       "title": "High-power and high-order 2D Hermite–Gaussian laser mode generation: Mechanism and suppression of thermal mode degradation",
@@ -571,5 +777,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }
