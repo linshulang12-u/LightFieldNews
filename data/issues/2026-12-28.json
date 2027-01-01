@@ -4,7 +4,7 @@
   "date": "2026-12-28",
   "window": [
     "2026-12-28",
-    "2026-12-31"
+    "2027-01-01"
   ],
   "articles": [
     {
@@ -54,6 +54,28 @@
       "source": "crossref"
     },
     {
+      "id": "10-1016-j-optlastec-2026-117629-239ea6",
+      "date": "2027-06-01",
+      "title": "Archimedean spiral generalized vortex beam based on nonlinear azimuth-phase mapping",
+      "authors": "Ye Lipengan, Yin Cheng, Su Wei, Yue Jiang, Xiang Yuanyuan, Zhang Ping, Yao Hongbing",
+      "institutions": [],
+      "journal": "Optics &amp; Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117629",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117629",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
       "id": "10-1016-j-optlaseng-2026-110347-cc24bf",
       "date": "2027-04-01",
       "title": "Differential detection and shared-rearrangeable multi-task diffractive neural network",
@@ -68,6 +90,74 @@
         "Inverse Design & AI"
       ],
       "glyph": "ai",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlaseng-2026-110371-1b0387",
+      "date": "2027-04-01",
+      "title": "Orbital angular momentum mode light field transformation via a modular cascaded diffractive deep neural network",
+      "authors": "Qianqian Fu, Hu Zhang, Yufei Chen, Zhiqiang Xie, Zebin Huang, Xude Wang, Xiang Zhang, Peipei Wang",
+      "institutions": [],
+      "journal": "Optics and Lasers in Engineering",
+      "doi": "10.1016/j.optlaseng.2026.110371",
+      "url": "https://doi.org/10.1016/j.optlaseng.2026.110371",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Inverse Design & AI"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-optlaseng-2026-110346-6ee7bf",
+      "date": "2027-04-01",
+      "title": "Microchip Vortex Laser with Thermally Induced Single Chirality",
+      "authors": "Ziyu Hua, Yifan Wang, Jiacheng Ma, Xin Xu, Xuling Lin, Yidong Tan",
+      "institutions": [],
+      "journal": "Optics and Lasers in Engineering",
+      "doi": "10.1016/j.optlaseng.2026.110346",
+      "url": "https://doi.org/10.1016/j.optlaseng.2026.110346",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Structured Lasers & Sources"
+      ],
+      "glyph": "vortex",
+      "summary": "",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1016-j-engstruct-2026-124174-88d3ea",
+      "date": "2027-03-01",
+      "title": "Impinging-edge and trailing-edge vortices synergistic mechanism in vortex-induced vibrations: Insights from simplified-vortex models for a streamlined closed-box girder",
+      "authors": "Chuanxin Hu, Wenbo Li, Lin Zhao, Wei Cui, Yaojun Ge",
+      "institutions": [],
+      "journal": "Engineering Structures",
+      "doi": "10.1016/j.engstruct.2026.124174",
+      "url": "https://doi.org/10.1016/j.engstruct.2026.124174",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams"
+      ],
+      "glyph": "vortex",
       "summary": "",
       "why": "",
       "pick": false,
@@ -123,6 +213,117 @@
       "pick": false,
       "feature": false,
       "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1002-advs-79289-fcbd9c",
+      "date": "2026-12-31",
+      "title": "Incorporating Rank-Unconstrained Coupling and External Field via an Incoherent Modulated Spatial Photonic Ising Machine",
+      "authors": "Zheng Z, Li Y, Xu H, Huang J, Xiao T, Zeng G",
+      "institutions": [
+        "Institute For Quantum Sensing and Information Processing",
+        "Hefei National Laboratory",
+        "Shanghai Research Center For Quantum Sciences"
+      ],
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "doi": "10.1002/advs.79289",
+      "url": "https://doi.org/10.1002/advs.79289",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "SLM, DMD & Holography",
+        "Inverse Design & AI",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "slm",
+      "summary": "Ising machines have emerged as effective solvers for combinatorial optimization problems, such as NP-hard problems and machine learning. Recent spatial photonic Ising machines (SPIMs) excel in multi-node optimization and spin glass simulations, leveraging their large-scale and fully connected characteristics. However, existing laser diffraction-based SPIMs usually sacrifice time efficiency or spin count to encode high-rank coupling and external fields, limiting scalability for real-world sparse applications. Here, we demonstrate an intensity-only modulated rank-unconstrained spatial photonic Ising machine (AR-SPIM) with constant speed (∼200 iterations per second). …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
+      "id": "10-1002-lpor-72437-a72666",
+      "date": "2026-12-31",
+      "title": "Metalens‐Bonded Colloidal Quantum Dot Bound‐State‐in‐the‐Continuum Lasers on a Glass Platform for Beam Shaping",
+      "authors": "Minsu Park, Hyeonjeong Kang, Jaehee Jung, Hui Jae Cho, Jiwon Ahn, Duk‐Yong Choi, Yeonsang Park",
+      "institutions": [
+        "Department of Physics Chungnam National University Daejeon South Korea",
+        "Institute of Quantum Systems Chungnam National University Daejeon South Korea",
+        "Office of Nano Convergence Technology National Nano Fab Center Daejeon South Korea"
+      ],
+      "journal": "Laser &amp; Photonics Reviews",
+      "doi": "10.1002/lpor.72437",
+      "url": "https://doi.org/10.1002/lpor.72437",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Structured Lasers & Sources",
+        "Laser Processing & Fabrication"
+      ],
+      "glyph": "meta",
+      "summary": "Controlling complex wavefronts from coherent sources is one of the important practical goals in flat optics. Although bound‐state‐in‐the‐continuum (BIC) lasers offer natively narrow emission lines, their native output is in donut‐shaped vectorial profiles, limiting their practical utility. Here, a visible colloidal quantum dot (CQD) BIC laser is experimentally integrated on its output side with a polarization‐insensitive metalens that focuses its structured emission. A double‐sided, functionally decoupled glass platform is introduced to avoid the trade‐off where intracavity wavefront modulation breaks the high‐symmetry BIC state and degrades the Q‐factor. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-1117-1-ap-8-6-064001-c0c2d5",
+      "date": "2026-12-31",
+      "title": "Time-varying photonics: a review of theory, phenomena, and experimental platforms",
+      "authors": "",
+      "institutions": [],
+      "journal": "Advanced Photonics",
+      "doi": "10.1117/1.ap.8.6.064001",
+      "url": "https://doi.org/10.1117/1.ap.8.6.064001",
+      "oa": true,
+      "license": "CC BY 4.0",
+      "categories": [
+        "Time-Varying Media & Temporal Interfaces",
+        "Nonlinear & Quantum Structured Light",
+        "Theory & Simulation",
+        "Optical Computing",
+        "Reviews"
+      ],
+      "glyph": "timevary",
+      "summary": "Time-varying photonics opens new avenues for controlling waves through engineering material properties in time. In this review, we introduce the basic concepts and theoretical tools for describing temporal interfaces, time-periodic systems, and space-time media, and review representative experimental approaches across different photonic and wave platforms. We further discuss characteristic phenomena enabled by temporal modulation, including coherent wave control, parametric amplification, nonreciprocity, and topological effects. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "crossref"
+    },
+    {
+      "id": "10-26599-phos-2026-9560034-d19a1d",
+      "date": "2026-12-31",
+      "title": "Multichannel Microfluidic-SPRi Intensity Imaging Platform Based on a Nanohole-Array Metasurface",
+      "authors": "Dinan ZHU, Yuzhang LIANG, Xinran WEI, Yichen LIU, Liqing YAN, Lanlan SHEN, Wei PENG",
+      "institutions": [],
+      "journal": "Photonic Sensors",
+      "doi": "10.26599/phos.2026.9560034",
+      "url": "https://doi.org/10.26599/phos.2026.9560034",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Integrated & On-Chip",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "Plasmonic sensing technologies have attracted widespread attention across many fields, including drug screening and in vitro disease detection. However, most spectrometer-based plasmonic sensing systems suffer from insufficient high-throughput parallel detection, system complexity, and time-consuming detection of multiple samples, which to some extent restricts their industrial application and development. Here, we proposed and experimentally demonstrated a real-time intensity-interrogation imaging sensing platform by integrating a triangle nanohole-array metasurface with a multichannel microfluidic module. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/photonic-sensors.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Photonic Sensors"
+      },
       "source": "crossref"
     },
     {
@@ -206,6 +407,114 @@
       "feature": false,
       "fig": null,
       "source": "crossref"
+    },
+    {
+      "id": "10-1364-opticaopen-35510848-2f1354",
+      "date": "2026-12-30",
+      "title": "Structured-Light Phase Sensing with Conical-Refraction and Laguerre-Gaussian Beams",
+      "authors": "Fatima Khanom, Nawal Mohamed, Diana I. Galiakhmetova, Arooj Khalid, SHAKTI SINGH, Рафаилов Эдик Урихаевич, Anton Yu. Sdobnov, Alexander Bykov, Igor V. Meglinski",
+      "institutions": [],
+      "journal": "",
+      "doi": "10.1364/opticaopen.35510848",
+      "url": "https://doi.org/10.1364/opticaopen.35510848",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "Characterization & Metrology",
+        "Optical Computing"
+      ],
+      "glyph": "vortex",
+      "summary": "Topologically structured light provides additional degrees of freedom for optical sensing, yet the relationship between spatial phase organisation and refractive-index sensing fidelity remains insufficiently explored. Here, we compare conical-refraction (CR), Laguerre–Gaussian (LG), and Gaussian beams as interferometric phase probes across a controlled, non-monotonic ethanol–water refractive-index series. The Poggendorff CR beam exhibited the lowest residual root-mean-square error (1.12 × 10⁻⁴ RIU) following literature-assisted calibration, while the LG+3 beam achieved the highest angular-fit phase coherence (0.984) but showed poorer agreement with the reference refractive-index curve. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/journal.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · "
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-55092-ae20260009-86214f",
+      "date": "2026-12-30",
+      "title": "Tunable multi-channel metasurface for encrypted imaging",
+      "authors": "Chengxin Cai, Mengyao Chen, Panying Wang, Mingxing Li, Yuhang Yin, Chunsheng Zhuang, Yangyang Zhou, Mou Yan, Yao Qin",
+      "institutions": [
+        "Henan University of Technology",
+        "Shantou University",
+        "Henan Academy of Sciences"
+      ],
+      "journal": "Advanced Equipment",
+      "doi": "10.55092/ae20260009",
+      "url": "https://doi.org/10.55092/ae20260009",
+      "oa": false,
+      "license": "",
+      "categories": [
+        "Metasurfaces & Flat Optics",
+        "Optical Communication"
+      ],
+      "glyph": "meta",
+      "summary": "With the increasing demand for information security, encrypted communication technologies have attracted significant research interest. Electromagnetic metasurfaces offer a promising platform for multi-channel manipulation of electromagnetic waves, thereby enabling the development of advanced encrypted communication systems. However, conventional electromagnetic metasurfaces are limited by insufficient and uncontrollable coding channels, which compromise their effectiveness in secure information transmission. To address this limitation, we propose a tunable multi-channel metasurface composed of a three-layer polarization sensitive structure integrated with vanadium dioxide (VO2). …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": {
+        "src": "covers/advanced-equipment.jpg",
+        "kind": "cover",
+        "credit": "Journal cover · Advanced Equipment"
+      },
+      "source": "openalex"
+    },
+    {
+      "id": "10-48550-arxiv-2612-49158-e6aedd",
+      "date": "2026-12-30",
+      "title": "Azimuthal Hanbury Brown--Twiss effect",
+      "authors": "Panagiotis S. Karavelas, Alexandros Spiliotis, Jacob Ngaha, Daniel E. Salazar, Natalia Armaou, Pavlos G. Savvidis, Fabrice P. Laussy",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.49158",
+      "url": "https://arxiv.org/abs/2612.49158",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams"
+      ],
+      "glyph": "vortex",
+      "summary": "We provide a comprehensive description of the founding effect of quantum optics---the Hanbury Brown--Twiss (HBT) effect of photon bunching from thermal light---in terms of a coalition of statistical confounders, as opposed to the textbook picture of bosonic correlations. Relying on the rich topology of vortices, we do so for the particular case of angular correlations of photons detected on the rim of a donut produced by admixing optical vortices of varying orbital angular momentum. This leads us to express the Azimuthal HBT (AHBT) as a product of its Harsanyi dividends, i.e., identifying synergies in correlations played as a cooperative but classical game.",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
+    },
+    {
+      "id": "10-48550-arxiv-2612-48185-6bab8a",
+      "date": "2026-12-30",
+      "title": "Spatial frequency multiplexing for wavefront retrieval",
+      "authors": "P. S. Karavelas, A. K. Spiliotis, P. G. Savvidis",
+      "institutions": [],
+      "journal": "arXiv (preprint)",
+      "doi": "10.48550/arxiv.2612.48185",
+      "url": "https://arxiv.org/abs/2612.48185",
+      "oa": true,
+      "license": "",
+      "categories": [
+        "Vortex & OAM Beams",
+        "SLM, DMD & Holography",
+        "Characterization & Metrology",
+        "Optical Communication"
+      ],
+      "glyph": "vortex",
+      "summary": "Spatial light modulators (SLMs) can both measure and correct optical aberrations in situ, yet the aberrations they compensate can drift with temperature and mechanical relaxation, thus calibration must be fast enough to be repeated between experiments. Same-path interferometry, in which probe apertures on the SLM interfere with a reference aperture, offers interferometric accuracy without an external reference arm or active stabilization, but this requires one image per displayed aperture, making the method impractically slow. Here, we accelerate this process by multiplexing multiple apertures/probes in a single camera image. …",
+      "why": "",
+      "tier": "notable",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "arxiv"
     },
     {
       "id": "10-1002-qute-70590-88935c",
@@ -654,6 +963,33 @@
       "source": "openalex"
     },
     {
+      "id": "https-europepmc-org-article-pmc-pmc13922700-d79603",
+      "date": "2026-12-17",
+      "title": "Accumulated-dispersion control of differentiated Airy pulses: Reversal, focusing, and regeneration",
+      "authors": "Wen B, Xiong D, Deng Y, Yu X",
+      "institutions": [
+        "Hunan City University",
+        "Shanghai University"
+      ],
+      "journal": "iScience",
+      "doi": null,
+      "url": "https://europepmc.org/article/PMC/PMC13922700",
+      "oa": true,
+      "license": "CC BY",
+      "categories": [
+        "Light Bullets & X-Waves",
+        "Non-Diffracting & Accelerating Beams",
+        "Optical Computing"
+      ],
+      "glyph": "bullet",
+      "summary": "Temporal differentiation commutes with linear dispersion-managed propagation, connecting differentiated finite-energy Airy pulses (DFEAPs) to their parent pulses. Building on this connection, we derive a fixed-energy intensity-separation relation, separate the design of focal position from local doublet scale, and construct nonperiodic dispersion profiles for prescribed, unequally spaced foci. At cubic-phase cancellation, the intensity takes a first-order temporal Hermite-Gaussian (HG 01 ) form. At fixed local pulse energy, the doublet peak intensity is inversely proportional to the peak separation. …",
+      "why": "",
+      "pick": false,
+      "feature": false,
+      "fig": null,
+      "source": "europepmc"
+    },
+    {
       "id": "10-1016-j-rineng-2026-114980-500bfa",
       "date": "2026-12-01",
       "title": "Lattice Boltzmann Method Study About Shear-Layer Reattachment, Mediated Shedding and Hybrid Vortex Modes behind Tandem Square Cylinders in Pulsating Flow",
@@ -777,5 +1113,5 @@
     }
   ],
   "removed": [],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }

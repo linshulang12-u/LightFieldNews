@@ -133,5 +133,15 @@
     "src": "covers/journal-of-materials-chemistry-c.jpg",
     "kind": "cover",
     "credit": "Journal cover · Journal of Materials Chemistry C"
+  },
+  "advanced equipment": {
+    "src": "covers/advanced-equipment.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Advanced Equipment"
+  },
+  "photonic sensors": {
+    "src": "covers/photonic-sensors.jpg",
+    "kind": "cover",
+    "credit": "Journal cover · Photonic Sensors"
   }
 }
